@@ -4,12 +4,272 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-11-27T09:21:21Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 30 entries</subtitle>
+  <updated>2026-11-30T04:45:28Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 29 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>LunarGloc: Direct Lunar Global Localization with Renderer in the Loop</title>
+    <link href="http://arxiv.org/abs/2611.36614v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.36614v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Chee-Kheng Chng</name>
+    </author>
+    <author>
+      <name>Sarah Dickinson</name>
+    </author>
+    <author>
+      <name>Ono Tatsuharu</name>
+    </author>
+    <author>
+      <name>Marcus Märtens</name>
+    </author>
+    <author>
+      <name>Yasuko Kasai</name>
+    </author>
+    <author>
+      <name>Yukihiro Takahashi</name>
+    </author>
+    <author>
+      <name>Tat-Jun Chin</name>
+    </author>
+    <summary type="text">Remote sensing of the Moon's surface from orbit is vital to further our understanding of its composition and support future exploration. Advanced remote sensors however require highly accurate positioning of the Moon-orbiting spacecraft that radar tracking from Earth is unable provide due to the distances involved. Vision-based navigation has emerged as a compelling approach to achieve lunar global localization. However, existing approaches rely on detecting and matching natural landmarks on the surface such as craters, which are impractical over landmark-poor regions and brittle due to the need to accurately detect and segment the observed landmarks. In this paper, we propose a direct lunar global localization method that employs all pixel information in the query image to determine the pose of the spacecraft. Central to our method is using a physically accurate lunar rendering engine and a pretrained foundation model to overcome the sim-to-real gap to achieve robust matching across diverse lunar terrains. An efficient Monte Carlo algorithm that conducts global search with the renderer in the loop is developed to precisely localize the query image. Results on a novel real lunar image dataset indicates the accuracy and computational efficiency of our method.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series</title>
+    <link href="http://arxiv.org/abs/2611.36536v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.36536v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Tim G. Zhou</name>
+    </author>
+    <author>
+      <name>Anthony Fuller</name>
+    </author>
+    <author>
+      <name>Avery Ma</name>
+    </author>
+    <author>
+      <name>Geoff Pleiss</name>
+    </author>
+    <author>
+      <name>Evan Shelhamer</name>
+    </author>
+    <summary type="text">Earth Observation (EO) satellites continuously collect image time series, capturing changes and context at multiple temporal and spatial scales, from multi-year growth across whole forests, through seasonal cycles in individual crop fields, to sudden floods along a single riverbank. Current models encode these inputs at a single, fixed spatiotemporal resolution. One size does not fit all tasks: high resolution may be inefficient, low resolution may be inaccurate, and in reality the level of detail needed varies across space and time. We thus propose Mixed Spatiotemporal Resolution (MiSTR) for accurate and efficient adaptive computation of transformers for EO. First, a full low-resolution pass provides coarse features and predictions, and selects where and when higher resolution is needed. Then, a sparse high-resolution pass adds tokens at the selected spatiotemporal points to refine the predictions. Across five datasets spanning crop-type segmentation (PASTIS, PLANTEUR), biomass (BioMassters) and yield regression (YieldSAT), and flood detection (GEOID-Flood), MiSTR achieves a better computation--performance tradeoff than fixed-resolution processing, and outperforms token merging, adaptive tokenization, and feature upsampling methods developed for RGB images and videos. On long-series flood tracking, MiSTR outperforms fixed-resolution processing with $7\times$ less computation. Code is available at https://github.com/timgzhou/MiSTR.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/timgzhou/MiSTR"&gt;https://github.com/timgzhou/MiSTR&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 2 pages, 20 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>FocusEarth: Where to Look and What to Preserve for Ultra-High-Resolution Remote Sensing VQA</title>
+    <link href="http://arxiv.org/abs/2611.36278v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.36278v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Wanghao Sun</name>
+    </author>
+    <author>
+      <name>Nanqing Liu</name>
+    </author>
+    <author>
+      <name>Yu Sun</name>
+    </author>
+    <author>
+      <name>Zhanxuan Hu</name>
+    </author>
+    <author>
+      <name>Qi Ming</name>
+    </author>
+    <author>
+      <name>Heng-Chao Li</name>
+    </author>
+    <summary type="text">Ultra-high-resolution (UHR) remote sensing visual question answering (RS-VQA) requires interpreting fine-grained local details within their global spatial context under limited visual-token budgets. Region selection identifies where relevant evidence may lie, but does not determine which encoded features to retain when compressing the full scene. We propose FocusEarth, a training-free framework that couples where to look in the source image with what to preserve in the encoded visual representation. Entity and context descriptions derived from each question capture the objects of interest and their spatial relationships. Multiple frozen image-text encoders score full-region and local views of candidate source regions. Their scores are standardized and their regional distributions matched in entropy before fusion, allowing complementary responses to guide selection under a fixed region budget. The selected source regions are then mapped onto the encoded feature grid of a resized full-scene image. Their corresponding features are retained individually, while the remaining features are spatially aggregated, preserving selected evidence within a compact, spatially aligned representation. Across four UHR RS-VQA benchmarks, the method ranks first in overall accuracy on three. On MME-RealWorld-RS, it improves direct Qwen3-VL-8B inference by 13.80 percentage points while reducing visual-token count by 54.0% and answering-stage latency by 49.0%, with region scoring and selection precomputed offline. The code is available at https://github.com/sun-wanghao/FocusEarth.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/sun-wanghao/FocusEarth"&gt;https://github.com/sun-wanghao/FocusEarth&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 10 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Predicting subsurface turbulence statistics from free-surface observations across flow regimes using a shallow neural network</title>
+    <link href="http://arxiv.org/abs/2611.36187v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.36187v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Kristoffer S. Moen</name>
+    </author>
+    <author>
+      <name>Simen Å. Ellingsen</name>
+    </author>
+    <author>
+      <name>J. Nathan Kutz</name>
+    </author>
+    <author>
+      <name>Jørgen R. Aarnes</name>
+    </author>
+    <summary type="text">There is considerable interest in the remote sensing of natural flows from surface observations, due to the cost and difficulty of making measurements in situ. Here we demonstrate that key statistical properties of the turbulent flow beneath a free surface may be predicted from observations of the free surface only, by applying the SHallow REcurrent Decoder (SHRED). Using six datasets from direct numerical simulations spanning two Reynolds numbers and three Weber numbers, we infer plane-averaged statistics of horizontal divergence, vertical vorticity and turbulent kinetic energy from the surface curvature and flow structures detected at the free surface. Near-surface divergence and vorticity statistics are accurately inferred, while mean TKE is somewhat harder to reconstruct. The accuracy generally decreases with depth. When models are deployed to new parameter regimes, near-surface performance retains high accuracy, in particular for temporal correlations. An observed increase in normalized mean-square error mainly reflects an offset between the reconstructed and true interval means. The magnitude of the offset depends on the specific flow the model is trained on and deployed to, respectively, rather than the direction of change in Reynolds or Weber number. Temporal correlation varies mainly from one target interval to another and tends to be higher in intervals with greater relative fluctuations in mean-square surface curvature. Data assimilation at inference time slightly reduces this mean offset.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 38 pages, 23 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="physics.flu-dyn" />
+  </entry>
+  <entry>
+    <title>GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains</title>
+    <link href="http://arxiv.org/abs/2611.36058v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.36058v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Shufan Cheng</name>
+    </author>
+    <author>
+      <name>Huatao Shang</name>
+    </author>
+    <author>
+      <name>Liang Yin</name>
+    </author>
+    <author>
+      <name>Jiaxuan Fang</name>
+    </author>
+    <author>
+      <name>Zequan Wang</name>
+    </author>
+    <author>
+      <name>Yitong Liu</name>
+    </author>
+    <summary type="text">Optical imagery and digital surface models (DSMs) provide complementary appearance and geometric cues for remote sensing semantic segmentation. In practice, pixel-wise labels are costly and cover only a few regions, so segmentation trained on labeled regions has to be accurate both on these regions and on new regions without labels. However, existing multimodal segmentation methods, including recent foundation-model-based ones, focus mainly on in-domain accuracy and pay less attention to generalization across domains, whereas domain generalization (DG) methods target cross-domain generalization but are designed mainly for single-modal optical imagery. To this end, we propose GeoDINO, a unified geometry-aware and parameter-efficient framework that learns from a single labeled source domain and remains accurate both in-domain and on unseen target domains. GeoDINO uses DSM geometry to guide a frozen DINOv3 encoder: GeoPrior derives pairwise structural relations from the DSM, and geometry-aware low-rank adaptation (GeoLoRA) injects them as an attention bias into the optical branch during parameter-efficient fine-tuning (PEFT). A deformable sparse cross-attention (DeSCA) module then selects which cross-modal interactions are fused, and a multimodal masked image modeling (mmMIM) objective with random single-modality masking trains the model under incomplete observations. On five in-domain tasks on ISPRS Vaihingen, ISPRS Potsdam, and MMHunan, GeoDINO improves mean intersection over union (mIoU) by 1.20% on average over existing single-modal and multimodal segmentation methods. On eight cross-domain tasks covering region shift, spectral shift, and their combination, it improves mIoU by 1.23% on average over source-only domain-adaptation architectures, single-modal remote sensing DG models, and same-framework PEFT variants.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages, 9 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG;3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model</title>
+    <link href="http://arxiv.org/abs/2611.35966v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35966v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Bruno Sánchez-Andrade Nuño</name>
+    </author>
+    <author>
+      <name>Soumya Ranjan Mohanty</name>
+    </author>
+    <author>
+      <name>Daniel Wiesmann</name>
+    </author>
+    <author>
+      <name>Mason Grimshaw</name>
+    </author>
+    <author>
+      <name>Dan Hammer</name>
+    </author>
+    <author>
+      <name>Samuel Barrett</name>
+    </author>
+    <author>
+      <name>Konstantin Klemmer</name>
+    </author>
+    <author>
+      <name>Avery Cohn</name>
+    </author>
+    <author>
+      <name>Laura Chen</name>
+    </author>
+    <summary type="text">Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone generalizing across tasks. Clay v1.5 is an open (Apache-2.0), 311M-parameter ViT-L/8 masked autoencoder for Earth observation. It is conditioned on band wavelengths and ground sample distance (GSD), so one frozen checkpoint embeds optical and SAR band combinations across resolutions. It was pretrained on 72.1M 256x256 pixel chips from seven public collections (LINZ, NAIP, Sentinel-1/2, Landsat 8/9 L1 and L2, and MODIS). The Clay project released it in November 2024 without a technical report until this one. We document the released model and its two-stage training. We evaluate the model on 43 benchmarks (0.1-300 m GSD, 2-21 bands). We take classification scores from an independent leaderboard, run Clay v1.5's segmentation through the same harness, and run the tasks the leaderboard does not cover ourselves. General RGB backbones lead on RGB scenes. Multi-temporal Sentinel models lead on seasonal crop, land-cover, and tree-genus tasks, where Clay is weakest. Clay's median score on the leaderboard's 15 classification datasets is 98% of the best model, and its median over all 43 benchmarks is 94%. With a frozen linear probe, it leads two 0.1-1 m segmentation tasks, where models with multi-scale decoders score higher. We close with four lessons from two years of use, on decoders, readout and cross-sensor alignment, dimensionality reduction, and probe choice.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 12 pages, 1 figure&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Screening Communal Water Point Functionality and Nominal Capacity in Rural Nigeria: A Geospatial Machine Learning Approach Using an Open Water Point Registry</title>
+    <link href="http://arxiv.org/abs/2611.35761v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35761v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Rafiu Adekoya Badekale</name>
+    </author>
+    <summary type="text">Rural households in Nigeria depend on communal water points that fail often and are monitored rarely, yet planners lack estimates for each Local Government Area (LGA). We build a reproducible screening pipeline that combines the WPDx-Plus water point registry with WorldPop population grids, GRID3 settlement extents and CHIRPS rainfall. An XGBoost classifier trained on 86,685 points of known status estimates the probability that each point was functional when its status was recorded, with point age and rainfall aligned to that date. Most records after 2015 have an unknown status that the registry's cleaned label codes as non-functional, and we treat them as unknown. Under spatial block cross-validation the classifier reached an AUC of 0.747 (mean 0.722 with each state held out). Expected functional points per LGA are the sum of point probabilities, which we tested against ordinary kriging. We rank the 580 rural and peri-urban LGAs that meet a minimum record-count threshold of ten mapped points by a nominal capacity ratio, shown with an empirical residual range and the age of its records, and list 34 LGAs below the threshold for verification. The median ratio was 0.085. A low ratio may reflect incomplete mapping, sources outside the registry or a real shortage, and the analysis cannot distinguish these. Of the 53,015 points recorded as functional, 52,933 are labelled "Functional, not in use", all from one contributor. Water was recorded as present at almost all of them, but whether they were used could not be confirmed, so the rankings depend on how the label is read: when these points are counted as unavailable, only 12 of the 60 priority LGAs remain among the 60 lowest. Using only the dominant 2015 survey round, the spatial block AUC was 0.742. The outputs are screening indicators, not measures of access.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 25 pages, 14 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.CY" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Luniris: A Support-Conditioned Multimodal Foundation Model for Lunar Remote Sensing</title>
+    <link href="http://arxiv.org/abs/2611.35644v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35644v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Adam Ren</name>
+    </author>
+    <author>
+      <name>Yuxuan Li</name>
+    </author>
+    <author>
+      <name>Jinhan Li</name>
+    </author>
+    <author>
+      <name>Huanzhang Qiu</name>
+    </author>
+    <author>
+      <name>Zhisheng Chen</name>
+    </author>
+    <author>
+      <name>Jinqi Zhao</name>
+    </author>
+    <author>
+      <name>Zhong Lu</name>
+    </author>
+    <summary type="text">Multimodal lunar observations provide complementary information about surface morphology, composition, and physical properties, yet their coverage and effective spatial resolutions remain heterogeneous after spatial alignment. We propose Luniris, a lunar remote sensing foundation model that addresses both challenges through cross-modal masked pretraining. Evidence handles incomplete coverage by explicitly modeling hierarchical observation support to distinguish valid measurements from missing data and condition encoding, attention, and reconstruction target selection. Resolution-Supported Reconstruction (RSR) addresses resolution mismatch by adapting auxiliary supervision to the effective resolutions of targets and colocated valid visible observations, introducing coarser reconstruction constraints when the visible observations are coarser than the target. Evaluation on the Moonstone Benchmark and SomBench spans ten tasks covering classification, regression, segmentation, and detection. Luniris achieves the best performance among the evaluated models on multiple tasks and remains competitive across both benchmarks. Matched-data comparisons and component ablations further support the benefits of its pretraining design.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation</title>
+    <link href="http://arxiv.org/abs/2611.35590v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35590v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Yichang Luo</name>
+    </author>
+    <author>
+      <name>Shixiong Liu</name>
+    </author>
+    <author>
+      <name>Kan Wei</name>
+    </author>
+    <author>
+      <name>Yan Zhao</name>
+    </author>
+    <author>
+      <name>Boxiang Yang</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <summary type="text">Remote sensing reasoning segmentation requires models to infer requested regions, delineate their spatial extent, and organize masks into specified output groups. Visually similar instances often induce duplicate localization, and accurate foreground coverage can still accompany incorrect grouping. Existing benchmarks evaluate queries in isolation, offering limited insight into whether predictions track changes in target selection and grouping on the same scene. Thus, we construct GeoScope-Bench with 851 same-image instruction pairs annotated with reference masks and output groups across five controlled transitions: identity, extent, membership, partition, and paraphrasing. We further propose GeoScope to explicitly decouple atomic target localization from topological group assembly via a structured plan. To prevent similarly described targets from collapsing onto one instance, Joint Mask-Token Readout concatenates target segments in a single causal sequence, conditioning later mask-token states on earlier target context for implicit feature-space de-duplication. Experiments show that GeoScope substantially leads on GeoScope-Bench and achieves the highest mean scores on EarthReason and three zero-shot referring benchmarks. The benchmark and code will be publicly released at https://github.com/YeeCharm/GeoScope.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/YeeCharm/GeoScope"&gt;https://github.com/YeeCharm/GeoScope&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 20 pages, including supplementary material&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>Enhancing Maritime Domain Awareness using Latent Space Representations</title>
     <link href="http://arxiv.org/abs/2611.34899v1" rel="alternate" type="text/html" />
@@ -219,6 +479,92 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Image and Video Processing" />
     <category term="Computer Vision; Machine Learning" />
+  </entry>
+  <entry>
+    <title>Probing the Outer Edge of the Sun's Alfven Zone with Early-Mission PUNCH Observations --- Fourier Motion Filtering and Inbound Flows</title>
+    <link href="http://arxiv.org/abs/2611.35126v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35126v1</id>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
+    <author>
+      <name>Rohit Chhiber</name>
+    </author>
+    <author>
+      <name>Steven R. Cranmer</name>
+    </author>
+    <author>
+      <name>Craig E. DeForest</name>
+    </author>
+    <author>
+      <name>Ritesh Patel</name>
+    </author>
+    <author>
+      <name>Sarah Gibson</name>
+    </author>
+    <author>
+      <name>Raphael Attie</name>
+    </author>
+    <author>
+      <name>Francesco Pecora</name>
+    </author>
+    <author>
+      <name>Nour E. Raouafi</name>
+    </author>
+    <author>
+      <name>William H. Matthaeus</name>
+    </author>
+    <author>
+      <name>Yan Yang</name>
+    </author>
+    <author>
+      <name>Chris Gilly</name>
+    </author>
+    <author>
+      <name>Anna Malanushenko</name>
+    </author>
+    <author>
+      <name>Iver H. Cairns</name>
+    </author>
+    <author>
+      <name>Ronnie Killough</name>
+    </author>
+    <author>
+      <name>Jillian Redfern</name>
+    </author>
+    <author>
+      <name>William L. Wells</name>
+    </author>
+    <author>
+      <name>Matt N. Beasley</name>
+    </author>
+    <author>
+      <name>Glenn T. Laurent</name>
+    </author>
+    <author>
+      <name>Robin C. Colaninno</name>
+    </author>
+    <author>
+      <name>Nick R. Waltham</name>
+    </author>
+    <author>
+      <name>J. Marcus Hughes</name>
+    </author>
+    <author>
+      <name>Daniel B. Seaton</name>
+    </author>
+    <author>
+      <name>Samuel Van Kooten</name>
+    </author>
+    <author>
+      <name>Chris Lowder</name>
+    </author>
+    <author>
+      <name>Derek Lamb</name>
+    </author>
+    <summary type="text">The transition from sub-Alfvenic flow in the magnetically-controlled solar corona to the super-Alfvenic solar wind is believed to occur across an extended region of space that has been termed the Alfven zone. In this study we employ new remote sensing observations from NASA's Polarimeter to Unify the Corona and the Heliosphere (PUNCH) to probe the upper edge of this region (~23 -- 32 solar radii). We apply Fourier motion filtering to time sequences of white-light images to separate the dominant outbound flow from inbound (sunward) motions, with the latter serving as an indicator of a sub-Alfvenic medium. The PUNCH field of view spans all (projected) solar latitudes and enables an assessment of inbound flow outside the ecliptic, thereby overcoming a major limitation of in-situ measurements. The results indicate the occasional presence (filling fraction ~0.19) of coherent inbound flows in this region, with characteristic speeds that are consistent with expectations based on modeling and in-situ observations of the Alfven zone. The approach demonstrated in this initial study will be extended in future comprehensive analyses that will aim to map the global structure of the Alfven zone based on refined and expanded PUNCH datasets.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="astro-ph.SR" />
+    <category term="physics.space-ph" />
   </entry>
   <entry>
     <title>Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps</title>
@@ -507,268 +853,5 @@
     <summary type="text">Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>SRCWDNet: Semantic-Relational Cross-Window Dual-Graph Network for Multi-Label Remote Sensing Scene Classification</title>
-    <link href="http://arxiv.org/abs/2611.31135v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.31135v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Fareeha Amir</name>
-    </author>
-    <summary type="text">Multi-label remote sensing scene classification remains a challenging task due to complex spatial-spectral patterns, extreme class imbalance, and inter-label dependencies that are often insufficiently modeled. To address these challenges, we introduce a Semantic-Relational Cross-Window Dual-Graph Network (SRCWDNet), which integrates three key modules: (1) a Cross-Window Attention module that captures local and global visual context through learnable global tokens; (2) a Dual Label-Graph module that adaptively combines statistical co-occurrence graphs and learned semantic-embedding graphs to facilitate label-relational reasoning; and (3) a Neural Classifier Chain that sequentially predicts labels to exploit inter-label dependencies. Evaluated using five-fold cross-validation and trained with an Asymmetric-Graph-Consistency loss, SRCWDNet achieves accuracies of 98.93% and 96.53%, with corresponding F1-scores of 0.9365 and 0.8723 on the MLRSNet and China-MAS50k datasets, respectively, outperforming CNN, transformer, and lightweight baselines. These findings demonstrate that jointly modeling visual attention and adaptive label correlations can substantially improve multi-label remote sensing scene classification, particularly under long-tailed class distributions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 14 pages 11 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Sequential Monitoring of Image Streams Using Energy Statistics</title>
-    <link href="http://arxiv.org/abs/2611.30700v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30700v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Shreetama Bhuniya</name>
-    </author>
-    <author>
-      <name>Sourav De</name>
-    </author>
-    <author>
-      <name>Anik Roy</name>
-    </author>
-    <author>
-      <name>Partha Sarathi Mukherjee</name>
-    </author>
-    <summary type="text">Sequential monitoring of image data is a high-velocity, high-dimensional big data problem in statistics and machine learning, with wide applications in manufacturing industries, satellite imaging, medical diagnostics, and remote sensing. This is a challenging task because image intensity functions are often contaminated by noise and contain discontinuities and other complicated spatial structures. In the literature, a vast majority of image-monitoring methods rely on changes in image intensity values to detect out-of-control images. However, such approaches are often unreasonable in applications where insignificant changes in image contrast or background intensity should not indicate an out-of-control image as long as the boundaries of the image objects remain unchanged. In this article, we propose a nonparametric Phase II image-monitoring procedure based on energy distance that directly monitors changes in the distribution of image boundaries. The proposed method constructs a moving-window energy-distance-based control statistic by comparing the distribution of recently observed image boundaries with that of a fixed in-control reference sample. The central idea behind the proposed boundary-based approach is twofold: first, to reduce the dimensionality of high-resolution images by retaining relevant edge information, and second, to provide a robust monitoring procedure that is less sensitive to insignificant smooth changes in image intensity. The proposed construction offers a computationally efficient distributional approach to image monitoring without requiring a parametric model for out-of-control images. Theoretical justifications and superior performance in numerical comparisons ensure that the proposed control chart can be useful to many researchers and practitioners.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="stat.AP" />
-  </entry>
-  <entry>
-    <title>OCCA-Seg: Object and Channel Context Aggregation for Semantic Segmentation of Remote Sensing Images</title>
-    <link href="http://arxiv.org/abs/2611.30267v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30267v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Gang Yang</name>
-    </author>
-    <author>
-      <name>Si Chen</name>
-    </author>
-    <author>
-      <name>Quan Zhou</name>
-    </author>
-    <author>
-      <name>Jiangchuan Li</name>
-    </author>
-    <summary type="text">Semantic segmentation, which assigns a class label to each pixel, is a key task in computer vision. However, semantic segmentation of remote sensing images (RSIs) remains challenging because of complex scenes and objects at multiple scales, which limits segmentation accuracy. To address these challenges, we propose a context aggregation scheme called object and channel context aggregation (OCCA), consisting of three components: object contextual attention module (OCAM), channel contextual attention module (CCAM), and aggregation module (AM). Firstly, motivated by the observation that each pixel shares the class label of the object to which it belongs, object-level context represents each pixel through aggregating context from its corresponding object class. Secondly, because feature channels are correlated with object categories, channel-wise context models channel-wise contextual dependencies conditioned on object categories. Finally, the context information from OCAM and CCAM are fed into AM and used to weight and modulate the object context, enhancing the discriminative ability of the segmentation model. The experiments on several public remote sensing datasets including LoveDA, UAVid, ISPRS Potsdam, and Vaihingen datasets demonstrate competitive improvements over existing methods.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Benchmarking Geospatial Foundation Models under Calibrated Label Errors</title>
-    <link href="http://arxiv.org/abs/2611.30215v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30215v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Mollah Md Saif</name>
-    </author>
-    <author>
-      <name>Showrin Rahman</name>
-    </author>
-    <author>
-      <name>Anindya Majumder</name>
-    </author>
-    <author>
-      <name>Sowad Rahman</name>
-    </author>
-    <author>
-      <name>Md. Golam Rabiul Alam</name>
-    </author>
-    <summary type="text">Earth-observation labels from maps, older products or hurried annotation arrive misaligned, coarse, loosely outlined or incomplete. Geospatial foundation models (GFMs) are nevertheless benchmarked with labels taken as correct. A practitioner therefore cannot tell which encoder to choose when the labels are imperfect. We present a benchmark protocol for fine-tuning under such labels. Four spatially structured error types are calibrated to equal label mIoU and applied identically to every model and seed. Every contrast is paired and read against an equivalence margin of $\pm 3$ points and a minimum detectable effect. We apply it to nine encoders, six decoder heads and ten datasets. In an exploratory reading at a matched learning rate the satellite-pretrained and web-pretrained DINOv3 encoders are equivalent within the margin on 8 of 9 datasets. Multispectral GFMs and an ImageNet ResNet-50 are equivalent within the margin on about half of them. Labels with random offsets cost the least at equal label quality. Under other decoder heads the verdicts mostly hold on FLAIR-2 and are decoder dependent on HLS Burn Scars. On four of five real label pairs the real label costs more than its matched simulated type. No choice of pretraining data makes an encoder consistently more robust, so the encoder is better chosen by its accuracy under imperfect labels.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 100 pages (15 pages main text and references, 85 pages appendix), 78 figures, 68 tables. Extended version including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness</title>
-    <link href="http://arxiv.org/abs/2611.30198v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30198v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Parastoo Farajpoor</name>
-    </author>
-    <author>
-      <name>Mohammadreza Narimani</name>
-    </author>
-    <summary type="text">Geospatial foundation models can reuse information learned from large Earth-observation archives, but their value for climate resilience depends on whether that information transfers to unfamiliar events, regions and observing conditions. This review connects advances in deep learning with the evidence needed for hazard monitoring and early warning. A descriptive audit of 137 full-text hazard-application studies is interpreted alongside a separate corpus of 37 model and benchmark records. Ninety-eight application studies reported an out-of-distribution experiment, whereas headline evaluations included held-out events in 31 studies, regions in 25 and sensors in only two. None of the ten studies coded for geospatial foundation-model fine-tuning used sensor holdout as a headline test. Uncertainty-related methods were recorded in 16 studies, including two with explicitly calibrated probabilistic output. These overlapping counts describe evaluation practice within the coded corpus, not a ranking of model families. We distinguish Earth-observation representation learning from atmospheric forecasting and examine how labels, observability, forecast lead time and decision requirements constrain their contribution across flood, wildfire, drought, heat, cryosphere and cascading-hazard applications. We then develop a decision-backward evaluation framework: define the action and information available when it must be taken, reproduce the relevant shift, retain a matched task-specific baseline, and report misses, false alarms, reliability and end-to-end latency. The framework turns transferability from a broad model claim into a testable requirement for climate adaptation and risk management.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 16 pages, 8 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Survey&lt;/p&gt;</content>
-    <category term="Image and Video Processing" />
-    <category term="Machine Learning; Atmospheric and Oceanic Physics; Geophysics" />
-  </entry>
-  <entry>
-    <title>Designing Incoherent Multispectral Diffractive Optical Networks for Satellite Image Classification</title>
-    <link href="http://arxiv.org/abs/2611.30079v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30079v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Xilin Yang</name>
-    </author>
-    <author>
-      <name>Md Sadman Sakib Rahman</name>
-    </author>
-    <author>
-      <name>Ryan Lee</name>
-    </author>
-    <author>
-      <name>Aydogan Ozcan</name>
-    </author>
-    <summary type="text">Optical neural networks and diffractive optical computing provide a promising route for performing task-specific inference with high parallelism and lightweight electronic post-processing. These advantages are especially attractive for multispectral satellite imaging, where conventional workflows rely on transmitting high-dimensional image cubes to the ground for downstream electronic analysis. Here, we introduce a computationally efficient surrogate model-guided framework for designing incoherent multispectral diffractive optical networks that directly output class probabilities onboard, eliminating the need to capture and transfer the full multispectral data cube for ground-side inference. We first train a physically compatible surrogate model, represented by a non-negative fully connected model that accommodates a generalized detector readout, yielding a task-specific non-negative multispectral intensity transformation that can be transferred to an optical processor. We then synthesize its diffractive counterpart through data-free point-spread-function-based optimization under spatially incoherent illumination. Using this approach, we numerically demonstrate a six-spectral-channel diffractive classifier for tri-class satellite-scene recognition, achieving a blind-testing accuracy of 79.8% for artificial surface, water body, and vegetated land images, closely approaching the 81.8% accuracy of its surrogate. We further demonstrate a more compact three-spectral-channel design that numerically achieves 72.7% blind-testing accuracy, compared with 75.1% for its corresponding surrogate model. This surrogate model-guided strategy provides a practical pathway for designing compact, task-specific incoherent multispectral optical processors for resource-constrained remote-sensing inference.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 Pages, 5 Figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="physics.optics" />
-    <category term="Neural and Evolutionary Computing; physics.app-ph" />
-  </entry>
-  <entry>
-    <title>SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation</title>
-    <link href="http://arxiv.org/abs/2611.29919v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.29919v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Qingmei Li</name>
-    </author>
-    <author>
-      <name>Xiaoya Fan</name>
-    </author>
-    <author>
-      <name>Juepeng Zheng</name>
-    </author>
-    <author>
-      <name>Jianxi Huang</name>
-    </author>
-    <author>
-      <name>Haohuan Fu</name>
-    </author>
-    <summary type="text">Open-vocabulary semantic segmentation enables the recognition of arbitrary categories through natural language descriptions and has recently been extended from natural images to remote sensing. However, existing approaches primarily focus on three-channel optical imagery or limited-band multispectral data, while pretrained vision-language models (VLMs) struggle to directly exploit the rich spectral information of hyperspectral imagery (HSI) without additional adaptation. More importantly, different land-cover categories rely on distinct spectral cues, which may be weakened by uniform fusion. To address these challenges, we propose SpectralRoute, a training-free framework for open-vocabulary hyperspectral segmentation. Specifically, we construct complementary spectral views from HSI and enrich category descriptions with external spectral knowledge, enabling frozen vision-language models to extract diverse spectral-semantic responses. We then introduce a class-adaptive spectral routing mechanism that selectively amplifies discriminative spectral responses for each category, overcoming the limitations of uniform fusion. Furthermore, physical spectral priors are incorporated to refine predictions for visually similar land-cover categories. Experiments on three hyperspectral benchmarks demonstrate that SpectralRoute consistently outperforms state-of-the-art methods without additional training.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>LimoBench: How Street Smart Are Large Language Models?</title>
-    <link href="http://arxiv.org/abs/2611.31682v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.31682v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Gautam Choudhary</name>
-    </author>
-    <author>
-      <name>Jack Peng</name>
-    </author>
-    <author>
-      <name>Udesh Kumarasinghe</name>
-    </author>
-    <author>
-      <name>Rachel Rafik</name>
-    </author>
-    <author>
-      <name>Yousef Hammad</name>
-    </author>
-    <author>
-      <name>Ahmed Samy</name>
-    </author>
-    <author>
-      <name>Walid G. Aref</name>
-    </author>
-    <summary type="text">Large language models (LLMs) have transformed how humans interact with information, enabling natural-language interfaces across various domains. They are increasingly deployed for geospatial applications including map-based question answering, location-based services, and natural-language interfaces to spatial databases. But are LLMs truly location-aware, able to reliably interpret and precisely answer location queries involving real-world coordinates, points of interest (POIs), and geospatial distances? To answer this concretely, we present LimoBench, a street-level benchmark of 82 natural-language location queries over seven canonical spatial operations: geocoding, reverse geocoding, routing, directionality, range search, $k$-nearest-neighbor search, and spatial join. The queries are grounded in real map data of West Lafayette, Indiana, and are graded by location and semantic complexity. They are designed to probe LLMs' street-level spatial awareness, from simple lookups to multi-step spatial reasoning. We also present Limo, an approach based on the Model Context Protocol (MCP) that enhances the location awareness of LLMs. Limo grounds LLMs in PostGIS-backed spatial data through a compact set of tools. We find that ungrounded models mostly achieve single-digit accuracy (3.1% for GPT-6 Luna) across different spatial operations. In contrast, the same models achieve near-perfect accuracy (99.3% for GPT-6 Luna) when given access to Limo's spatial tools through MCP. Current LLMs thus have limited and unreliable street-level spatial knowledge, while grounding provides accurate answers at modest overhead (+0.2 s latency, 7.7$\times$ tokens, and 2.2$\times$ cost for GPT-6 Luna). We release the benchmark, Limo toolset, and evaluation code to encourage the community to evaluate their own location-aware LLM approaches.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 7 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-    <category term="cs.CL; cs.DB" />
-  </entry>
-  <entry>
-    <title>GDD: A Remote Sensing Image Deepfake Detection and Manipulation Localization Dataset</title>
-    <link href="http://arxiv.org/abs/2611.31487v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.31487v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Jacob Arndt</name>
-    </author>
-    <author>
-      <name>Philipe Dias</name>
-    </author>
-    <author>
-      <name>Debvrat Varshney</name>
-    </author>
-    <author>
-      <name>Sudarshan Srinivasan</name>
-    </author>
-    <author>
-      <name>Dalton Lunga</name>
-    </author>
-    <summary type="text">Verifying image authenticity is a critical need for a variety of applications and decision-making in the remote sensing (RS) domain, yet it is becoming more challenging as advancements in generative AI enable producing increasingly realistic synthetic overhead data. However, existing RS deepfake benchmarks prioritize sheer volume at the expense of visual realism and diversity, while also lacking rigorous out-of-distribution (OOD) testing protocols to evaluate real-world robustness. To address this, we introduce the Geospatial Deepfakes Dataset (GDD), a benchmark for RS deepfake detection and manipulation localization. Rather than relying on uncurated, redundant synthetic generation, GDD comprises images across diverse modern generative models and real image sources, alongside manipulations from diffusion inpainting, splicing, and copy-move operations. Crucially, GDD establishes an OOD evaluation protocol for deepfake detection comprising unseen real image sources and generative models. We benchmark five deepfake detectors and two localization models across intra- and cross-dataset regimes and reveal that detectors trained on high-volume, uncurated benchmarks overfit to dataset-specific artifacts, whereas training on GDD yields superior cross-dataset generalization despite its compact scale. This benchmarking also exposes critical failure modes in current state-of-the-art methods. Combined, GDD and its evaluation protocol establish a high-quality standard for developing and stress-testing detection and localization models in this safety-critical RS domain. The dataset is publicly available.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Tissot indicatrix for location encoders: Characterizing local distortion in learned geographic embeddings</title>
-    <link href="http://arxiv.org/abs/2611.29249v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.29249v1</id>
-    <published>2026-11-22T00:00:00Z</published>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <author>
-      <name>Guofeng Cao</name>
-    </author>
-    <author>
-      <name>Gengchen Mai</name>
-    </author>
-    <summary type="text">With the increasing adoption of geographic artificial intelligence, location encoders are widely used to map geographic coordinates to learned embeddings for tasks in Earth observation and geospatial modeling. Similar to map projections, location encoders can distort geographic space, that is, equal-distance displacements in different directions can result in unequal embedding changes. However, such distortion remains largely unexamined, and it can propagate into downstream applications. We adapt Tissot's indicatrix, a cartographic tool for map projection distortion, to characterize this distortion. At each location, we compare encoder outputs at equal distances in 32 directions and fit a tensor, represented by an ellipse, whose elongation (anisotropy) and orientation describe the local distortion. The fit requires only encoder outputs without access to model internals and is validated against references with known geometry. By applying the method to thirteen released checkpoints of five encoder families, we find that distortions vary across space and inherit the input geometry to varying degrees, closely in GeoCLIP with its Equal Earth input (anisotropy correlation of 0.88) and weakly or moderately in the other encoders. The distortion also affects the locations an encoder treats as neighbors. Within 1km of 20 query sites, the 40 nearest neighbors in geographic and embedding space overlap by a median of only 57.5--87.5% across the checkpoints, while the fitted ellipses select exactly the same embedding neighbors in 265 of 299 comparisons. These findings provide a geographic basis for assessing location encoders, and the accompanying eTissot package implements the methods for user-specified encoders.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>MQCODet: Modality Quality-Guided Collaborative Optimization for UAV-Based RGB-T Tiny Pedestrian Detection</title>
-    <link href="http://arxiv.org/abs/2611.28850v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.28850v1</id>
-    <published>2026-11-21T00:00:00Z</published>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <author>
-      <name>Hui Li</name>
-    </author>
-    <author>
-      <name>Jianbo Ma</name>
-    </author>
-    <author>
-      <name>Hui Luo</name>
-    </author>
-    <author>
-      <name>Guanglin Qi</name>
-    </author>
-    <author>
-      <name>Zhixing Wang</name>
-    </author>
-    <author>
-      <name>Haorui Zuo</name>
-    </author>
-    <author>
-      <name>Jianlin Zhang</name>
-    </author>
-    <summary type="text">Unmanned aerial vehicle (UAV)-based RGB-thermal (RGB-T) remote sensing provides complementary visual and thermal information for pedestrian perception under complex aerial observation conditions. However, detecting tiny pedestrians in UAV-based RGB-T imagery remains challenging due to cross-modal spatial heterogeneity, manifested as modality quality imbalance and spatial position misalignment. Existing RGB-T detectors primarily address these challenges at the feature fusion stage, without establishing an effective coupling between feature fusion and object localization, potentially resulting in suboptimal detection performance. To address this limitation, we introduce a Modality Quality-Guided Collaborative Optimization Detector (MQCODet), which extends modality quality from a fusion prior to a localization supervision cue. Specifically, we propose a Dynamic Calibration and Region-Aware Fusion (DCRF) module that progressively refines cross-modal spatial alignment and performs region-aware fusion to generate reliable multi-scale features and a scene-level modality quality prior. We further design an Efficient Contextual Interaction (ECI) encoder to enhance multi-scale feature interaction while preserving fine-grained spatial details. Moreover, we propose a Modality-Aware Adaptive (MAA) loss that incorporates the modality prior and object scale to adaptively balance spatial consistency and geometric similarity for localization supervision. Extensive experiments demonstrate that MQCODet surpasses state-of-the-art methods on two UAV-based RGB-T tiny pedestrian detection benchmarks while achieving real-time inference on the edge platform.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

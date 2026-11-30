@@ -30265,5 +30265,43 @@
     "_added_date": "2026-11-26",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-11-26",
+    "Month": 11,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2611.36536v1",
+    "Abstract": "Earth Observation (EO) satellites continuously collect image time series, capturing changes and context at multiple temporal and spatial scales, from multi-year growth across whole forests, through seasonal cycles in individual crop fields, to sudden floods along a single riverbank. Current models encode these inputs at a single, fixed spatiotemporal resolution. One size does not fit all tasks: high resolution may be inefficient, low resolution may be inaccurate, and in reality the level of detail needed varies across space and time. We thus propose Mixed Spatiotemporal Resolution (MiSTR) for accurate and efficient adaptive computation of transformers for EO. First, a full low-resolution pass provides coarse features and predictions, and selects where and when higher resolution is needed. Then, a sparse high-resolution pass adds tokens at the selected spatiotemporal points to refine the predictions. Across five datasets spanning crop-type segmentation (PASTIS, PLANTEUR), biomass (BioMassters) and yield regression (YieldSAT), and flood detection (GEOID-Flood), MiSTR achieves a better computation--performance tradeoff than fixed-resolution processing, and outperforms token merging, adaptive tokenization, and feature upsampling methods developed for RGB images and videos. On long-series flood tracking, MiSTR outperforms fixed-resolution processing with $7\\times$ less computation. Code is available at https://github.com/timgzhou/MiSTR.",
+    "code": "https://github.com/timgzhou/MiSTR",
+    "Publication": "2 pages, 20 figures",
+    "BibTex": "@article{zhou2026mistr,\n  title={MiSTR: Adaptively Mixing Spatiotemporal Resolution for Satellite Image Time Series},\n  author={Tim G. Zhou and Anthony Fuller and Avery Ma and Geoff Pleiss and Evan Shelhamer},\n  journal={arXiv preprint arXiv:2611.36536v1},\n  year={2026},\n  url={http://arxiv.org/abs/2611.36536v1}\n}",
+    "Authors": "Tim G. Zhou, Anthony Fuller, Avery Ma, Geoff Pleiss, Evan Shelhamer",
+    "_added_date": "2026-11-30",
+    "Category": "Method",
+    "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-11-26",
+    "Month": 11,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "FocusEarth: Where to Look and What to Preserve for Ultra-High-Resolution Remote Sensing VQA",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2611.36278v1",
+    "Abstract": "Ultra-high-resolution (UHR) remote sensing visual question answering (RS-VQA) requires interpreting fine-grained local details within their global spatial context under limited visual-token budgets. Region selection identifies where relevant evidence may lie, but does not determine which encoded features to retain when compressing the full scene. We propose FocusEarth, a training-free framework that couples where to look in the source image with what to preserve in the encoded visual representation. Entity and context descriptions derived from each question capture the objects of interest and their spatial relationships. Multiple frozen image-text encoders score full-region and local views of candidate source regions. Their scores are standardized and their regional distributions matched in entropy before fusion, allowing complementary responses to guide selection under a fixed region budget. The selected source regions are then mapped onto the encoded feature grid of a resized full-scene image. Their corresponding features are retained individually, while the remaining features are spatially aggregated, preserving selected evidence within a compact, spatially aligned representation. Across four UHR RS-VQA benchmarks, the method ranks first in overall accuracy on three. On MME-RealWorld-RS, it improves direct Qwen3-VL-8B inference by 13.80 percentage points while reducing visual-token count by 54.0% and answering-stage latency by 49.0%, with region scoring and selection precomputed offline. The code is available at https://github.com/sun-wanghao/FocusEarth.",
+    "code": "https://github.com/sun-wanghao/FocusEarth",
+    "Publication": "13 pages, 10 figures",
+    "BibTex": "@article{sun2026focusearth,\n  title={FocusEarth: Where to Look and What to Preserve for Ultra-High-Resolution Remote Sensing VQA},\n  author={Wanghao Sun and Nanqing Liu and Yu Sun and Zhanxuan Hu and Qi Ming and Heng-Chao Li},\n  journal={arXiv preprint arXiv:2611.36278v1},\n  year={2026},\n  url={http://arxiv.org/abs/2611.36278v1}\n}",
+    "Authors": "Wanghao Sun, Nanqing Liu, Yu Sun, Zhanxuan Hu, Qi Ming, Heng-Chao Li",
+    "_added_date": "2026-11-30",
+    "Category": "Method",
+    "_tasks": "VQA"
   }
 ]

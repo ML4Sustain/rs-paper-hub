@@ -4,12 +4,52 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-11-27T09:21:21Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 8 entries</subtitle>
+  <updated>2026-11-30T04:45:28Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model</title>
+    <link href="http://arxiv.org/abs/2611.35966v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.35966v1</id>
+    <published>2026-11-26T00:00:00Z</published>
+    <updated>2026-11-26T00:00:00Z</updated>
+    <author>
+      <name>Bruno Sánchez-Andrade Nuño</name>
+    </author>
+    <author>
+      <name>Soumya Ranjan Mohanty</name>
+    </author>
+    <author>
+      <name>Daniel Wiesmann</name>
+    </author>
+    <author>
+      <name>Mason Grimshaw</name>
+    </author>
+    <author>
+      <name>Dan Hammer</name>
+    </author>
+    <author>
+      <name>Samuel Barrett</name>
+    </author>
+    <author>
+      <name>Konstantin Klemmer</name>
+    </author>
+    <author>
+      <name>Avery Cohn</name>
+    </author>
+    <author>
+      <name>Laura Chen</name>
+    </author>
+    <summary type="text">Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone generalizing across tasks. Clay v1.5 is an open (Apache-2.0), 311M-parameter ViT-L/8 masked autoencoder for Earth observation. It is conditioned on band wavelengths and ground sample distance (GSD), so one frozen checkpoint embeds optical and SAR band combinations across resolutions. It was pretrained on 72.1M 256x256 pixel chips from seven public collections (LINZ, NAIP, Sentinel-1/2, Landsat 8/9 L1 and L2, and MODIS). The Clay project released it in November 2024 without a technical report until this one. We document the released model and its two-stage training. We evaluate the model on 43 benchmarks (0.1-300 m GSD, 2-21 bands). We take classification scores from an independent leaderboard, run Clay v1.5's segmentation through the same harness, and run the tasks the leaderboard does not cover ourselves. General RGB backbones lead on RGB scenes. Multi-temporal Sentinel models lead on seasonal crop, land-cover, and tree-genus tasks, where Clay is weakest. Clay's median score on the leaderboard's 15 classification datasets is 98% of the best model, and its median over all 43 benchmarks is 94%. With a frozen linear probe, it leads two 0.1-1 m segmentation tasks, where models with multi-scale decoders score higher. We close with four lessons from two years of use, on decoders, readout and cross-sensor alignment, dimensionality reduction, and probe choice.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 12 pages, 1 figure&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
   <entry>
     <title>Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models</title>
     <link href="http://arxiv.org/abs/2611.34240v1" rel="alternate" type="text/html" />
@@ -144,82 +184,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Benchmarking Geospatial Foundation Models under Calibrated Label Errors</title>
-    <link href="http://arxiv.org/abs/2611.30215v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30215v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Mollah Md Saif</name>
-    </author>
-    <author>
-      <name>Showrin Rahman</name>
-    </author>
-    <author>
-      <name>Anindya Majumder</name>
-    </author>
-    <author>
-      <name>Sowad Rahman</name>
-    </author>
-    <author>
-      <name>Md. Golam Rabiul Alam</name>
-    </author>
-    <summary type="text">Earth-observation labels from maps, older products or hurried annotation arrive misaligned, coarse, loosely outlined or incomplete. Geospatial foundation models (GFMs) are nevertheless benchmarked with labels taken as correct. A practitioner therefore cannot tell which encoder to choose when the labels are imperfect. We present a benchmark protocol for fine-tuning under such labels. Four spatially structured error types are calibrated to equal label mIoU and applied identically to every model and seed. Every contrast is paired and read against an equivalence margin of $\pm 3$ points and a minimum detectable effect. We apply it to nine encoders, six decoder heads and ten datasets. In an exploratory reading at a matched learning rate the satellite-pretrained and web-pretrained DINOv3 encoders are equivalent within the margin on 8 of 9 datasets. Multispectral GFMs and an ImageNet ResNet-50 are equivalent within the margin on about half of them. Labels with random offsets cost the least at equal label quality. Under other decoder heads the verdicts mostly hold on FLAIR-2 and are decoder dependent on HLS Burn Scars. On four of five real label pairs the real label costs more than its matched simulated type. No choice of pretraining data makes an encoder consistently more robust, so the encoder is better chosen by its accuracy under imperfect labels.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 100 pages (15 pages main text and references, 85 pages appendix), 78 figures, 68 tables. Extended version including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Designing Incoherent Multispectral Diffractive Optical Networks for Satellite Image Classification</title>
-    <link href="http://arxiv.org/abs/2611.30079v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.30079v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Xilin Yang</name>
-    </author>
-    <author>
-      <name>Md Sadman Sakib Rahman</name>
-    </author>
-    <author>
-      <name>Ryan Lee</name>
-    </author>
-    <author>
-      <name>Aydogan Ozcan</name>
-    </author>
-    <summary type="text">Optical neural networks and diffractive optical computing provide a promising route for performing task-specific inference with high parallelism and lightweight electronic post-processing. These advantages are especially attractive for multispectral satellite imaging, where conventional workflows rely on transmitting high-dimensional image cubes to the ground for downstream electronic analysis. Here, we introduce a computationally efficient surrogate model-guided framework for designing incoherent multispectral diffractive optical networks that directly output class probabilities onboard, eliminating the need to capture and transfer the full multispectral data cube for ground-side inference. We first train a physically compatible surrogate model, represented by a non-negative fully connected model that accommodates a generalized detector readout, yielding a task-specific non-negative multispectral intensity transformation that can be transferred to an optical processor. We then synthesize its diffractive counterpart through data-free point-spread-function-based optimization under spatially incoherent illumination. Using this approach, we numerically demonstrate a six-spectral-channel diffractive classifier for tri-class satellite-scene recognition, achieving a blind-testing accuracy of 79.8% for artificial surface, water body, and vegetated land images, closely approaching the 81.8% accuracy of its surrogate. We further demonstrate a more compact three-spectral-channel design that numerically achieves 72.7% blind-testing accuracy, compared with 75.1% for its corresponding surrogate model. This surrogate model-guided strategy provides a practical pathway for designing compact, task-specific incoherent multispectral optical processors for resource-constrained remote-sensing inference.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 Pages, 5 Figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="physics.optics" />
-    <category term="Neural and Evolutionary Computing; physics.app-ph" />
-  </entry>
-  <entry>
-    <title>SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation</title>
-    <link href="http://arxiv.org/abs/2611.29919v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.29919v1</id>
-    <published>2026-11-23T00:00:00Z</published>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <author>
-      <name>Qingmei Li</name>
-    </author>
-    <author>
-      <name>Xiaoya Fan</name>
-    </author>
-    <author>
-      <name>Juepeng Zheng</name>
-    </author>
-    <author>
-      <name>Jianxi Huang</name>
-    </author>
-    <author>
-      <name>Haohuan Fu</name>
-    </author>
-    <summary type="text">Open-vocabulary semantic segmentation enables the recognition of arbitrary categories through natural language descriptions and has recently been extended from natural images to remote sensing. However, existing approaches primarily focus on three-channel optical imagery or limited-band multispectral data, while pretrained vision-language models (VLMs) struggle to directly exploit the rich spectral information of hyperspectral imagery (HSI) without additional adaptation. More importantly, different land-cover categories rely on distinct spectral cues, which may be weakened by uniform fusion. To address these challenges, we propose SpectralRoute, a training-free framework for open-vocabulary hyperspectral segmentation. Specifically, we construct complementary spectral views from HSI and enrich category descriptions with external spectral knowledge, enabling frozen vision-language models to extract diverse spectral-semantic responses. We then introduce a class-adaptive spectral routing mechanism that selectively amplifies discriminative spectral responses for each category, overcoming the limitations of uniform fusion. Furthermore, physical spectral priors are incorporated to refine predictions for visually similar land-cover categories. Experiments on three hyperspectral benchmarks demonstrate that SpectralRoute consistently outperforms state-of-the-art methods without additional training.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>
