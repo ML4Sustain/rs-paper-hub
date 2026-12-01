@@ -4,12 +4,431 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-11-30T09:20:44Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 36 entries</subtitle>
+  <updated>2026-12-01T12:34:37Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 42 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Quantum-Inspired Multispectral Range Finding</title>
+    <link href="http://arxiv.org/abs/2611.41844v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.41844v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Autumn Rose Landwehr</name>
+    </author>
+    <author>
+      <name>Thilini Bamunu Arachchige</name>
+    </author>
+    <author>
+      <name>Elaganuru Bashaiah</name>
+    </author>
+    <author>
+      <name>Markus Allgaier</name>
+    </author>
+    <summary type="text">Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Vertically resolved hyperspectral imaging could resolve complex phenomena in the ocean, atmosphere, ecosystems, and cryosphere. We present a multispectral LiDAR scheme that uses dispersion-assisted time-multiplexed spectroscopy commonly used in quantum optics. We show a tabletop implementation with different spectral separations and range windows with independent ranging of spectral components. The scheme can in principle work at ultra-long range and large spectral bandwidth.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="physics.optics" />
+  </entry>
+  <entry>
+    <title>Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning</title>
+    <link href="http://arxiv.org/abs/2611.41412v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.41412v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Guillaume Astruc</name>
+    </author>
+    <author>
+      <name>Nicolas Gonthier</name>
+    </author>
+    <author>
+      <name>Clément Mallet</name>
+    </author>
+    <author>
+      <name>Loic Landrieu</name>
+    </author>
+    <summary type="text">Earth-observation (EO) foundation models are pretrained on large satellite archives with substantial spatial redundancy. While these archives are often sampled using hand-designed geographic and metadata-based rules, they are rarely curated semantically, despite the success of this approach in computer vision. We investigate the impact of data curation on self-supervised EO pretraining and introduce GeoSelect, a simple, training-free semantic curation method tailored to EO. In a single pass over the features of a frozen EO foundation model, GeoSelect selects a fixed-size subset that promotes both global diversity, across observations, and local diversity, within each observation, measured from its patch features. To evaluate curation independently of the pretrained representation used for selection, we establish a common protocol in which a new model is pretrained from scratch on each selected subset and evaluated by linear probing across an array of classification and segmentation benchmarks. On the global Sentinel-2 Major-TOM archive, pretraining on only $1\%$ of the data improves mean performance by $+2.4$ points in classification and $+2.2$ mIoU in segmentation, outperforming geographic, metadata-based, and standard semantic curation baselines. These gains persist across curation budgets and SSL objectives, and extend across sensing modalities. GeoSelect also generalizes to the multi-temporal archive S2-NAIP, where it also retains its performance with only $1\%$ of the data. Our results show that semantic curation can improve EO representation quality while reducing the pretraining archive by two orders of magnitude. The curation pipeline and curated subsets are available at https://github.com/gastruc/GeoSelect.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/gastruc/GeoSelect"&gt;https://github.com/gastruc/GeoSelect&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>EO-JEPA: Learning Long-Horizon Dynamics of Earth Observation</title>
+    <link href="http://arxiv.org/abs/2611.41220v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.41220v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Diaa Addeen abuhani</name>
+    </author>
+    <author>
+      <name>Mohamed Atef Abouelhadid</name>
+    </author>
+    <author>
+      <name>Muhammad Akhtar Munir</name>
+    </author>
+    <author>
+      <name>Hiyam Debary</name>
+    </author>
+    <author>
+      <name>Fahad Shahbaz Khan</name>
+    </author>
+    <author>
+      <name>Salman Khan</name>
+    </author>
+    <summary type="text">Forecasting land-surface responses to weather over months to years remains challenging, particularly during droughts and heat extremes. Pixel-space models devote capacity to unpredictable visual variations, such as clouds and atmospheric noise, and often drift towards seasonal patterns during long autoregressive rollouts. We introduce EO-JEPA, which formulates earth observation forecasting as action-conditioned latent world modeling, representing the land surface as a latent state and meteorology as an exogenous conditioning signal. Predictions evolve entirely in latent space, with pixels decoded only at the output. EO-JEPA achieves the highest ENS among learned models on Extreme Summer and the 200- and 700-day EarthNet2021 tracks, improving by 1.7, 0.8, and 4.4 points, respectively. It also doubles the correlation between predicted and observed inter-annual vegetation changes under contrasting weather. Our work establishes latent-state rollout as a practical alternative to pixel-space autoregression for forecasting weather-dependent land-surface dynamics over extended horizons.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval</title>
+    <link href="http://arxiv.org/abs/2611.41201v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.41201v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Roy Hachnochi</name>
+    </author>
+    <author>
+      <name>Bolous Jaber</name>
+    </author>
+    <author>
+      <name>Vered Silverman</name>
+    </author>
+    <author>
+      <name>Yotam Gigi</name>
+    </author>
+    <author>
+      <name>George Leifman</name>
+    </author>
+    <author>
+      <name>Tomer Shekel</name>
+    </author>
+    <author>
+      <name>Genady Beryozkin</name>
+    </author>
+    <summary type="text">Contrastive Vision-Language Models (VLMs) have shown remarkable success in general visual understanding. However, reusing these methods without adapting them to the unique properties of Remote Sensing (RS) tasks undermines their real-world utility. Benchmarks capture the essence of these unique RS tasks and, beyond quantifying downstream utility, critically steer a model's optimization trajectory. Yet, while many RS models use in-domain training data, they are rarely evaluated on the multi-retrieval nature of Earth observation, where a single satellite tile contains multiple co-occurring geographic entities satisfying diverse queries, and a localized query matches numerous instances across a global archive. Benchmarks based on classification and single-instance retrieval provide valuable metrics, but sole reliance on them rewards macroscopic scene heuristics over granular visual analysis, steering models away from optimal real-world performance. Moreover, the contrastive CLIP-style objective favors holistic, scene-level descriptions over the localized, object-centric queries common in multi-retrieval tasks. To optimize contrastive VLMs for real-world performance, we establish a new benchmark suite closely aligned with Earth observation tasks, formalizing evaluation as a continuous precision-ranked retrieval task. In tandem, we present a remote-sensing foundation VLM trained on over 200 million examples. By combining Gemini-generated dense captions, landmark metadata, and localization cues, our setup recognizes fine-grained spatial configurations across dense candidate pools. Evaluations across 224x224 and native 512x512 resolutions show that our model substantially outperforms state-of-the-art baselines on multi-retrieval benchmarks while matching or surpassing leading models on canonical classification and single-instance retrieval datasets.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images</title>
+    <link href="http://arxiv.org/abs/2611.41003v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.41003v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Wentao Li</name>
+    </author>
+    <author>
+      <name>Danpei Zhao</name>
+    </author>
+    <author>
+      <name>Bo Yuan</name>
+    </author>
+    <author>
+      <name>Tian Li</name>
+    </author>
+    <author>
+      <name>Zhenwei Shi</name>
+    </author>
+    <summary type="text">Fine-grained object detection (FGOD) in remote sensing requires accurate localization and fine-grained recognition under subtle visual differences. Current query-based detectors enable NMS-free inference through one-to-one set prediction, but their sparse positive supervision makes fine-grained recognition difficult. To mitigate this limitation, we propose SPMR, a framework that combines set prediction with multi-positive recognition for remote sensing FGOD. SPMR separates class-agnostic proposal generation from fine-grained recognition and applies different supervision to the two stages. The Sparse Oriented Proposal Network (SOPN) generates sparse class-agnostic oriented proposals and estimates their objectness under one-to-one set supervision. The Query-Aware Refinement Head (QARH) then performs proposal-level fine-grained recognition with quality-aware multi-positive supervision. During inference, Dual-Stage Consensus Scoring (DSCS) fuses the objectness score from SOPN with the fine-grained class score from QARH to produce final predictions without NMS. Experiments on MAR20, ShipRSImageNet, and FAIR1M show that SPMR outperforms representative NMS-free oriented detectors and remains competitive with strong two-stage FGOD methods. Specifically, SPMR obtains 85.82 AP on MAR20, 75.40 AP on ShipRSImageNet, and 52.12 AP on FAIR1M-v2.0. Code is available at: https://github.com/AIRVIC-Lab/SPMR.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/AIRVIC-Lab/SPMR"&gt;https://github.com/AIRVIC-Lab/SPMR&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE Transactions on Geoscience and Remote Sensing&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Towards True Multispectral Vision-Language Models for Earth Observation</title>
+    <link href="http://arxiv.org/abs/2611.40970v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40970v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Filip Wolf</name>
+    </author>
+    <author>
+      <name>Blaž Rolih</name>
+    </author>
+    <author>
+      <name>Luka Čehovin Zajc</name>
+    </author>
+    <summary type="text">Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as dino.txt operate only on RGB inputs, ignoring the rich spectral information captured by EO sensors. Moreover, we show that existing multispectral (MS) EO VLMs perform no better with MS than with RGB inputs alone. To address this, we propose LEO, a multispectral EO VLM. We first train an MS visual backbone aligned with DINOv3 during pretraining, so that its MS features can be interpreted by the frozen dino.txt text encoder without any image-text alignment. We then adapt only the vision-side class projection heads on MS image-text pairs, improving zero-shot classification while preserving dense capabilities. Optionally, a patch loss derived from land-cover maps adds dense guidance, yielding LEO$_\text{LC}$. On seven MS open-vocabulary semantic segmentation and zero-shot classification datasets, LEO outperforms the best competing method trained without auxiliary semantic guidance by 7.8 points and DOFA-CLIP, the best competing method trained with it, by 3.1 points, while gaining 5.2 points from MS over RGB inputs. LEO$_\text{LC}$ further extends this lead. Code and models will be released upon acceptance.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;SEG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing</title>
+    <link href="http://arxiv.org/abs/2611.40899v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40899v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Jian Song</name>
+    </author>
+    <author>
+      <name>Hongruixuan Chen</name>
+    </author>
+    <author>
+      <name>Hao Zheng</name>
+    </author>
+    <author>
+      <name>Pengyu Dai</name>
+    </author>
+    <author>
+      <name>Yafei Ou</name>
+    </author>
+    <author>
+      <name>Yuzeng Chen</name>
+    </author>
+    <author>
+      <name>Songxiao Yang</name>
+    </author>
+    <author>
+      <name>Junjue Wang</name>
+    </author>
+    <author>
+      <name>Junshi Xia</name>
+    </author>
+    <author>
+      <name>Ryo Natsuaki</name>
+    </author>
+    <author>
+      <name>Naoto Yokoya</name>
+    </author>
+    <summary type="text">Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, acquisition geometry, and microwave scattering: optical-to-SAR translation typically models none of these explicitly, and many physics-based simulators focus on isolated targets or predefined scenes. We present SynSAR, a scene-scale physics-based SAR simulator for generating deep-learning training data. It builds procedural 3D worlds, square synthetic scenes of terrain, buildings, roads, and vegetation, and forms X-band SAR images through GPU ray tracing, explicit coherent multi-bounce returns, statistical sub-resolution scattering, and band-limited image formation. It agrees with analytic and statistical references for layover, radar cross sections, and speckle. Each world provides paired optical imagery, land cover maps, height, and validity-aware dense SAR-optical correspondences. Our dataset comprises 11,847 worlds of 154 x 154 m for land cover mapping and height estimation and 198 of 512 x 512 m for registration, with typical resolutions of 0.25-1.4 m. Trained only on SynSAR and tested on real benchmarks, five SAR-optical matchers outperform their counterparts trained on co-registered real pairs by at least 3.5 points in success rate within 10 pixels, and height models outperform cross-city real-trained baselines by 0.74-1.32 m in MAE. Adding SynSAR to limited real supervision improves all three tasks. Controlled experiments reveal how imaging mechanisms affect each task, and digital twins show that SynSAR, unlike a translation baseline, follows the real acquisition geometry. We will release the synthetic dataset and the training and evaluation code.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; 3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing</title>
+    <link href="http://arxiv.org/abs/2611.40887v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40887v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Jian Song</name>
+    </author>
+    <author>
+      <name>Hongruixuan Chen</name>
+    </author>
+    <author>
+      <name>Pengyu Dai</name>
+    </author>
+    <author>
+      <name>Yuzeng Chen</name>
+    </author>
+    <author>
+      <name>Yafei Ou</name>
+    </author>
+    <author>
+      <name>Weihao Xuan</name>
+    </author>
+    <author>
+      <name>Jiaqi Yang</name>
+    </author>
+    <author>
+      <name>Yiming Zhang</name>
+    </author>
+    <author>
+      <name>Junshi Xia</name>
+    </author>
+    <author>
+      <name>Naoto Yokoya</name>
+    </author>
+    <summary type="text">Dense prediction in very-high-resolution (VHR) optical remote sensing requires costly manual annotations. Synthetic worlds provide scalable supervision, yet indiscriminate 3D asset and rendering complexity is costly and does not alone guarantee transfer to real imagery. We introduce TellusLoom, a knowledge-driven framework that encodes domain knowledge as executable world rules--priors, conditional dependencies, and constraints--across five coupled dimensions of world design. Two independent generators, the asset-rich TellusLoom-Detailed (TL-D) and the lightweight, CPU-only TellusLoom-Mini (TL-M), generate imagery with aligned labels for land-cover mapping, height estimation, building change detection, and building instance segmentation, at approximately 9.7x and 382x the generation throughput of SynRS3D, respectively. Their equal mixture (TL-Mix) improves synthetic-only transfer over SynRS3D by 9.15 mIoU in land-cover mapping, reduces height mean absolute error (MAE) by 1.252 m, improves building-change F1 by 10.99 points, and reaches 37.11 mask AP for building instances; it also improves downstream performance when real training labels are scarce. Beyond a fixed dataset, the throughput of TL-M turns procedural generation into an extensible and controllable platform. Extensibility: when new object categories are requested, lightweight category cards generate supervision on demand within hours, without manual 3D modeling or real labels; specialists for 15 such categories exceed the per-category best training-free open-vocabulary method by 13.0 mean IoU on iSAID. Controllability: rule ablations and targeted interventions show how executable rules, texture strength, scene-composition coverage, and observation geometry shape transfer. Together, these findings favor preserving task-relevant world structure over indiscriminately scaling asset complexity. Code and datasets will be released.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD;SEG;3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models</title>
+    <link href="http://arxiv.org/abs/2611.40521v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40521v1</id>
+    <published>2026-11-30T00:00:00Z</published>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <author>
+      <name>Mingzhen Xu</name>
+    </author>
+    <author>
+      <name>Chunyao Wu</name>
+    </author>
+    <author>
+      <name>Liqing Yang</name>
+    </author>
+    <author>
+      <name>Dongchen Si</name>
+    </author>
+    <author>
+      <name>Di Wang</name>
+    </author>
+    <author>
+      <name>Haonan Guo</name>
+    </author>
+    <author>
+      <name>Bo Du</name>
+    </author>
+    <summary type="text">Multimodal large language models (MLLMs) have made substantial advances in visual understanding and natural language interaction, but they make limited use of the rich spectral information in hyperspectral imagery (HSI). Existing models cannot directly process HSI and typically rely on a three-channel input or a compressed spectral representation. Such adaptations weaken fine-grained spectral features and obscure their correspondence with spatial locations, thereby hindering accurate HSI interpretation. We introduce HyperGPT, an MLLM for HSI understanding, together with HyperInstruct (100,918 training QA pairs) and HyperBench (20,000 QA pairs). The dataset comprises 34 fine-grained task groups that assess models' abilities to interpret spectral characteristics, reason about scene semantics and spatial relationships, and infer material composition and abundance. HyperGPT treats HSIs as video data varying along the spectral-channel dimension. It models spectral variation and spatial structure through wavelength-aware spectral positional encoding, spectral-difference residual embeddings, and cross-spectral attention that preserves spatial correspondence. Experimental results show that HyperGPT outperforms existing general-purpose and remote sensing MLLMs on both HyperBench and public benchmarks. Code will be released at https://github.com/Azhenmiddleblock/HyperGPT.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/Azhenmiddleblock/HyperGPT"&gt;https://github.com/Azhenmiddleblock/HyperGPT&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Vernier: Learning to Resolve Subkilometer Surface Weather from Observations</title>
+    <link href="http://arxiv.org/abs/2611.39922v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.39922v1</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <author>
+      <name>Ando Shah</name>
+    </author>
+    <author>
+      <name>Yawen Zhang</name>
+    </author>
+    <author>
+      <name>Favyen Bastani</name>
+    </author>
+    <author>
+      <name>Hadrien Sablon</name>
+    </author>
+    <author>
+      <name>Piper Wolters</name>
+    </author>
+    <author>
+      <name>Joseph Redmon</name>
+    </author>
+    <author>
+      <name>Philipp Hess</name>
+    </author>
+    <author>
+      <name>Troy Arcomano</name>
+    </author>
+    <author>
+      <name>John Chuang</name>
+    </author>
+    <author>
+      <name>Sherrie Wang</name>
+    </author>
+    <author>
+      <name>Oliver Watt-Meyer</name>
+    </author>
+    <author>
+      <name>Gabriel Tseng</name>
+    </author>
+    <summary type="text">Wildfire response, agriculture, and urban heat planning need surface weather forecasts at finer scales than operational models provide, yet at these scales observations exist only at sparse weather stations. We present Vernier, which bias-corrects and downscales 3 km HRRR forecasts of 2 m temperature, 2 m dew point and 10 m wind to a 100 m grid, supervised only by these stations. Vernier learns a residual correction to a physics-based prior that adjusts HRRR for local terrain. A multi-stream encoder combines the forecast, prior and terrain with Earth-observation embeddings, and a surface-anchored decoder adds fine-scale detail. After deterministic training, we finetune Vernier with latent noise and dropout to generate ensembles. At inference, Searchlight uses neighborhood attention to coordinate each member's stochastic variations beyond the training tile, producing seamless fields in one pass per member without retraining. At unseen stations in the held-out year 2026, Vernier's ensembles achieve lower continuous ranked probability score (CRPS) than all compared probabilistic baselines, and their members better reproduce observed differences between nearby stations. Unlike the compared 100 m ensemble baselines, whose members are noisy or speckled, Vernier's members stay coherent. Its ensemble mean reduces HRRR's mean absolute error (MAE) by 59% for wind speed, 26% for temperature and 38% for dew point. Coarsening Vernier's forecasts to the HRRR grid barely changes MAE at stations, but erases much of the wind and temperature structure that lets high-resolution downscaling recover observed local contrasts. Trained on all eligible historical stations, Vernier outperforms all compared operational models in wind-speed and temperature error (MAE and CRPS), while WeatherNext 3 retains a small advantage for dew point. Vernier improves on station-specific calibration in probabilistic forecasts.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 62 pages, 27 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Proximal Soil Mapping in Precision Agriculture: Problem Formulation, Grand Architecture, and Open Research Questions</title>
+    <link href="http://arxiv.org/abs/2611.39398v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.39398v1</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <author>
+      <name>Yann-Méric Sossou</name>
+    </author>
+    <author>
+      <name>Kanji Tanaka</name>
+    </author>
+    <summary type="text">Acquiring high-resolution, spatially explicit soil information is essential for precision agriculture, yet a persistent measurement gap separates sparse, labor-intensive chemical assays from coarse overhead remote sensing. In this paper, we formalize Proximal Soil Mapping under unstructured outdoor conditions as an integrated scientific problem that couples continuous proximal RGB observations with sparse, asynchronous in-situ sensor measurements to infer spatial soil properties and predictive uncertainty. To realize this vision end-to-end, we propose a five-module system architecture centered on SOP Mapping--a standardized field operating and multimodal synchronization protocol--followed by foundation visual representation, uncertainty-aware prediction, geospatial interpolation, and agronomic decision support. We articulate four open research questions (RQ1-RQ4) governing optical observability limits, semantic artifact disentanglement, spatial generalization, and operational scalability. Finally, we ground this agenda in a prototype field deployment ($N = 242$ synchronized samples; Supplementary Material A) and a diagnostic sanity check (Supplementary Material B), verifying non-trivial visual-to-chemical signal recovery for Nitrogen (OOF $R^2 = 0.24$) while demonstrating substantial open research headroom for subsurface macronutrients and spatial mapping.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages (5 pages main text + 13 pages supplementary material), 8 figures, 4 tables&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Robotics" />
+  </entry>
+  <entry>
+    <title>EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation</title>
+    <link href="http://arxiv.org/abs/2611.39279v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.39279v1</id>
+    <published>2026-11-29T00:00:00Z</published>
+    <updated>2026-11-29T00:00:00Z</updated>
+    <author>
+      <name>Buddhi Wijenayake</name>
+    </author>
+    <author>
+      <name>Rohita Mocharla</name>
+    </author>
+    <author>
+      <name>Dhananjaya Jayasundara</name>
+    </author>
+    <author>
+      <name>Vishal M. Patel</name>
+    </author>
+    <summary type="text">Earth observation sensors measure different properties of a scene, but their availability varies across locations and dates. Reconstructing missing observations requires combining the available evidence while accounting for information that remains uncertain. We introduce Evidence-Aware Generative LatEnts (EAGLE) for generation and scene understanding from incomplete observations. EAGLE models encoded optical, SAR and elevation features as noisy linear views of a common latent, so any subset of sensors can be fused in closed form through a linear-Gaussian posterior. From this posterior, a deterministic predictor estimates the latent that the full sensor set would yield, and a conditional flow samples the remaining residual. Modality decoders reconstruct missing observations, while task-specific heads support scene understanding. The fusion model achieves lower reconstruction error than the tested transformer fusion with approximately 56 times fewer fusion parameters. Across four translation tasks, our deterministic predictor followed by the flow network reduces continuous ranked probability score (CRPS) by 6-37% compared with a flow network without a preceding deterministic predictor. Trained on TerraMesh, EAGLE achieves lower mean absolute error (MAE) than COP-GEN and TerraMind on every optical, radar and elevation target in our main comparison across 3,037 MajorTOM scenes, with scores averaged over 20 generated samples. The representation also supports missing-band reconstruction, hyperspectral adaptation, cross-sensor change detection and scene question answering, demonstrating its broader utility across generation and scene understanding.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, including supplementary material. Project page: https://buddhi19.github.io/EAGLE/&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection</title>
+    <link href="http://arxiv.org/abs/2611.38701v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38701v1</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <author>
+      <name>Qirui Guo</name>
+    </author>
+    <author>
+      <name>Libo Wang</name>
+    </author>
+    <author>
+      <name>Yuanchao Su</name>
+    </author>
+    <author>
+      <name>Xianping Ma</name>
+    </author>
+    <author>
+      <name>Xiaokang Zhang</name>
+    </author>
+    <summary type="text">Open-vocabulary change detection (OVCD) localizes changes specified by natural language queries in bi temporal remote sensing imagery. However, visual simi larities between land-cover categories and cross-temporal appearance variations can cause foundation models to mis judge target category or mask coverage, leading to false positives or false negatives. We propose LookBackOVCD, a training-free OVCD framework that uses feedback from a multimodal large language model (MLLM) to correct ini tial predictions before temporal comparison. The MLLM reviews both original images and relevant local regions to reassess target predictions by examining object attributes, surrounding context, and mask coverage. The resulting feedback guides local corrections to semantic responses and prompts a segmentation model to generate or refine masks in each image. A shared evidence pool stores and reuses observations for reference in subsequent judgments. The updated predictions are then compared across dates to produce the change map. Experiments on LEVIR-CD, WHU-CD, SECOND, and SC-SCD demonstrate that Look BackOVCD outperforms existing training-free methods in both building and multi-class change detection.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation</title>
+    <link href="http://arxiv.org/abs/2611.38700v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38700v1</id>
+    <published>2026-11-28T00:00:00Z</published>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <author>
+      <name>Dominik J. Mühlematter</name>
+    </author>
+    <author>
+      <name>Philip Janz</name>
+    </author>
+    <author>
+      <name>Xue Xia</name>
+    </author>
+    <author>
+      <name>Konrad Schindler</name>
+    </author>
+    <author>
+      <name>Helge Aasen</name>
+    </author>
+    <author>
+      <name>Mehmet Ozgur Turkoglu</name>
+    </author>
+    <summary type="text">To make use of Earth observation (EO) foundation models, users must train a task-specific decoder, and often also fine-tune the foundational encoder for their task. This adds computational cost and can lead to overfitting when labeled examples are scarce. We propose an alternative way to employ pretrained foundation models: we show that one can, without any gradient-based optimization, reorganize the geometry of the pretrained feature space such that it becomes decodable with elementary predictors. Using ideas from self-supervised feature learning, we warp the feature space to give it an isotropic Gaussian distribution, and show that in this transformed space accurate predictions can be made with simple kernel-based prediction. The principle generalizes across different EO foundation models and makes it easy to integrate additional features such as DINOv3 as well as classical handcrafted spectral descriptors. Our approach is computationally very cheap and takes only a few minutes to set up. Across multiple EO benchmarks, its performance is comparable to the state of the art (sometimes even better). Moreover, it remains effective in data-scarce and few-shot settings.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; under review&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
   <entry>
     <title>Neurosymbolic disaster assessment from satellite imagery</title>
     <link href="http://arxiv.org/abs/2611.37905v1" rel="alternate" type="text/html" />
@@ -102,8 +521,8 @@
   </entry>
   <entry>
     <title>AdaSeg: Image-Adaptive Configuration for Open-Vocabulary Remote Sensing Semantic Segmentation</title>
-    <link href="http://arxiv.org/abs/2611.37175v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.37175v1</id>
+    <link href="http://arxiv.org/abs/2611.37175v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.37175v2</id>
     <published>2026-11-27T00:00:00Z</published>
     <updated>2026-11-27T00:00:00Z</updated>
     <author>
@@ -220,6 +639,85 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 12 pages, 5 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Information Retrieval" />
+  </entry>
+  <entry>
+    <title>Citywide building structural system mapping from sparse field data using satellite data and machine learning</title>
+    <link href="http://arxiv.org/abs/2611.38238v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38238v1</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <author>
+      <name>Javier Sempere-Hernández</name>
+    </author>
+    <author>
+      <name>Miguel Ureña-Pliego</name>
+    </author>
+    <author>
+      <name>Beatriz González-Rodrigo</name>
+    </author>
+    <author>
+      <name>Beatriz Moya</name>
+    </author>
+    <author>
+      <name>Sebastian Rodriguez</name>
+    </author>
+    <author>
+      <name>Francisco Chinesta</name>
+    </author>
+    <author>
+      <name>Miguel Marchamalo-Sacristán</name>
+    </author>
+    <summary type="text">Seismic exposure inventories are essential bottlenecks for accurate seismic risk assessment and are often incomplete in many regions of the world where building information is scarce or not digitized. This study benchmarks and selects the best machine learning classification model to infer the structural system at the individual building scale from accessible data in three Latin American cities: Guatemala City, San José (Costa Rica), and Santo Domingo (Dominican Republic). For this purpose, worldwide available geospatial data is employed, deriving cost-effective attributes from remote sensing and footprint geometry. Thus, transferability is assessed within and between cities and countries. Within-city accuracy varies widely between cities, mainly with how balanced and how distinct the structural classes of each city are. Transfer to other cities and districts without local training labels outperforms majority-class baselines but is mostly less effective than within-city prediction, and it cannot predict structural systems absent from the training data, such as adobe in Guatemala City. A single model trained on the combined data of the three cities performs close to the city-specific models, and labeling more buildings in a city improves its model only slightly once a few hundred labels are available. These findings show the potential of machine learning based on globally available geospatial attributes to expand seismic exposure inventories, while highlighting the need for local validation.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="cs.CE" />
+    <category term="stat.AP" />
+  </entry>
+  <entry>
+    <title>GeoGrain: Granularity-Aware Layout-to-Image Generation for Small Objects in Remote Sensing Imagery</title>
+    <link href="http://arxiv.org/abs/2611.38211v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38211v1</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <author>
+      <name>Taehwan Kim</name>
+    </author>
+    <author>
+      <name>Jeonghyeok Do</name>
+    </author>
+    <author>
+      <name>Munchurl Kim</name>
+    </author>
+    <summary type="text">Layout-to-image (L2I) generation for remote sensing imagery requires realistic small objects aligned with prescribed oriented bounding boxes (OBBs). However, global box descriptions in prior L2I methods leave local geometry within image-token regions implicit. Coarse, uniform latent grids may also represent small objects with only one or a few image tokens. Together, these constraints hinder the generation of small objects with accurate shapes and orientations. To address these limitations, we present GeoGrain, a granularity-aware L2I framework for precise small-object control in remote sensing imagery. GeoGrain introduces (i) Granularity-Aware Geometry Encoding (GAGE), which constructs layout tokens from global OBB descriptions with local geometric conditions at image-token positions, and (ii) Granularity-Aware Token Expansion (GATE), which subdivides image-token grid cells overlapping the input OBBs, producing finer image tokens while retaining coarse tokens elsewhere. GAGE encodes local OBB geometry on the resulting mixed-resolution grid, aligning each layout token with its corresponding image token. Experiments on the oriented small-object detection datasets SODA-A and AI-TOD-R demonstrate state-of-the-art layout fidelity alongside high generation quality. On these datasets, GeoGrain improves AP over the strongest baseline by 18.6 and 6.3 points, respectively, reaching AP comparable to that measured on real images. Data augmentation with our generated images also improves downstream detection and outperforms augmentation with images from the baselines.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Please visit our project page at https://kaist-viclab.github.io/GeoGrain_site&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Not as Specialized as You Think: Auditing In-Domain Retention after VLM Post-Training</title>
+    <link href="http://arxiv.org/abs/2611.38139v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38139v1</id>
+    <published>2026-11-27T00:00:00Z</published>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <author>
+      <name>Alejandra Perez</name>
+    </author>
+    <author>
+      <name>Anita Rau</name>
+    </author>
+    <author>
+      <name>Chinedu Nwoye</name>
+    </author>
+    <author>
+      <name>Omid Mohareri</name>
+    </author>
+    <author>
+      <name>Muhammad Abdullah Jamal</name>
+    </author>
+    <summary type="text">Post-training is widely used to leverage the broad capabilities of state-of-the-art vision-language models (VLMs) and adapt them to the specific needs of specialized domains, yet the impact of such adaptation on model generalizability within the target domain as a whole remains incompletely understood. Improving performance on the tasks used for adaptation does not establish successful domain specialization: the resulting model can become less capable than its general-purpose counterpart on new tasks within the same domain, which self-defeats the purpose of adaptation. To make this effect measurable, we introduce the In-Domain Retention Audit (IDRA), a training and evaluation framework that exposes these hidden costs by assessing what adapted models retain or forget alongside what they learn. IDRA systematically excludes one task from adaptation, trains on the remaining tasks, and rotates the exclusion across independent runs, measuring changes relative to the original model. We instantiate IDRA across three visually and conceptually distinct domains -- surgery, underwater imagery, and remote sensing -- and compare supervised fine-tuning (SFT), Group Relative Policy Optimization (GRPO), and on-policy self-distillation (OPSD). Our audit surfaces in-domain skill degradation that evaluations on targeted tasks can miss. SFT can achieve large gains but also severe negative transfer, whereas GRPO generally limits degradation without consistently maximizing positive transfer. OPSD also shows mixed transfer behavior, improving some unseen tasks while substantially degrading others. By making these shortcomings measurable, IDRA establishes a practical basis for evaluating successful specialization through both capability acquisition and in-domain retention while challenging the assumption that task-specific post-training necessarily produces broader domain specialization.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <title>LunarGloc: Direct Lunar Global Localization with Renderer in the Loop</title>
@@ -778,291 +1276,32 @@
     <category term="physics.space-ph" />
   </entry>
   <entry>
-    <title>Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps</title>
-    <link href="http://arxiv.org/abs/2611.33019v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33019v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
+    <title>LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking</title>
+    <link href="http://arxiv.org/abs/2611.38041v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.38041v1</id>
+    <published>2026-11-25T00:00:00Z</published>
+    <updated>2026-11-25T00:00:00Z</updated>
     <author>
-      <name>Natalia Chaudhry</name>
-    </author>
-    <author>
-      <name>Muhammad Murtaza Yousaf</name>
-    </author>
-    <summary type="text">Blockchain in conjunction with the Internet of Things (IoT) is changing the management of spatiotemporal data in a way that has never been possible before now. In the process of gathering geospatial and time-stamped data from a large network of IoT devices, data authenticity, accuracy, and timely processing are major issues. Spatiotemporal indexing in a blockchain environment is necessary for ensure quick data retrieval; supporting real time data processing requirement. Blockchain with its decentralized consensus mechanism is a possible solution for preventing data fabrication, unauthorized access, and single point of failure in IoT based spatiotemporal applications. This paper aims to describe how Blockchain and IoT indexing can be combined to enhance the spatiotemporal data management (specifically indexing and querying of data). Literature solutions will be reviewed and compared to highlight challenges and insights for future blockchain-integrated IoT in resilient spatiotemporal data ecosystems.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="cs.DC" />
-  </entry>
-  <entry>
-    <title>Beyond Static Semantics: Instance-Adaptive Vision-Language Alignment for Building Damage Assessment</title>
-    <link href="http://arxiv.org/abs/2611.32777v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32777v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Hang Yin</name>
-    </author>
-    <author>
-      <name>Jiepan Li</name>
-    </author>
-    <author>
-      <name>Hongruixuan Chen</name>
-    </author>
-    <author>
-      <name>Guangyi Yang</name>
-    </author>
-    <author>
-      <name>Wei He</name>
-    </author>
-    <summary type="text">Instance-level building damage assessment (IBDA) from bi-temporal remote sensing imagery remains challenging, as the same damage grade may exhibit diverse visual manifestations across individual buildings. Natural language offers explicit descriptions of physical damage, providing complementary semantic cues beyond discrete category labels. However, existing vision--language approaches have not fully addressed how damage semantics should adapt to local bi-temporal evidence and subsequently serve as instance-specific references for severity discrimination. To bridge this gap, we propose LAMIA-IBDA, a unified vision--language framework that progressively grounds shared damage semantics in local observations and individual buildings. Specifically, Adaptive Text-Visual Alignment (ATVA) enables evidence-adaptive semantic interaction by jointly contextualizing multiple damage descriptions and bi-temporal visual features under reliability-aware attention supervision. Dynamic Instance-Prototype Grounding (DIPG) further associates these contextualized semantics with individual building regions to construct instance-adaptive prototypes for fine-grained damage classification. Instance-level description preferences additionally supervise fusion-stage attention, linking semantic adaptation with instance discrimination. Extensive experiments on xBD and BRIGHT demonstrate state-of-the-art performance across optical--optical and optical--SAR settings. The source code is publicly available https://github.com/Cutensil/LAMIA-IBDA.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/Cutensil/LAMIA-IBDA"&gt;https://github.com/Cutensil/LAMIA-IBDA&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;CD;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>On the Capabilities and Limitations of Zero-Shot Open-Vocabulary Cloud Segmentation</title>
-    <link href="http://arxiv.org/abs/2611.32625v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32625v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Jose Sosa</name>
-    </author>
-    <author>
-      <name>Thomas Gillet</name>
-    </author>
-    <author>
-      <name>Rim Sleimi</name>
-    </author>
-    <author>
-      <name>Albert Abello</name>
-    </author>
-    <summary type="text">Recent advances in vision-language foundation models have enabled open-vocabulary semantic segmentation (OVSS) without task-specific training, offering new opportunities for Earth Observation (EO) applications. However, their capabilities for cloud detection remain insufficiently explored. In this work, we evaluate twelve OVSS approaches across six publicly available EO datasets in a zero-shot setting, i.e., without fine-tuning or adaptation to the target data. We investigate both binary cloud detection and multiclass segmentation, distinguishing between thick clouds, thin clouds, cloud shadows, and background. Our results show differences in performance across models and datasets, with SegEarth-OV3 achieving the highest binary cloud detection performance on four of the six datasets. While several approaches demonstrate promising performance in binary cloud detection, multiclass segmentation remains more challenging, particularly when distinguishing between fine-grained cloud categories. Furthermore, our controlled prompt sensitivity analysis reveals model-dependent responses to alternative textual descriptions, with appearance-oriented prompts benefiting certain approaches while degrading the performance of others. Overall, our findings demonstrate both the potential and current limitations of zero-shot OVSS for cloud detection, establishing a comparative benchmark for future research on generalisable cloud segmentation. Code will be available at: https://github.com/josesosajs/zero-shot-cloudovss.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/josesosajs/zero-shot-cloudovss"&gt;https://github.com/josesosajs/zero-shot-cloudovss&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>RSReasoner: Reformulating and Auditing Geospatial Reasoning Segmentation</title>
-    <link href="http://arxiv.org/abs/2611.32536v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32536v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Xu Zhang</name>
-    </author>
-    <author>
-      <name>Xinpeng Zhang</name>
-    </author>
-    <author>
-      <name>Yunrui Zou</name>
-    </author>
-    <author>
-      <name>Hongliang Chen</name>
-    </author>
-    <author>
-      <name>Xiaotian Jiang</name>
-    </author>
-    <author>
-      <name>Yang Zheng</name>
-    </author>
-    <author>
-      <name>Kaitai Guo</name>
-    </author>
-    <author>
-      <name>Jimin Liang</name>
-    </author>
-    <summary type="text">Geospatial reasoning segmentation aims to localize geographic targets from language requiring semantic inference beyond direct visual perception. However, existing benchmarks often operationalize reasoning as category omission while overlooking attribute mixing, which neglects explicit-category reasoning, introduces perceptual shortcuts, and fails to precisely evaluate reasoning capability. To diagnose and address these limitations, we first reformulate geospatial reasoning segmentation along category expression (explicit vs. implicit) and attribute nature (perceptual vs. inferential), and audit 90,708 queries across existing benchmarks to reveal that pure explicit-inferential queries account for only 0.61% whereas 31.98% mix both attribute types. We then develop a three-stage pipeline that harnesses OpenStreetMap attributes while mitigating geometric and semantic noise to construct RSReasoner, a large-scale dataset of 106,610 images with 213,220 reasoning queries, and RSReasoner-Bench, a diagnostic benchmark of 75,400 queries across four canonical types and controlled variants. Extensive experiments demonstrate that RSReasoner-Bench precisely evaluates model capability across multiple dimensions while exposing shortcut behaviors, and fine-tuning on RSReasoner boosts both reasoning and cross-type generalization. Our findings offer key insights for future geospatial reasoning research and benchmark design. Datasets and code will be released at https://github.com/Ricardo-XZ/RSReasoner.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/Ricardo-XZ/RSReasoner"&gt;https://github.com/Ricardo-XZ/RSReasoner&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>HS-OVSeg: Multi-Granularity Open-Vocabulary Semantic Segmentation in Remote Sensing via Heterogeneous Supervision</title>
-    <link href="http://arxiv.org/abs/2611.32518v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32518v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Wei Huang</name>
-    </author>
-    <author>
-      <name>Chenying Liu</name>
-    </author>
-    <author>
-      <name>Xudong Kang</name>
-    </author>
-    <author>
-      <name>Xiao Xiang Zhu</name>
-    </author>
-    <summary type="text">Open-vocabulary semantic segmentation (OVSS) enables flexible, text-driven mapping of remote sensing (RS) imagery beyond predefined categories. Despite advances in segmentation foundation models, RS-OVSS remains constrained by the scarcity of large-scale, semantically diverse datasets with accurate pixel-level annotations. Meanwhile, existing RS datasets contain abundant scene- and object-level annotations that offer valuable semantic information but lack precise pixel-wise supervision. To exploit these complementary sources, we propose HS-OVSeg, a unified training framework that integrates heterogeneous scene-, object-, and pixel-level supervision for RS-OVSS. Specifically, we generate pixel-wise pseudo-labels using SAM3, conditioned on scene-level class names and object-level class names with bounding boxes. Combined with ground-truth semantic masks, these pseudo-labels enable joint training across all three annotation granularities through LoRA-based fine-tuning of SAM3. Our unified training spans 20 RS datasets, including 3 scene classification, 4 object detection, and 13 semantic segmentation datasets, with 1,000 images from the 7 classification and detection datasets manually annotated for pixel-level evaluation. HS-OVSeg substantially outperforms existing RS-OVSS models across both the 20 training-source and 5 held-out datasets, demonstrating strong multi-granularity segmentation capabilities under heterogeneous supervision. The code will be publicly available upon publication.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;OD;SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals</title>
-    <link href="http://arxiv.org/abs/2611.32505v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32505v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Salman Karim</name>
-    </author>
-    <author>
-      <name>Bahareh Nojabaei</name>
-    </author>
-    <author>
-      <name>Hosein Foroutan</name>
-    </author>
-    <summary type="text">This study integrates satellite remote sensing, groundwater monitoring, and machine learning to map leached-metal-associated hazards at four coal combustion residual (CCR) sites in Virginia, USA. Constituent-specific groundwater concentrations were expressed as Hazard Quotients (HQ) and combined into a composite Hazard Index (HI). Predictors included Sentinel-2 vegetation indices, biophysical parameters, and spatiotemporal metrics (2019-2025), alongside soil, climate, hydrology, topography, and land cover. Six supervised classifiers were evaluated using spatially separated test blocks, feature-set ablation, and leave-one-site-out testing. Higher HQ coincided with lower vegetation indices in 24 of 33 metal-site combinations near monitoring wells (sign test p = 0.007). Well HI was negatively correlated with CIRE and canopy chlorophyll content at three sites (Spearman rho as low as -0.71). Random Forest achieved within-site HI classification accuracies of 0.768-0.924 and higher-HI-class recall of 0.965-0.999. For 34 constituent-site combinations, HQ classification accuracies ranged from 0.775 to 0.989. Environmental covariates generally contributed more predictive information than vegetation features. Removing vegetation predictors did not reduce performance, and distance to the CCR unit alone performed best at one site. Zero-shot cross-site accuracy declined to 0.734-0.749, no better than the majority-class baseline. These findings demonstrate the potential of integrating satellite observations and environmental data with groundwater measurements for site-calibrated spatial hazard screening. The framework identifies indirect environmental associations rather than directly detecting dissolved metals, highlighting the importance of local calibration and independent validation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>EvoSearch: Self-Evolving Active Perception for Wide-Area Geospatial Search</title>
-    <link href="http://arxiv.org/abs/2611.32214v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32214v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Zhenghao Xie</name>
+      <name>Yupan Ding</name>
     </author>
     <author>
       <name>Jing Xiao</name>
     </author>
     <author>
-      <name>Zihao Yu</name>
+      <name>Zhenyuan Zhang</name>
     </author>
     <author>
-      <name>Wanyi Yu</name>
+      <name>Chaofeng Chen</name>
     </author>
     <author>
       <name>Liang Liao</name>
     </author>
     <author>
-      <name>Gui-Song Xia</name>
-    </author>
-    <author>
       <name>Mi Wang</name>
     </author>
-    <summary type="text">Geospatial search is fundamental to resource surveys and environmental monitoring, requiring the discovery of relevant evidence across large geographic areas and multiple spatial scales. Existing active perception methods adaptively select observation locations and scales to improve search efficiency, yet their search trajectories become increasingly long and costly as the search area expands. A key limitation is that final-answer correctness alone provides little guidance on which observations to retain and when to stop, hindering efficient wide-area search. To address this challenge, we propose EvoSearch, a self-evolving active perception framework that co-evolves the perception policy and exploration program to compress search trajectories while preserving answer quality. Specifically, quality-cost comparisons between completed branches from shared evidence train the policy to acquire useful observations, avoid redundant ones, and stop when sufficient evidence is available. Execution feedback from the updated policy then guides exploration-program revision, adapting experience generation to the policy's changing observation needs. We further introduce GeoSearchBench, a benchmark for evaluating search quality and visual processing efficiency through relational search and region search. Experiments demonstrate that EvoSearch shortens search trajectories and substantially reduces visual processing while maintaining overall search quality, supporting scalable active perception for wide-area geospatial search.</summary>
+    <summary type="text">Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and attention drift, where repeated inspections can shift the search away from the target region or the original task. To address these challenges, we propose LongEarth-Seek, a vision-language agent for process-guided active evidence seeking. Specifically, Dual-Path Temporal Selection identifies critical change observations through relation-guided temporal comparisons, distinguishing meaningful transitions from seasonal variations. Same-region Tracking anchors observations across dates to a consistent geographic target, preventing spatial drift during long-horizon evidence seeking. These components are integrated through Process-guided Memory, which maintains verified and unresolved change relations to guide subsequent observations and progressively refine the evolving interpretation. We further introduce LES-Bench, a benchmark covering diverse land-cover types and long-term change dynamics across four progressive reasoning levels. Extensive experiments demonstrate that LongEarth-Seek effectively identifies critical change stages and actively seeks missing observations to refine its interpretation.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Beyond Before-and-After Images: Evaluating Temporal Grounding in a Lightweight VLM for Disaster Assessment</title>
-    <link href="http://arxiv.org/abs/2611.32022v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.32022v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Shubh Garg</name>
-    </author>
-    <author>
-      <name>Pratham Arora</name>
-    </author>
-    <author>
-      <name>Debabrata Ghosh</name>
-    </author>
-    <summary type="text">Bi-temporal satellite imagery is central to disaster assessment: deciding what was damaged requires comparing a pre-event scene with its post-event counterpart. A vision-language model (VLM) can nonetheless appear to answer change questions while relying mainly on the post-event image or on the prompt's temporal framing. We present a controlled diagnostic of temporal grounding and apply it to one lightweight VLM, InternVL3-2B, on DisasterM3: 1,659 optical and SAR image pairs from 41 events and nine disaster types, in event-disjoint partitions, with 9,031 reasoning questions. We compare post-only input, the true pre/post pair, the post image repeated twice, reversed image order, and an unrelated pre-event image. The true pair scores $+0.5$ accuracy points above the repeated-post control (95\% paired bootstrap CI $[-0.2, +1.2]$), and reversing the order changes accuracy by $-0.2$ points ($[-0.8, +0.5]$). Under this protocol we therefore find no measurable benefit from the content of the true pre-event image and little sensitivity to temporal order. The model is not blind to the first image, however: the true pair scores $2.5$ points above a pair whose pre-event image comes from another event ($[+1.6, +3.4]$). State-transition and multi-hop questions remain hard, and optical and SAR inputs show different profiles. We outline temporal scene graphs as a testable next step, not a validated solution, and argue that temporal benchmarks for Earth observation should report whether answers depend on the intended evidence, not only how often they are right.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the CV4EO Workshop&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
     <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Geo-SMILE: Statistical Model-Agnostic Interpretability with Local Explanations for Geospatial Machine Learning</title>
-    <link href="http://arxiv.org/abs/2611.31731v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.31731v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Shadieh Mohammadi</name>
-    </author>
-    <author>
-      <name>Koorosh Aslansefat</name>
-    </author>
-    <summary type="text">Conventional post-hoc explanation methods were developed largely for non-spatial inputs and often provide limited explicit treatment of geographic context. We introduce Geo-SMILE, a model-agnostic framework that distinguishes substantive Feature explanation from geographic-position response through complementary perturbation branches. The Feature branch masks substantive predictors while retaining observed coordinates; the Geo branch relocates geographic units while holding substantive predictors fixed. Following the statistical-distance-weighted surrogate principle of SMILE, input-distribution Wasserstein distances determine coalition locality weights and weighted Ridge surrogates approximate expected black-box predictions. GeoSensitivity, signed in the keep orientation, quantifies fitted-model responses to geographic-player relocation under the specified design. Across crime prediction in Hull, housing-price prediction in Seattle and ride-hailing demand in Chicago, held-out weighted surrogate fidelity ranges from $R_w^2=0.910$ to $0.989$ in the Feature branch and from $0.842$ to $0.906$ in the Geo branch. The framework makes geographic position an explicit object of post-hoc explanation while requiring separate assessment of interpretation, stability and reference dependence.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; This manuscript is derived from MSc by Research thesis work in Computer Science at the University of Hull, United Kingdom. Source code is publicly available&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>The Traveling Salesman Problem with non-convex polygonal neighborhoods: A hybrid Iterated Local Search--Block Coordinate Descent approach</title>
-    <link href="http://arxiv.org/abs/2611.33376v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33376v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Ernesto G. Birgin</name>
-    </author>
-    <author>
-      <name>Paula C. R. Ertel</name>
-    </author>
-    <summary type="text">The Traveling Salesman Problem with Neighborhoods (TSPN) generalizes the classical TSP by requiring a tour to visit a set of regions in the Euclidean plane rather than fixed point coordinates. It has applications in last-mile delivery, surveillance, and remote sensing in precision agriculture. In this paper, we address the Euclidean TSPN with arbitrary, non-convex polygonal neighborhoods---a highly complex setting due to the joint continuous and combinatorial optimization challenges. To solve the continuous subproblem of determining optimal visit points for a given visiting sequence, we propose a Block Coordinate Descent (BCD) method based on solving fast one-dimensional geometric subproblems. Computational experiments demonstrate that BCD computes optimal visit points for a fixed sequence in almost all instances in which optimality is certified, more than six orders of magnitude faster than a commercial solver solving the equivalent Mixed-Integer Quadratically Constrained Programming (MIQCP) formulation. This efficiency enables an effective hybrid Iterated Local Search metaheuristic (ILS-BCD) that thoroughly explores the combinatorial search space at low computational cost. Extensive computational tests on 235 benchmark instances derived from the Generalized TSP (GTSP), with up to 100 neighborhoods, show that ILS-BCD matched or improved upon the best-known GTSP tours in all cases, obtaining strictly shorter tours in 234 instances. On the 80 instances for which optimality is proven, ILS-BCD attains the optimal tour length in all of them, within a relative difference below 0.001%. On 60 larger instances, with as many as 6,325 neighborhoods, ILS-BCD remains competitive up to about 220.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 40 pages, 10 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="math.OC" />
-  </entry>
-  <entry>
-    <title>Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery</title>
-    <link href="http://arxiv.org/abs/2611.33369v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33369v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Damba Koné</name>
-    </author>
-    <author>
-      <name>Sara Mobsite</name>
-    </author>
-    <author>
-      <name>Joris Guérin</name>
-    </author>
-    <author>
-      <name>Élodie Blanchard</name>
-    </author>
-    <author>
-      <name>Thibault Catry</name>
-    </author>
-    <summary type="text">Mangroves are dynamic coastal ecosystems that contribute to carbon storage, coastal protection and biodiversity conservation, but are vulnerable to climate change. Very-high-resolution imagery such as Pléiades enables detailed mangrove mapping but it is costly and have a low revisit rate. Large-scale monitoring requires free and regularly available data such as Sentinel-1 and Sentinel-2 but their spatial resolution poses challenges for detailed mangrove mapping. In this work, we benchmark deep learning approaches for mangrove mapping from Sentinel-1 radar and Sentinel-2 optical imagery using reference maps derived from very-high-resolution Pléiades imagery. We compare four segmentation configurations based on CROMA and BigEarthNet-pretrained ResNet50 representations with different segmentation decoders. We construct a mangrove mapping dataset covering French Guiana, Suriname, and Amapá. CROMA + UPerNet achieves the best performance, with an F1-score of 0.9218 and an IoU of 0.8549. These results highlight the potential of pretrained multimodal Earth observation representations and open Sentinel data to support mangrove resilience through scalable monitoring.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the Tackling Climate Change with Machine Learning (TCCML) Workshop at NeurIPS 2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture</title>
-    <link href="http://arxiv.org/abs/2611.33237v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33237v1</id>
-    <published>2026-11-24T00:00:00Z</published>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <author>
-      <name>Shubhajyoti Das</name>
-    </author>
-    <author>
-      <name>Pritam Bikram</name>
-    </author>
-    <author>
-      <name>Arindam Biswas</name>
-    </author>
-    <author>
-      <name>Samrat Paul</name>
-    </author>
-    <author>
-      <name>Parimal Sinha</name>
-    </author>
-    <author>
-      <name>Bhargab B. Bhattacharya</name>
-    </author>
-    <summary type="text">Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enhance food security by optimizing crop management practices while reducing excessive pesticide use. However, existing frameworks often suffer from high computational overhead and limited capability to model the complex spectral-temporal dependencies present in heterogeneous meteorological and remote sensing data. To address these challenges, this paper proposes a lightweight multimodal fusion framework comprising an attentive positional encoding-based Transformer and a convolutional neural network (CNN)-embedded gated recurrent unit (GRU) for efficient spectral-temporal representation learning. The attention-enhanced positional encoding assigns adaptive importance to sequential meteorological tokens, enabling effective modelling of temporal characteristics. In parallel, the lightweight CNN extracts discriminative spectral features, while the GRU captures temporal dynamics from remote sensing imagery acquired over two time-instances. A multimodal fusion layer integrates these heterogeneous representations to forecast rice blast risk 5-10 days before symptom manifestation across diverse agro-climatic zones. Extensive experiments demonstrate that the proposed framework outperforms state-of-the-art methods, achieving a validation accuracy of 96.93% and an F1-score of 95.79%. In addition to its predictive performance, the lightweight multimodal architecture substantially reduces computational complexity, inference latency, and carbon emissions, making it an energy-efficient solution for large-scale disease forecasting. The proposed framework provides a practical foundation for resource-efficient artificial intelligence in sustainable agriculture.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
   </entry>
 </feed>
