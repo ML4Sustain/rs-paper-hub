@@ -4,39 +4,38 @@
   <id>https://rspaper.top/output/feed_agent.xml</id>
   <link href="https://rspaper.top/output/feed_agent.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-01T16:56:19Z</updated>
+  <updated>2026-12-02T18:46:51Z</updated>
   <subtitle>Latest remote sensing papers (last 7 days) — 1 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
   <entry>
-    <title>LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking</title>
-    <link href="http://arxiv.org/abs/2611.38041v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.38041v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
+    <title>FusionArbiter: Evidence-Constrained Agentic Reasoning for Reliable Remote Sensing Image Fusion</title>
+    <link href="http://arxiv.org/abs/2612.00848v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.00848v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
     <author>
-      <name>Yupan Ding</name>
+      <name>Chuang Liu</name>
     </author>
     <author>
-      <name>Jing Xiao</name>
-    </author>
-    <author>
-      <name>Zhenyuan Zhang</name>
-    </author>
-    <author>
-      <name>Chaofeng Chen</name>
-    </author>
-    <author>
-      <name>Liang Liao</name>
+      <name>Xiao Wu</name>
     </author>
     <author>
       <name>Mi Wang</name>
     </author>
-    <summary type="text">Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and attention drift, where repeated inspections can shift the search away from the target region or the original task. To address these challenges, we propose LongEarth-Seek, a vision-language agent for process-guided active evidence seeking. Specifically, Dual-Path Temporal Selection identifies critical change observations through relation-guided temporal comparisons, distinguishing meaningful transitions from seasonal variations. Same-region Tracking anchors observations across dates to a consistent geographic target, preventing spatial drift during long-horizon evidence seeking. These components are integrated through Process-guided Memory, which maintains verified and unresolved change relations to guide subsequent observations and progressively refine the evolving interpretation. We further introduce LES-Bench, a benchmark covering diverse land-cover types and long-term change dynamics across four progressive reasoning levels. Extensive experiments demonstrate that LongEarth-Seek effectively identifies critical change stages and actively seeks missing observations to refine its interpretation.</summary>
+    <author>
+      <name>Bin Ren</name>
+    </author>
+    <author>
+      <name>Ting-Zhu Huang</name>
+    </author>
+    <author>
+      <name>Liang-Jian Deng</name>
+    </author>
+    <summary type="text">Remote sensing image fusion (RSIF) performance depends on sensor observations, model implementations, checkpoints, and evaluation protocols, yet high reconstruction quality alone does not establish the validity of experimental conclusions. The fundamental challenge lies not in variations across experimental conditions, but in transferring assumptions and evidence between settings without verifying their continued applicability. We propose FusionArbiter, an evidence-constrained agentic framework that transforms implementation-dependent assumptions into verifiable experimental decisions. A source-conditioned learner generates typed constraint programs with traceable evidence pointers and abstention, while evidence-grounded verification guides stage-aware action arbitration and dependency-aware reassessment. Result admissibility and comparability checks, together with checkpoint selection, further distinguish experimental eligibility from quality preference. Across eight fusion architectures and six datasets (all derived from real satellite data, including on-orbit data from the recently launched DFHY-HS satellite), FusionArbiter achieves 92.37\% constraint-program accuracy and 95.00\% verified workflow completion. Compared with full recomputation, dependency-aware reassessment reduces re-executed operations by 64.4\%. Sensor- and metric-dependent model rankings further reveal the conditional nature of fusion performance comparisons. By establishing the evidential basis of experimental decisions, FusionArbiter advances RSIF beyond performance measurement toward verifiable and scientifically justified conclusions.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
   </entry>
 </feed>

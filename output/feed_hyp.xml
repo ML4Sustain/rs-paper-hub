@@ -4,12 +4,147 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-01T16:56:19Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 10 entries</subtitle>
+  <updated>2026-12-02T18:46:51Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 12 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study</title>
+    <link href="http://arxiv.org/abs/2612.01662v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.01662v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Ron Mühlhaus</name>
+    </author>
+    <author>
+      <name>Sandeep Kumar Jangir</name>
+    </author>
+    <author>
+      <name>Cecilia Curreli</name>
+    </author>
+    <author>
+      <name>Paul Karlshöfer</name>
+    </author>
+    <author>
+      <name>Daniel Cremers</name>
+    </author>
+    <summary type="text">High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are limited to resolutions around 10m ground sampling distance, which is insufficient for many tasks. In this work, we investigate image super-resolution as a method to bridge this gap, enhancing downstream performance on freely available satellite data. We leverage two 16-bit single-band datasets, consisting of Sentinel-2 (20m to 10m) and VENuS (10m to 5m) images, to train and benchmark state-of-the-art SR methods, including transformer- and diffusion-based approaches, across multiple dataset mixes. These models are evaluated quantitatively using reference-based metrics (PSNR, SSIM) using ground-truth and no-reference scores (FID, NIQE) for native upscaling from 20m to 10m and 10m to 5m. We observe that different SR architectures present trade-offs between standard quantitative metrics and perceptual image quality. We further assess their impact on a practical downstream task: field boundary detection from Sentinel-2 imagery. Our experiments demonstrate that SR pre-processing improves quantitative fidelity and downstream task performance, enabling low-resolution satellites to compete more effectively with commercial imagery.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the ISPRS Congress 2026 (Oral Presentation)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation</title>
+    <link href="http://arxiv.org/abs/2612.01268v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.01268v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Kaan Göktürk</name>
+    </author>
+    <author>
+      <name>Esra Cengiz</name>
+    </author>
+    <author>
+      <name>Yakup Kaplan</name>
+    </author>
+    <author>
+      <name>Omer Burak Iskender</name>
+    </author>
+    <author>
+      <name>Alim Rüstem Aslan</name>
+    </author>
+    <summary type="text">High-resolution Earth Observation from CubeSats demands precise, stable attitude. Star trackers provide that accuracy but are often too large, power-hungry and costly for CubeSats, so most attitude determination systems settle for 1 degree or coarser knowledge, limiting resolution and causing motion blur. This paper presents a software-defined Earth sensor that recovers pointing accuracy in software: the imaging payload acts as an attitude sensor, an embedded pipeline matches its imagery against a compact landmark database, and the coarse attitude estimate bounds the search so the match runs in real time. The testbed uses only open data: a georeferenced landmark database from a Sentinel-2 L2A mosaic (7.5-10.0 m/pixel) over Istanbul, a triplet-trained embedding encoder, and a drift-aware sequential localizer whose search radius follows from nadir-projection geometry and a gyroscopic drift budget. Restricting training to patches with at least 30% land cover gave the largest accuracy gain: mean single-shot error fell from 2.81 km to 0.643 km and median error from 1.86 km to 33 m over 100 held-out queries. The sequential tracker reached 0.654 km mean and 0.494 km median error over six simulated passes while searching about 35 times fewer candidates than a full scan, and landmark recognition bounds gyro drift that would otherwise reach 8.73 km in ten minutes. Cross-sensor operation was validated on five crops from a real PAUSAT-1 frame: median error 88 m, worst case 215 m. The FPGA path (Apache TVM + VTA) sustained 14.1-17.8 GOPS on its functional simulator, implying about 51 ms per inference, under the 100 ms budget. The paper states which targets this testbed meets and which it does not, ahead of first-flight validation planned for Q3 2026.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="eess.SY" />
+    <category term="astro-ph.IM" />
+  </entry>
+  <entry>
+    <title>High-Performance Hardware Accelerators for Next Generation On-Board Data Processing</title>
+    <link href="http://arxiv.org/abs/2612.01244v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.01244v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Antonis Paschalis</name>
+    </author>
+    <author>
+      <name>Panagiotis Chatziantoniou</name>
+    </author>
+    <author>
+      <name>Dimitris Theodoropoulos</name>
+    </author>
+    <author>
+      <name>Antonis Tsigkanos</name>
+    </author>
+    <author>
+      <name>Nektarios Kranitis</name>
+    </author>
+    <summary type="text">Hyperspectral imaging is a key remote sensing technology. The explosive growth in hyperspectral image data volume (several TBs per orbit) and instrument data rates (in the range of 20 Gbps), compete with limited available on-board storage resources and downlink bandwidth, making hyperspectral image data compression a mission critical on-board data processing task. In order to provide continuous and reliable data transfer from the on-board systems to the ground stations, channel coding is being applied at the end of the data processing pipeline to guarantee reliable communications even at low signal-to-noise ratio regimes. Moreover, erasure correcting codes working on information packets rather than bits or symbols, can provide downlink reliability in future RF and optical links especially when Automatic Repeat Queuing (ARQ) strategies are either problematic or impossible due to specific service delay constraints and intermittent connectivity. Committed to the vision for "Space Technology Designed in Greece", in this special session paper, we provide an overview of cutting-edge technology high-performance hardware accelerators developed in the NKUA Digital Systems and Computer Architecture Laboratory (DSCAL), applicable to next-generation payloads for earth observation, optical/RF communication and connectivity, including CCSDS hyperspectral image compression and channel-coding at bit-level and packet-level.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance</title>
+    <link href="http://arxiv.org/abs/2612.01224v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.01224v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Panagiotis Chatziantoniou</name>
+    </author>
+    <author>
+      <name>Antonis Tsigkanos</name>
+    </author>
+    <author>
+      <name>Dimitris Theodoropoulos</name>
+    </author>
+    <author>
+      <name>Nektarios Kranitis</name>
+    </author>
+    <author>
+      <name>Antonis Paschalis</name>
+    </author>
+    <summary type="text">Hyperspectral and multispectral imaging plays a crucial role in Earth observation, but the large data volumes require compression for storage and downlink. The CCSDS 123.0-B-2 standard, released in 2019, supports near-lossless compression through a closed-loop quantizer and introduces a Hybrid Entropy Coder. However, the in-loop quantizer adds data dependencies that limit throughput. This work presents an efficient parallel hardware architecture based on CCSDS 123.0-B-2, addressing this bottleneck with an external, hardware-efficient quantizer while maintaining competitive near-lossless reconstruction quality and CCSDS compatibility. Segmentation along the spectral cube's X-axis enables scalable throughput with a constant embedded memory footprint. Implemented in VHDL and targeting Xilinx Kintex UltraScale technology, the architecture is validated and demonstrated using SpaceFibre serial-link IP cores and test equipment, achieving very high code coverage. Measurements on a complete breadboard system show that a single hyperspectral compression engine (HCE) achieves 285 MSamples/s (4.56 Gb/s) at 1.68 W, while six parallel HCEs achieve 1590 MSamples/s (25.44 Gb/s) at 6.12 W. Maximum performance depends on image dimensions, available FPGA resources and high-speed serial-interface technology. To the best of our knowledge, this implementation achieves the highest throughput for CCSDS 123.0-B-2-based near-lossless compression on FPGA technology suitable for next-generation institutional missions.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</title>
+    <link href="http://arxiv.org/abs/2612.00671v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.00671v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Sirui Wang</name>
+    </author>
+    <author>
+      <name>Jiang He</name>
+    </author>
+    <author>
+      <name>Zhenghang Yuan</name>
+    </author>
+    <author>
+      <name>Shanwen Wang</name>
+    </author>
+    <author>
+      <name>Xin Sun</name>
+    </author>
+    <author>
+      <name>Xiao Xiang Zhu</name>
+    </author>
+    <summary type="text">Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zhu-xlab/OFA-HSI"&gt;https://github.com/zhu-xlab/OFA-HSI&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
   <entry>
     <title>Quantum-Inspired Multispectral Range Finding</title>
     <link href="http://arxiv.org/abs/2611.41844v1" rel="alternate" type="text/html" />
@@ -58,8 +193,8 @@
   </entry>
   <entry>
     <title>Towards True Multispectral Vision-Language Models for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2611.40970v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.40970v1</id>
+    <link href="http://arxiv.org/abs/2611.40970v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40970v2</id>
     <published>2026-11-30T00:00:00Z</published>
     <updated>2026-11-30T00:00:00Z</updated>
     <author>
@@ -211,93 +346,5 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2611.34240v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.34240v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Alex López-Cifuentes</name>
-    </author>
-    <author>
-      <name>Laura Martínez-Ferrer</name>
-    </author>
-    <author>
-      <name>Juan Ignacio Bravo Pérez-Villar</name>
-    </author>
-    <summary type="text">Satellite time series capture how land surfaces change over time. Pixel-wise temporal foundation models read a year of satellite observations per pixel, yet public benchmarks lack a temporal axis or subsample it to a few dates. We introduce Analemma, a temporal benchmark of six datasets that carry every 10 and 20 m Sentinel-2 band and a time series spanning a growing season, completed where their releases omit geometry, dates, or cloud masks. One frozen-encoder protocol evaluates all models across label ratios and three seeds, with two baselines without pretraining. The TESSERA model ranks first overall. A from-scratch model on monthly composites outranks every foundation model except OlmoEarth v1.3-Base, suggesting that temporal input explains most of the performance. Three evaluation choices left unstated by the source publications each shift TESSERA v1 by 7.6 to 18.6 mIoU, against top-two gaps of 0.6 to 2.8. Data, harness and leaderboard will be publicly released soon.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 30 pages, 13 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping</title>
-    <link href="http://arxiv.org/abs/2611.34019v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.34019v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>El Houcine El Moussaoui</name>
-    </author>
-    <author>
-      <name>Chouaib El Hachimi</name>
-    </author>
-    <author>
-      <name>Saïd Khabba</name>
-    </author>
-    <author>
-      <name>Salwa Belaqziz</name>
-    </author>
-    <author>
-      <name>Bouchra Ait Hssaine</name>
-    </author>
-    <author>
-      <name>Abderrahman Lahrouni</name>
-    </author>
-    <author>
-      <name>Salah Er-Raki</name>
-    </author>
-    <author>
-      <name>Abdelghani Chehbouni</name>
-    </author>
-    <summary type="text">Accurate and dynamic maps of agricultural LULC are important for agricultural water resource management, particularly in areas where water scarcity is prevalent, such as Morocco. Here, we evaluate the utility of AlphaEarth Foundation Model (AEF) embeddings for agricultural LULC and irrigation-type mapping in Morocco. AEF embeddings were compared to single-date and time-series remote-sensing features using three machine-learning classifiers: XGBoost, CatBoost, and TabPFN. We also evaluated whether AEF embeddings can: (a) provide an efficient and transferable alternative to conventional direct use of Earth observation products and (b) reconstruct biophysical information. Results showed that multi-temporal feature time series achieved the highest performance, with accuracies of 0.93 for agricultural LULC and 0.87 for irrigation-type mapping when using TabPFN. However, AEF embeddings yielded comparable results, achieving accuracies of 0.91 for agricultural LULC and 0.85 for irrigation-type mapping, while reducing the need for extensive data processing and manual feature engineering typically required for satellite products. Spatial LULC mapping using TabPFN achieved comparable overall accuracies (0.85-0.86) across the three feature configurations, but revealed substantial differences in mapped tree cover, ranging from 14.57% for surface reflectance to 29.79% for AFE. Physical probing revealed that AEF embeddings strongly encode spectral indices (A30-SWIR: rho=0.58-0.67), (A38-NDMI: rho=-0.72), vegetation (A49-NDVI: rho = 0.72-0.73), and SAR structure (A25-VH: rho = 0.71). Future research should focus on enhancing the interpretability of embedding-based approaches by incorporating physical knowledge to develop more transparent and trustworthy AI systems for agricultural applications.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2611.33990v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33990v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Nils Lehmann</name>
-    </author>
-    <author>
-      <name>Caleb Robinson</name>
-    </author>
-    <author>
-      <name>Isaac Corley</name>
-    </author>
-    <author>
-      <name>Jennifer Marcus</name>
-    </author>
-    <author>
-      <name>Inbal Becker-Reshef</name>
-    </author>
-    <author>
-      <name>Juan M. Lavista Ferres</name>
-    </author>
-    <author>
-      <name>Hannah Kerner</name>
-    </author>
-    <summary type="text">Geospatial foundation model (GFM) research papers are plagued by inconsistent evaluation settings (e.g., different pre-processing and probes), making it difficult to separate performance from evaluation choices. We propose geo-eval-harness}, an open-source framework for controlled model comparisons. We use this harness to evaluate 100 GFMs and general vision models on 6 classification and 14 segmentation datasets, using multiple probes on frozen or low-rank-adapted encoders. We show that under controlled evaluation, general vision backbones are competitive on RGB classification and high-resolution segmentation, but GFMs shine on multispectral tasks. When we compare any two of the top-ten classification models on a single dataset, their 95% confidence intervals overlap 73% of the time. We show that bigger models are not always better: inference FLOPs correlate weakly with segmentation performance. Moreover, translating inference compute into large-area mapping workloads shows how small accuracy differences have outsized deployment cost differences: with frozen encoders on SpaceNet2, a 0.9-point mIoU difference corresponds to 5.9x the compute and days of additional projected GPU time. Our findings stress the importance of comparing models under explicit and fixed settings, and reporting uncertainty and deployment compute alongside accuracy. Our geo-eval-harness makes controlled experiments easy, fast, and fully reproducible. We release the code, configurations, and results at https://github.com/torchgeo/geo-eval-harness.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/torchgeo/geo-eval-harness"&gt;https://github.com/torchgeo/geo-eval-harness&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

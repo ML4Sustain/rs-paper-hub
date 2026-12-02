@@ -4,12 +4,88 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-01T16:56:19Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 21 entries</subtitle>
+  <updated>2026-12-02T18:46:51Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 18 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>ReliableSAM-RS: Learning When and How to Repair Remote Sensing Masks</title>
+    <link href="http://arxiv.org/abs/2612.02047v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.02047v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Youlin Li</name>
+    </author>
+    <author>
+      <name>Hongjie He</name>
+    </author>
+    <author>
+      <name>Yu Li</name>
+    </author>
+    <author>
+      <name>Tianlong Liang</name>
+    </author>
+    <author>
+      <name>Jingyu Zhao</name>
+    </author>
+    <author>
+      <name>Jonathan Li</name>
+    </author>
+    <summary type="text">Bounding-box prompts enable Segment Anything Models to generate instance masks in remote sensing images, yet these masks often contain incomplete interiors, merged regions, and excess foreground along boundaries. Reliable correction requires both locating spatial errors and deciding whether a proposed edit improves the current mask. We present ReliableSAM-RS, a framework for diagnosis, refinement, and selection built on frozen SAM2.1 with 1.46M trainable parameters. A hierarchical reliability estimator assesses instance-level quality and predicts spatial errors. Guided by this evidence, a directional refiner generates gated additions and removals in mask logits. An action-value selector then compares six candidate masks through predicted gain quantiles and degradation probabilities. Across iSAID, NWPU VHR-10, and two WHU-Mix test sets, ReliableSAM-RS improves mean instance IoU by 3.6% to 9.7% relative to SAM2 using identical ground-truth box prompts. With boxes from the DINO and YOLO26m object detectors, refinement increases the cascaded system's mask AP for both detectors on all four evaluation sets. Fixed-candidate experiments show that the learned refiner achieves a larger mean gain than oracle selection among five SAM-only masks. In GT-box ROI evaluations, risk-aware selection reduces degradation rates by more than 50% compared with unconditional refinement while retaining at least 92.3% of its mean gain. These results establish diagnosis, directional correction, and candidate-relative selection as complementary components for improving remote sensing instance masks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</title>
+    <link href="http://arxiv.org/abs/2612.00671v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.00671v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Sirui Wang</name>
+    </author>
+    <author>
+      <name>Jiang He</name>
+    </author>
+    <author>
+      <name>Zhenghang Yuan</name>
+    </author>
+    <author>
+      <name>Shanwen Wang</name>
+    </author>
+    <author>
+      <name>Xin Sun</name>
+    </author>
+    <author>
+      <name>Xiao Xiang Zhu</name>
+    </author>
+    <summary type="text">Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zhu-xlab/OFA-HSI"&gt;https://github.com/zhu-xlab/OFA-HSI&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Seeing Hurricane Damage Before It Happens: Multimodal GeoAI for Street-Level Prediction and Visualization</title>
+    <link href="http://arxiv.org/abs/2612.00626v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.00626v1</id>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author>
+      <name>Yifan Yang</name>
+    </author>
+    <author>
+      <name>Lei Zou</name>
+    </author>
+    <summary type="text">Hurricane damage varies sharply between neighboring streets. Street-view damage research nonetheless remains retrospective, and preparedness products such as Federal Emergency Management Agency (FEMA) flood maps are not designed to separate damage on adjacent streets. We present a three-stage GeoAI framework that uses pre-disaster street-view imagery, 10-m AlphaEarth foundation-model embeddings, National Hurricane Center forecasts, and geospatial context to predict damage severity (Stage A), generate a severity-conditioned post-disaster image of each street (Stage B), and rank streets for inspection (Stage C) before landfall. On Hurricane Milton (2,556 located pre- and post-event panoramas at Horseshoe Beach, Florida), pre-event information recovers 93% of the macro-F1 of a model that sees the post-disaster image, and the AlphaEarth embedding is the strongest single source. Street-segment rankings reach a Spearman $ρ$ of 0.79, whereas FEMA flood zones show no positive association with damage ($ρ$ = $-$0.27; 95% CI $-$0.57 to 0.06). On Hurricane Ian (4,078 samples across Lee County), pre-event models recover 86--93% of the post-disaster model on the 886 samples with pre-event street views and rank spatial blocks at $ρ$ = 0.83, against 0.47 for flood zones. Part of this skill follows the spatial gradient of damage. When whole units are held out by region with a 60-m buffer, the embedding still ranks units at $ρ$ = 0.61 and 0.64, and the continuous score of a model trained only on Ian ranks Milton's street segments at $ρ$ = 0.70--0.72, although its class assignments do not transfer. Severity conditioning raises the severity consistency of generated scenarios while keeping the depicted street. Learned pre-event rankings complement regulatory maps by prioritizing streets within the exposure that those maps define.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 39 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence; Machine Learning" />
+  </entry>
   <entry>
     <title>Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval</title>
     <link href="http://arxiv.org/abs/2611.41201v1" rel="alternate" type="text/html" />
@@ -45,8 +121,8 @@
   </entry>
   <entry>
     <title>Towards True Multispectral Vision-Language Models for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2611.40970v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.40970v1</id>
+    <link href="http://arxiv.org/abs/2611.40970v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2611.40970v2</id>
     <published>2026-11-30T00:00:00Z</published>
     <updated>2026-11-30T00:00:00Z</updated>
     <author>
@@ -420,190 +496,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Enhancing Maritime Domain Awareness using Latent Space Representations</title>
-    <link href="http://arxiv.org/abs/2611.34899v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.34899v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Rikard Vinge</name>
-    </author>
-    <author>
-      <name>Miguel A. Belenguer-Plomer</name>
-    </author>
-    <author>
-      <name>Isabelle Wittmann</name>
-    </author>
-    <author>
-      <name>Octavian Dumitru</name>
-    </author>
-    <author>
-      <name>Michele Lazzarini</name>
-    </author>
-    <author>
-      <name>Sergio Albani</name>
-    </author>
-    <author>
-      <name>Conrad M Albrecht</name>
-    </author>
-    <summary type="text">This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linear probing of compressed embeddings, latent space representations of synthetic aperture radar (SAR) imagery, is used to detect, localise, and characterise vessels from Sentinel-1 GRD images. Vessel detection achieves a ROC-AUC of 0.95, while vessel localisation has a median error of around 300 m for vessels longer than 100 m, and vessel AIS type-code classification achieves 62% accuracy for the majority classes. The latter, however, is highly correlated with vessel length. These results reveal both the potential and current limitations of Geospatial Foundation Models (GeoFMs) when applied to fine-grained MDA understanding in real-world scenarios.   Additionally, a new maritime remote sensing dataset is released, pairing about 2,000 Sentinel-1 images with temporally aligned AIS signals from commercial vessels. Through manual inspection, each candidate sample was verified for bounding-box quality and for consistency between the AIS-reported vessel length and the observed vessel extent, cross-checking vessel identity and location against publicly available vessel records and, where available, photographs. The dataset was made ready for use with the NeuCo-Bench neural compression benchmark framework, publicly available on HuggingFace through https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream .</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream"&gt;https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; SPIE Conference Proceedings&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence; Machine Learning" />
-  </entry>
-  <entry>
-    <title>Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing</title>
-    <link href="http://arxiv.org/abs/2611.34700v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.34700v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Yichang Luo</name>
-    </author>
-    <author>
-      <name>Hourun Zhu</name>
-    </author>
-    <author>
-      <name>Shixiong Liu</name>
-    </author>
-    <author>
-      <name>Kan Wei</name>
-    </author>
-    <author>
-      <name>Shi Liang</name>
-    </author>
-    <author>
-      <name>Yidan Zhang</name>
-    </author>
-    <author>
-      <name>Lei Wang</name>
-    </author>
-    <summary type="text">Remote sensing scene understanding requires multimodal large language models (MLLMs) to interpret queried targets in relation to nearby objects and surrounding structures, which serve as spatial references or define the scope of an answer. However, standard answers and bounding boxes often leave these contextual relationships implicit. Thus, we construct GeoContext-5K to make them explicit in 5,394 training pairs for visual question answering (VQA), with spatial cues, visual facts, and supporting regions. GeOPD uses these annotations for on-policy distillation, guiding a frozen teacher with region marks on the full image and a visual fact while preserving surrounding spatial references. It prioritizes teacher corrections that agree with the shift in the student's next token distribution when evidence is restored. A complementary objective weights the contrast between the student's scores on the two views by how much masking lowers the teacher's log probability for the same sampled token. Experiments on five remote sensing VQA benchmarks show that GeOPD outperforms the evaluated open-source MLLMs and matched post-training baselines, improving over the 4B and 9B base models by 5.81 and 2.97 percentage points on average. The dataset and code will be publicly released at https://github.com/YeeCharm/GeOPD.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/YeeCharm/GeOPD"&gt;https://github.com/YeeCharm/GeOPD&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 20 pages, including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Analemma $\infty$: A Temporal Benchmark for Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2611.34240v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.34240v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Alex López-Cifuentes</name>
-    </author>
-    <author>
-      <name>Laura Martínez-Ferrer</name>
-    </author>
-    <author>
-      <name>Juan Ignacio Bravo Pérez-Villar</name>
-    </author>
-    <summary type="text">Satellite time series capture how land surfaces change over time. Pixel-wise temporal foundation models read a year of satellite observations per pixel, yet public benchmarks lack a temporal axis or subsample it to a few dates. We introduce Analemma, a temporal benchmark of six datasets that carry every 10 and 20 m Sentinel-2 band and a time series spanning a growing season, completed where their releases omit geometry, dates, or cloud masks. One frozen-encoder protocol evaluates all models across label ratios and three seeds, with two baselines without pretraining. The TESSERA model ranks first overall. A from-scratch model on monthly composites outranks every foundation model except OlmoEarth v1.3-Base, suggesting that temporal input explains most of the performance. Three evaluation choices left unstated by the source publications each shift TESSERA v1 by 7.6 to 18.6 mIoU, against top-two gaps of 0.6 to 2.8. Data, harness and leaderboard will be publicly released soon.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 30 pages, 13 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2611.33990v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33990v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Nils Lehmann</name>
-    </author>
-    <author>
-      <name>Caleb Robinson</name>
-    </author>
-    <author>
-      <name>Isaac Corley</name>
-    </author>
-    <author>
-      <name>Jennifer Marcus</name>
-    </author>
-    <author>
-      <name>Inbal Becker-Reshef</name>
-    </author>
-    <author>
-      <name>Juan M. Lavista Ferres</name>
-    </author>
-    <author>
-      <name>Hannah Kerner</name>
-    </author>
-    <summary type="text">Geospatial foundation model (GFM) research papers are plagued by inconsistent evaluation settings (e.g., different pre-processing and probes), making it difficult to separate performance from evaluation choices. We propose geo-eval-harness}, an open-source framework for controlled model comparisons. We use this harness to evaluate 100 GFMs and general vision models on 6 classification and 14 segmentation datasets, using multiple probes on frozen or low-rank-adapted encoders. We show that under controlled evaluation, general vision backbones are competitive on RGB classification and high-resolution segmentation, but GFMs shine on multispectral tasks. When we compare any two of the top-ten classification models on a single dataset, their 95% confidence intervals overlap 73% of the time. We show that bigger models are not always better: inference FLOPs correlate weakly with segmentation performance. Moreover, translating inference compute into large-area mapping workloads shows how small accuracy differences have outsized deployment cost differences: with frozen encoders on SpaceNet2, a 0.9-point mIoU difference corresponds to 5.9x the compute and days of additional projected GPU time. Our findings stress the importance of comparing models under explicit and fixed settings, and reporting uncertainty and deployment compute alongside accuracy. Our geo-eval-harness makes controlled experiments easy, fast, and fully reproducible. We release the code, configurations, and results at https://github.com/torchgeo/geo-eval-harness.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/torchgeo/geo-eval-harness"&gt;https://github.com/torchgeo/geo-eval-harness&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Bridging Transferability and Discriminability via Positive-Unlabeled Domain Adaptation for Building Damage Mapping Across Disaster Events</title>
-    <link href="http://arxiv.org/abs/2611.33790v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.33790v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Qirui Wang</name>
-    </author>
-    <author>
-      <name>Hengwei Zhao</name>
-    </author>
-    <author>
-      <name>Xiaoshu Yang</name>
-    </author>
-    <author>
-      <name>Jingtao Li</name>
-    </author>
-    <author>
-      <name>Bo Li</name>
-    </author>
-    <author>
-      <name>Sorin Popescu</name>
-    </author>
-    <author>
-      <name>Rusty Feagin</name>
-    </author>
-    <author>
-      <name>Wenzhe Jiao</name>
-    </author>
-    <summary type="text">Mapping the damage to buildings following natural and human-caused disasters is essential for disaster response and humanitarian assistance. However, differences in hazard types, geographic environments, building characteristics, and imaging conditions cause cross-event distribution shifts that limit the generalization of deep learning models to new disaster events, even for geospatial foundation models (GFMs) pretrained on extensive Earth observation data. Unsupervised domain adaptation (UDA) can mitigate these shifts, but adaptation remains challenging when damage-proportion and damage-appearance shifts coexist and interact. We identify enhancing target-domain discriminability as key to addressing this challenge. To this end, inspired by positive-unlabeled (PU) learning, we introduce positive-unlabeled domain adaptation, a paradigm that incorporates PU weak supervision to enhance target-domain discriminability, requiring only a few labeled damaged buildings in the target domain. Building upon this straightforward intuition, we develop Positive-ANchored Domain Adaptation (PANDA), comprising two complementary and mutually reinforcing components: Pairwise Alignment with Intra-class Robustness (PAIR) for discriminative representation learning and Refine Gate and Verifier (RAV) for supervision refinement. On a global-scale multi-disaster benchmark, PANDA generally outperforms representative domain adaptation and PU learning methods. Results on the 2025 Los Angeles wildfires show its effectiveness in new disaster scenarios with few labeled damaged buildings. Further experiments demonstrate the potential of integrating PANDA with GFMs for cross-event adaptation. These findings highlight PANDA's practical potential for rapid, reliable, and cross-event building damage mapping.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking</title>
-    <link href="http://arxiv.org/abs/2611.38041v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.38041v1</id>
-    <published>2026-11-25T00:00:00Z</published>
-    <updated>2026-11-25T00:00:00Z</updated>
-    <author>
-      <name>Yupan Ding</name>
-    </author>
-    <author>
-      <name>Jing Xiao</name>
-    </author>
-    <author>
-      <name>Zhenyuan Zhang</name>
-    </author>
-    <author>
-      <name>Chaofeng Chen</name>
-    </author>
-    <author>
-      <name>Liang Liao</name>
-    </author>
-    <author>
-      <name>Mi Wang</name>
-    </author>
-    <summary type="text">Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and attention drift, where repeated inspections can shift the search away from the target region or the original task. To address these challenges, we propose LongEarth-Seek, a vision-language agent for process-guided active evidence seeking. Specifically, Dual-Path Temporal Selection identifies critical change observations through relation-guided temporal comparisons, distinguishing meaningful transitions from seasonal variations. Same-region Tracking anchors observations across dates to a consistent geographic target, preventing spatial drift during long-horizon evidence seeking. These components are integrated through Process-guided Memory, which maintains verified and unresolved change relations to guide subsequent observations and progressively refine the evolving interpretation. We further introduce LES-Bench, a benchmark covering diverse land-cover types and long-term change dynamics across four progressive reasoning levels. Extensive experiments demonstrate that LongEarth-Seek effectively identifies critical change stages and actively seeks missing observations to refine its interpretation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
   </entry>
 </feed>
