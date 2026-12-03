@@ -5413,5 +5413,43 @@
     "_added_date": "2026-12-02",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Artificial Intelligence",
+    "Subtype": "Computer Vision",
+    "Date": "2026-12-02",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.03803v1",
+    "Abstract": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by long temporal gaps and acquired under varying conditions, requiring models to distinguish genuine state evolution from observation-induced pseudo-change. Existing Video-LLMs, long-context VLMs, and retrieval-based memory systems remain limited because they assume temporal continuity, accumulate context indiscriminately, or retrieve evidence using generic semantic similarity. We propose Spatio-Temporal Episodic Memory (STEM), a training-free active abductive reasoning framework that separates evidence acquisition from report generation using uncertainty-triggered memory access, scale-decoupled spatio-temporal memory nodes, anchor-constrained retrieval, physics-aware gating, and retroactive consolidation. We further introduce Historical Abductive Spatio-Temporal Evolution (HASTE), a trajectory-level benchmark spanning remote sensing and longitudinal medical imaging, in which models must retrieve, validate, and integrate historical evidence into grounded evolution reports. Across three open-weight and two closed-API backbones and representative long-context, retrieval, graph-memory, and agentic-memory baselines, STEM improves temporal grounding, semantic alignment, key-event coverage, and logical coherence while generally reducing severe hallucinations and Inference Peak VRAM on open-weight backbones.",
+    "code": "",
+    "Publication": "31 pages, including the technical supplement",
+    "BibTex": "@article{wu2026stem,\n  title={STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory},\n  author={Han Wu and Hongyu Chen and Hongyan Zhang},\n  journal={arXiv preprint arXiv:2612.03803v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.03803v1}\n}",
+    "Authors": "Han Wu, Hongyu Chen, Hongyan Zhang",
+    "_added_date": "2026-12-03",
+    "Category": "Method",
+    "_tasks": "VG"
+  },
+  {
+    "Type": "Artificial Intelligence",
+    "Subtype": "",
+    "Date": "2026-12-02",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.03735v1",
+    "Abstract": "Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. Yet existing benchmarks often rely on static environments or evaluate execution trajectories and final answers separately, limiting their ability to assess the reliability of agents operating on real-world EO resources. We introduce PhiLiveBench, a benchmark of 261 human-validated tasks supported by a Model Context Protocol (MCP) ecosystem enabling single- and multi-agent execution across live, snapshot-dependent, and fixed information sources. PhiLiveBench assigns outcome evaluations by answer type, combining deterministic and numerical verification, rubric-based assessment of open-ended answers, and agent-as-a-judge inspection of generated artifacts, while tool and agent execution trajectories are scored separately. Across 12 model configurations, the best-performing model, DeepSeek-V4-Flash-Vision-Exp, achieves an overall score of only 0.856 on a 0--2 scale. Results reveal persistent difficulties in cross-agent synthesis and producing verifiable scientific outputs. Moreover, EO-specialised LLMs do not consistently improve performance, the benefits of multi-agent delegation depend on the underlying model, and following the expected sequence of tool calls does not necessarily lead to better answers. These findings highlight the need to assess both procedural competence and scientific validity when benchmarking agentic EO systems.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{dercole2026philivebench,\n  title={PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation},\n  author={Riccardo D'Ercole and Kaushik Pillalamarri and Eva Gmelich Meijling and Chiara Maria Cocchiara and Ranga Raju Vatsavai and Nicolas Longépé},\n  journal={arXiv preprint arXiv:2612.03735v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.03735v1}\n}",
+    "Authors": "Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling, Chiara Maria Cocchiara, Ranga Raju Vatsavai, Nicolas Longépé",
+    "_added_date": "2026-12-03",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]
