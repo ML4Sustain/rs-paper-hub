@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_sar.xml</id>
   <link href="https://rspaper.top/output/feed_sar.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-04T11:48:21Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 3 entries</subtitle>
+  <updated>2026-12-07T04:51:55Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 1 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -48,74 +48,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing</title>
-    <link href="http://arxiv.org/abs/2611.40899v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.40899v1</id>
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <author>
-      <name>Jian Song</name>
-    </author>
-    <author>
-      <name>Hongruixuan Chen</name>
-    </author>
-    <author>
-      <name>Hao Zheng</name>
-    </author>
-    <author>
-      <name>Pengyu Dai</name>
-    </author>
-    <author>
-      <name>Yafei Ou</name>
-    </author>
-    <author>
-      <name>Yuzeng Chen</name>
-    </author>
-    <author>
-      <name>Songxiao Yang</name>
-    </author>
-    <author>
-      <name>Junjue Wang</name>
-    </author>
-    <author>
-      <name>Junshi Xia</name>
-    </author>
-    <author>
-      <name>Ryo Natsuaki</name>
-    </author>
-    <author>
-      <name>Naoto Yokoya</name>
-    </author>
-    <summary type="text">Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, acquisition geometry, and microwave scattering: optical-to-SAR translation typically models none of these explicitly, and many physics-based simulators focus on isolated targets or predefined scenes. We present SynSAR, a scene-scale physics-based SAR simulator for generating deep-learning training data. It builds procedural 3D worlds, square synthetic scenes of terrain, buildings, roads, and vegetation, and forms X-band SAR images through GPU ray tracing, explicit coherent multi-bounce returns, statistical sub-resolution scattering, and band-limited image formation. It agrees with analytic and statistical references for layover, radar cross sections, and speckle. Each world provides paired optical imagery, land cover maps, height, and validity-aware dense SAR-optical correspondences. Our dataset comprises 11,847 worlds of 154 x 154 m for land cover mapping and height estimation and 198 of 512 x 512 m for registration, with typical resolutions of 0.25-1.4 m. Trained only on SynSAR and tested on real benchmarks, five SAR-optical matchers outperform their counterparts trained on co-registered real pairs by at least 3.5 points in success rate within 10 pixels, and height models outperform cross-city real-trained baselines by 0.74-1.32 m in MAE. Adding SynSAR to limited real supervision improves all three tasks. Controlled experiments reveal how imaging mechanisms affect each task, and digital twins show that SynSAR, unlike a translation baseline, follows the real acquisition geometry. We will release the synthetic dataset and the training and evaluation code.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; 3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation</title>
-    <link href="http://arxiv.org/abs/2611.39279v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2611.39279v1</id>
-    <published>2026-11-29T00:00:00Z</published>
-    <updated>2026-11-29T00:00:00Z</updated>
-    <author>
-      <name>Buddhi Wijenayake</name>
-    </author>
-    <author>
-      <name>Rohita Mocharla</name>
-    </author>
-    <author>
-      <name>Dhananjaya Jayasundara</name>
-    </author>
-    <author>
-      <name>Vishal M. Patel</name>
-    </author>
-    <summary type="text">Earth observation sensors measure different properties of a scene, but their availability varies across locations and dates. Reconstructing missing observations requires combining the available evidence while accounting for information that remains uncertain. We introduce Evidence-Aware Generative LatEnts (EAGLE) for generation and scene understanding from incomplete observations. EAGLE models encoded optical, SAR and elevation features as noisy linear views of a common latent, so any subset of sensors can be fused in closed form through a linear-Gaussian posterior. From this posterior, a deterministic predictor estimates the latent that the full sensor set would yield, and a conditional flow samples the remaining residual. Modality decoders reconstruct missing observations, while task-specific heads support scene understanding. The fusion model achieves lower reconstruction error than the tested transformer fusion with approximately 56 times fewer fusion parameters. Across four translation tasks, our deterministic predictor followed by the flow network reduces continuous ranked probability score (CRPS) by 6-37% compared with a flow network without a preceding deterministic predictor. Trained on TerraMesh, EAGLE achieves lower mean absolute error (MAE) than COP-GEN and TerraMind on every optical, radar and elevation target in our main comparison across 3,037 MajorTOM scenes, with scores averaged over 20 generated samples. The representation also supports missing-band reconstruction, hyperspectral adaptation, cross-sensor change detection and scene question answering, demonstrating its broader utility across generation and scene understanding.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, including supplementary material. Project page: https://buddhi19.github.io/EAGLE/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
   </entry>
 </feed>
