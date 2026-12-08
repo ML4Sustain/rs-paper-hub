@@ -4,12 +4,39 @@
   <id>https://rspaper.top/output/feed_agent.xml</id>
   <link href="https://rspaper.top/output/feed_agent.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-07T09:19:19Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
+  <updated>2026-12-08T08:48:27Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 7 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing</title>
+    <link href="http://arxiv.org/abs/2612.10599v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10599v1</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author>
+      <name>Yuhang Yan</name>
+    </author>
+    <author>
+      <name>Xuning Tan</name>
+    </author>
+    <author>
+      <name>Junsheng Yao</name>
+    </author>
+    <author>
+      <name>Bokang Yang</name>
+    </author>
+    <author>
+      <name>Qingyu Li</name>
+    </author>
+    <summary type="text">Vision-language models (VLMs) have shown promising capabilities in understanding remote sensing imagery, but disaster response requires more than visual recognition or question answering. Turning complete visual evidence into verifiable, rule-constrained decisions remains difficult because current supervision rarely records how evidence is grounded, computed, and converted into actions. To address this gap, we introduce DisasterSAGE, an Evidence-to-Action (E2A) framework for disaster reasoning. DisasterSAGE-Agent first constructs verified E2A traces by integrating mask-complete evidence, documented professional knowledge, and deterministic execution. From these traces, we build DisasterSAGE-Bench, which provides 75,843 image-conditioned tasks from 42 real-world events and 13 terrestrial and marine disaster types, with 245 executable templates spanning 5 levels from area and count to optimization and cost. The benchmark requires models to preserve visual grounding while performing rule-based numerical, spatial, graph, and optimization operations. We therefore develop DisasterSAGE-7B, a 7B vision-code model initialized through task-vector merging and aligned with E2A supervised fine-tuning, Grounding reinforcement learning, and Action reinforcement learning. Experiments reveal substantial limitations of open-source VLMs on higher-level E2A tasks. On the fixed test split, DisasterSAGE-7B improves the five-level macro score from 10.79 to 66.41 and the disaster-type macro score from 19.61 to 67.80.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling</title>
     <link href="http://arxiv.org/abs/2612.07180v1" rel="alternate" type="text/html" />
@@ -62,6 +89,26 @@
 &lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 23 pages, 14 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa</title>
+    <link href="http://arxiv.org/abs/2612.08248v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.08248v1</id>
+    <published>2026-12-04T00:00:00Z</published>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <author>
+      <name>Satiyabooshan Murugaboopathy</name>
+    </author>
+    <author>
+      <name>Connor T. Jerzak</name>
+    </author>
+    <author>
+      <name>Adel Daoud</name>
+    </author>
+    <summary type="text">Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 44,137 malaria raster cell-years, we develop a benchmark comparing five predictor families: direct language models (with and without reasoning), live web agents, web agents restricted to evidence archived by the end of the target year, a probabilistic forecasting system, and Earth observation models. Even without web search, reasoning models leak post-target information, mentioning later dates, surveys, or papers in 8.6% of wealth and 46.1% of malaria thinking traces. On household wealth, satellites capture local physical signal while language models echo regional trends, as modality permutations confirm; live web agents add only 0.00463 in spatial $R^2$ beyond imagery, direct descriptions, and geography. On malaria prevalence, country-year averages lead standard holdouts yet extrapolate poorly to later years or unseen countries, where reasoning models overtake them; the calibrated live web agent achieves the lowest error in later years, and the uncalibrated live agent leads in unseen countries. Together, these results show that LLMs and web agents can leak post-target information into wealth and health maps, and that evaluating on held-out survey years that predate pretraining cutoffs can overstate genuine forecasting accuracy. To enable leakage-free prospective evaluation, we release retrospective 2024 anchor estimates and 2030, 2040, and 2050 wealth and malaria forecasts for 791,535 African OpenStreetMap settlements.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.CL" />
+    <category term="cs.CY" />
   </entry>
   <entry>
     <title>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</title>
@@ -154,33 +201,5 @@
     <summary type="text">Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. Yet existing benchmarks often rely on static environments or evaluate execution trajectories and final answers separately, limiting their ability to assess the reliability of agents operating on real-world EO resources. We introduce PhiLiveBench, a benchmark of 261 human-validated tasks supported by a Model Context Protocol (MCP) ecosystem enabling single- and multi-agent execution across live, snapshot-dependent, and fixed information sources. PhiLiveBench assigns outcome evaluations by answer type, combining deterministic and numerical verification, rubric-based assessment of open-ended answers, and agent-as-a-judge inspection of generated artifacts, while tool and agent execution trajectories are scored separately. Across 12 model configurations, the best-performing model, DeepSeek-V4-Flash-Vision-Exp, achieves an overall score of only 0.856 on a 0--2 scale. Results reveal persistent difficulties in cross-agent synthesis and producing verifiable scientific outputs. Moreover, EO-specialised LLMs do not consistently improve performance, the benefits of multi-agent delegation depend on the underlying model, and following the expected sequence of tool calls does not necessarily lead to better answers. These findings highlight the need to assess both procedural competence and scientific validity when benchmarking agentic EO systems.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>FusionArbiter: Evidence-Constrained Agentic Reasoning for Reliable Remote Sensing Image Fusion</title>
-    <link href="http://arxiv.org/abs/2612.00848v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.00848v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Chuang Liu</name>
-    </author>
-    <author>
-      <name>Xiao Wu</name>
-    </author>
-    <author>
-      <name>Mi Wang</name>
-    </author>
-    <author>
-      <name>Bin Ren</name>
-    </author>
-    <author>
-      <name>Ting-Zhu Huang</name>
-    </author>
-    <author>
-      <name>Liang-Jian Deng</name>
-    </author>
-    <summary type="text">Remote sensing image fusion (RSIF) performance depends on sensor observations, model implementations, checkpoints, and evaluation protocols, yet high reconstruction quality alone does not establish the validity of experimental conclusions. The fundamental challenge lies not in variations across experimental conditions, but in transferring assumptions and evidence between settings without verifying their continued applicability. We propose FusionArbiter, an evidence-constrained agentic framework that transforms implementation-dependent assumptions into verifiable experimental decisions. A source-conditioned learner generates typed constraint programs with traceable evidence pointers and abstention, while evidence-grounded verification guides stage-aware action arbitration and dependency-aware reassessment. Result admissibility and comparability checks, together with checkpoint selection, further distinguish experimental eligibility from quality preference. Across eight fusion architectures and six datasets (all derived from real satellite data, including on-orbit data from the recently launched DFHY-HS satellite), FusionArbiter achieves 92.37\% constraint-program accuracy and 95.00\% verified workflow completion. Compared with full recomputation, dependency-aware reassessment reduces re-executed operations by 64.4\%. Sensor- and metric-dependent model rankings further reveal the conditional nature of fusion performance comparisons. By establishing the evidential basis of experimental decisions, FusionArbiter advances RSIF beyond performance measurement toward verifiable and scientifically justified conclusions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-07T09:19:19Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 11 entries</subtitle>
+  <updated>2026-12-08T08:48:27Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 7 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -156,138 +156,42 @@
     <category term="Image and Video Processing" />
   </entry>
   <entry>
-    <title>Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study</title>
-    <link href="http://arxiv.org/abs/2612.01662v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01662v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
+    <title>Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge</title>
+    <link href="http://arxiv.org/abs/2612.10495v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.10495v1</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
     <author>
-      <name>Ron Mühlhaus</name>
+      <name>Dávid Kerekes</name>
     </author>
     <author>
-      <name>Sandeep Kumar Jangir</name>
+      <name>Eric Brune</name>
     </author>
     <author>
-      <name>Cecilia Curreli</name>
+      <name>Ritu Yadav</name>
     </author>
     <author>
-      <name>Paul Karlshöfer</name>
+      <name>Rikard Vinge</name>
     </author>
     <author>
-      <name>Daniel Cremers</name>
-    </author>
-    <summary type="text">High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are limited to resolutions around 10m ground sampling distance, which is insufficient for many tasks. In this work, we investigate image super-resolution as a method to bridge this gap, enhancing downstream performance on freely available satellite data. We leverage two 16-bit single-band datasets, consisting of Sentinel-2 (20m to 10m) and VENuS (10m to 5m) images, to train and benchmark state-of-the-art SR methods, including transformer- and diffusion-based approaches, across multiple dataset mixes. These models are evaluated quantitatively using reference-based metrics (PSNR, SSIM) using ground-truth and no-reference scores (FID, NIQE) for native upscaling from 20m to 10m and 10m to 5m. We observe that different SR architectures present trade-offs between standard quantitative metrics and perceptual image quality. We further assess their impact on a practical downstream task: field boundary detection from Sentinel-2 imagery. Our experiments demonstrate that SR pre-processing improves quantitative fidelity and downstream task performance, enabling low-resolution satellites to compete more effectively with commercial imagery.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the ISPRS Congress 2026 (Oral Presentation)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation</title>
-    <link href="http://arxiv.org/abs/2612.01268v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01268v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Kaan Göktürk</name>
+      <name>Isabelle Wittmann</name>
     </author>
     <author>
-      <name>Esra Cengiz</name>
+      <name>Valerio Marsocci</name>
     </author>
     <author>
-      <name>Yakup Kaplan</name>
+      <name>Yuru Jia</name>
     </author>
     <author>
-      <name>Omer Burak Iskender</name>
+      <name>Conrad M. Albrecht</name>
     </author>
     <author>
-      <name>Alim Rüstem Aslan</name>
+      <name>Andrea Nascetti</name>
     </author>
-    <summary type="text">High-resolution Earth Observation from CubeSats demands precise, stable attitude. Star trackers provide that accuracy but are often too large, power-hungry and costly for CubeSats, so most attitude determination systems settle for 1 degree or coarser knowledge, limiting resolution and causing motion blur. This paper presents a software-defined Earth sensor that recovers pointing accuracy in software: the imaging payload acts as an attitude sensor, an embedded pipeline matches its imagery against a compact landmark database, and the coarse attitude estimate bounds the search so the match runs in real time. The testbed uses only open data: a georeferenced landmark database from a Sentinel-2 L2A mosaic (7.5-10.0 m/pixel) over Istanbul, a triplet-trained embedding encoder, and a drift-aware sequential localizer whose search radius follows from nadir-projection geometry and a gyroscopic drift budget. Restricting training to patches with at least 30% land cover gave the largest accuracy gain: mean single-shot error fell from 2.81 km to 0.643 km and median error from 1.86 km to 33 m over 100 held-out queries. The sequential tracker reached 0.654 km mean and 0.494 km median error over six simulated passes while searching about 35 times fewer candidates than a full scan, and landmark recognition bounds gyro drift that would otherwise reach 8.73 km in ten minutes. Cross-sensor operation was validated on five crops from a real PAUSAT-1 frame: median error 88 m, worst case 215 m. The FPGA path (Apache TVM + VTA) sustained 14.1-17.8 GOPS on its functional simulator, implying about 51 ms per inference, under the 100 ms budget. The paper states which targets this testbed meets and which it does not, ahead of first-flight validation planned for Q3 2026.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 6 figures&lt;/p&gt;
+    <summary type="text">We present the neural compression approach to fusing foundation model (FM) embeddings that won the Embed2Scale challenge. Our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, a compression ratio of 7351:1, using a simple autoencoder with a two-layer encoder over the concatenated embeddings of five pretrained geospatial FMs: CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0. On NeuCo-Bench, fusing five FM embeddings outperforms each individual FM, and fusing all embeddings performs at least as well as other combinations. Fusion is therefore a robust strategy when neither the downstream tasks nor the relative performance of the FMs is known a priori. Our attribution analysis shows that the benchmark's linear probes rely on different FMs for different tasks. We also uncover a disconnect between reconstruction error and performance on the NeuCo-Bench benchmark caused by a combination of low sample sizes and using weakly regularized linear probes for prediction.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="eess.SY" />
-    <category term="astro-ph.IM" />
-  </entry>
-  <entry>
-    <title>High-Performance Hardware Accelerators for Next Generation On-Board Data Processing</title>
-    <link href="http://arxiv.org/abs/2612.01244v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01244v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Antonis Paschalis</name>
-    </author>
-    <author>
-      <name>Panagiotis Chatziantoniou</name>
-    </author>
-    <author>
-      <name>Dimitris Theodoropoulos</name>
-    </author>
-    <author>
-      <name>Antonis Tsigkanos</name>
-    </author>
-    <author>
-      <name>Nektarios Kranitis</name>
-    </author>
-    <summary type="text">Hyperspectral imaging is a key remote sensing technology. The explosive growth in hyperspectral image data volume (several TBs per orbit) and instrument data rates (in the range of 20 Gbps), compete with limited available on-board storage resources and downlink bandwidth, making hyperspectral image data compression a mission critical on-board data processing task. In order to provide continuous and reliable data transfer from the on-board systems to the ground stations, channel coding is being applied at the end of the data processing pipeline to guarantee reliable communications even at low signal-to-noise ratio regimes. Moreover, erasure correcting codes working on information packets rather than bits or symbols, can provide downlink reliability in future RF and optical links especially when Automatic Repeat Queuing (ARQ) strategies are either problematic or impossible due to specific service delay constraints and intermittent connectivity. Committed to the vision for "Space Technology Designed in Greece", in this special session paper, we provide an overview of cutting-edge technology high-performance hardware accelerators developed in the NKUA Digital Systems and Computer Architecture Laboratory (DSCAL), applicable to next-generation payloads for earth observation, optical/RF communication and connectivity, including CCSDS hyperspectral image compression and channel-coding at bit-level and packet-level.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance</title>
-    <link href="http://arxiv.org/abs/2612.01224v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.01224v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Panagiotis Chatziantoniou</name>
-    </author>
-    <author>
-      <name>Antonis Tsigkanos</name>
-    </author>
-    <author>
-      <name>Dimitris Theodoropoulos</name>
-    </author>
-    <author>
-      <name>Nektarios Kranitis</name>
-    </author>
-    <author>
-      <name>Antonis Paschalis</name>
-    </author>
-    <summary type="text">Hyperspectral and multispectral imaging plays a crucial role in Earth observation, but the large data volumes require compression for storage and downlink. The CCSDS 123.0-B-2 standard, released in 2019, supports near-lossless compression through a closed-loop quantizer and introduces a Hybrid Entropy Coder. However, the in-loop quantizer adds data dependencies that limit throughput. This work presents an efficient parallel hardware architecture based on CCSDS 123.0-B-2, addressing this bottleneck with an external, hardware-efficient quantizer while maintaining competitive near-lossless reconstruction quality and CCSDS compatibility. Segmentation along the spectral cube's X-axis enables scalable throughput with a constant embedded memory footprint. Implemented in VHDL and targeting Xilinx Kintex UltraScale technology, the architecture is validated and demonstrated using SpaceFibre serial-link IP cores and test equipment, achieving very high code coverage. Measurements on a complete breadboard system show that a single hyperspectral compression engine (HCE) achieves 285 MSamples/s (4.56 Gb/s) at 1.68 W, while six parallel HCEs achieve 1590 MSamples/s (25.44 Gb/s) at 6.12 W. Maximum performance depends on image dimensions, available FPGA resources and high-speed serial-interface technology. To the best of our knowledge, this implementation achieves the highest throughput for CCSDS 123.0-B-2-based near-lossless compression on FPGA technology suitable for next-generation institutional missions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset</title>
-    <link href="http://arxiv.org/abs/2612.00671v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.00671v1</id>
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <author>
-      <name>Sirui Wang</name>
-    </author>
-    <author>
-      <name>Jiang He</name>
-    </author>
-    <author>
-      <name>Zhenghang Yuan</name>
-    </author>
-    <author>
-      <name>Shanwen Wang</name>
-    </author>
-    <author>
-      <name>Xin Sun</name>
-    </author>
-    <author>
-      <name>Xiao Xiang Zhu</name>
-    </author>
-    <summary type="text">Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale hyperspectral archives often lack reliable annotations and multimodal alignment. These limitations become increasingly critical in the era of foundation models (FMs), which rely on large-scale, diverse data for pre-training. Moreover, emerging multimodal and conditional generative paradigms further require structured semantic and language-level signals. This paper reviews the evolution of hyperspectral datasets and foundation models, identifying key data bottlenecks that limit current research. We argue that the lack of large-scale mul- timodal hyperspectral datasets remains a fundamental barrier. To address this issue, we propose the One-for-All Hyperspec- tral Image dataset (OFA-HSI), which integrates multi-resolution hyperspectral imagery, multispectral imagery (MSI), land-cover annotations, and text-based descriptions across diverse regions. OFA-HSI provides a unified data infrastructure for hyperspectral learning and supports the development of general-purpose mod- els for pre-training foundation models. We further establish a benchmarking framework to evaluate hyperspectral foundation models on multiple tasks. OFA-HSI is designed not merely as a hyperspectral archive but as a reusable data infrastructure connecting pretraining, adaptation, and downstream evaluation. The dataset (except EnMAP) and code will be publicly shared at [https://github.com/zhu-xlab/OFA-HSI].</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zhu-xlab/OFA-HSI"&gt;https://github.com/zhu-xlab/OFA-HSI&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
+    <category term="Machine Learning" />
+    <category term="Computer Vision; Image and Video Processing" />
   </entry>
 </feed>
