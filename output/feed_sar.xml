@@ -4,16 +4,34 @@
   <id>https://rspaper.top/output/feed_sar.xml</id>
   <link href="https://rspaper.top/output/feed_sar.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-08T11:33:02Z</updated>
+  <updated>2026-12-09T08:11:15Z</updated>
   <subtitle>Latest remote sensing papers (last 7 days) — 4 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
   <entry>
+    <title>High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</title>
+    <link href="http://arxiv.org/abs/2612.13604v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.13604v1</id>
+    <published>2026-12-08T00:00:00Z</published>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <author>
+      <name>Jimin Hwang</name>
+    </author>
+    <author>
+      <name>Hunsoo Song</name>
+    </author>
+    <summary type="text">Widely available global elevation products such as Copernicus DEM GLO-30 provide broad coverage, but often retain digital surface model (DSM)-like biases over vegetation and built structures, limiting their use as bare-earth digital terrain models (DTMs). This study tests whether geospatial foundation model embeddings can serve as transferable auxiliary context for refining such products, and whether their utility depends on fusion design. Using released AlphaEarth embeddings as the evaluated foundation model representation, we formulate GLO-30-to-terrain refinement as residual learning across 113 areas of interest in the conterminous United States, with a 10 m bare-earth DTM from the U.S. Geological Survey 3D Elevation Program (3DEP) as reference. We compare AlphaEarth with conventional Sentinel-1/2 composites under an AOI-level random split and a Leave-One-Ecoregion-Out (LOEO) geographic transfer protocol, using three matched fusion designs: naive early concatenation, dual-branch bottleneck concatenation, and DualBranch-FiLM, a DEM-centric feature-wise linear modulation architecture that conditions the elevation pathway with auxiliary features. Under DualBranch-FiLM, AlphaEarth reduces random-split RMSE from 2.35 m with Sentinel-1/2 to 1.95 m and lowers LOEO macro-averaged RMSE from 3.14 m to 2.61 m. The same configuration also yields the lowest terrain-derivative errors, indicating that elevation improvements are accompanied by better topographic fidelity. Stratified analyses show that improvements are concentrated in dense-canopy, impervious, and steep-slope regimes, where DSM-like biases are expected to be strongest. These results suggest that AlphaEarth embeddings can support scalable DSM-to-DTM refinement when integrated through a DEM-centric modulation architecture; whether similar benefits extend to other foundation model embeddings remains to be tested.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted for publication in ISPRS Journal of Photogrammetry and Remote Sensing&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; 3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
     <title>GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning</title>
-    <link href="http://arxiv.org/abs/2612.11056v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.11056v1</id>
+    <link href="http://arxiv.org/abs/2612.11056v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.11056v2</id>
     <published>2026-12-07T00:00:00Z</published>
     <updated>2026-12-07T00:00:00Z</updated>
     <author>
@@ -102,44 +120,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge</title>
-    <link href="http://arxiv.org/abs/2612.10495v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.10495v1</id>
-    <published>2026-12-02T00:00:00Z</published>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <author>
-      <name>Dávid Kerekes</name>
-    </author>
-    <author>
-      <name>Eric Brune</name>
-    </author>
-    <author>
-      <name>Ritu Yadav</name>
-    </author>
-    <author>
-      <name>Rikard Vinge</name>
-    </author>
-    <author>
-      <name>Isabelle Wittmann</name>
-    </author>
-    <author>
-      <name>Valerio Marsocci</name>
-    </author>
-    <author>
-      <name>Yuru Jia</name>
-    </author>
-    <author>
-      <name>Conrad M. Albrecht</name>
-    </author>
-    <author>
-      <name>Andrea Nascetti</name>
-    </author>
-    <summary type="text">We present the neural compression approach to fusing foundation model (FM) embeddings that won the Embed2Scale challenge. Our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, a compression ratio of 7351:1, using a simple autoencoder with a two-layer encoder over the concatenated embeddings of five pretrained geospatial FMs: CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0. On NeuCo-Bench, fusing five FM embeddings outperforms each individual FM, and fusing all embeddings performs at least as well as other combinations. Fusion is therefore a robust strategy when neither the downstream tasks nor the relative performance of the FMs is known a priori. Our attribution analysis shows that the benchmark's linear probes rely on different FMs for different tasks. We also uncover a disconnect between reconstruction error and performance on the NeuCo-Bench benchmark caused by a combination of low sample sizes and using weakly regularized linear probes for prediction.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Computer Vision; Image and Video Processing" />
   </entry>
 </feed>

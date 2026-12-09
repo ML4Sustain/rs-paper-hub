@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-08T11:33:02Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 7 entries</subtitle>
+  <updated>2026-12-09T08:11:15Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -154,44 +154,5 @@
     <summary type="text">Hyperspectral images (HSIs) capture scene information across numerous spectral bands, exhibiting strong spectral redundancy that can be exploited for compression. We propose ZSHSI, a zero-shot HSI compression framework that combines PCA-based spectral dimensionality reduction with two neural coding interfaces, without requiring external HSI training data. PCA transforms the original HSI into a small number of spatial coefficient maps, which are compressed using either pretrained or per-image neural codecs. For pretrained coding, we develop a coefficient-map-level rate-distortion optimization (RDO) scheme to select the coding model and quality level for each map, or skip it, based on reconstructed-HSI distortion and bitrate. For per-image coding, we adapt per-image neural codecs to jointly encode coefficient maps using shared latent representations and network parameters optimized under an HSI-domain rate-distortion objective. We evaluate ZSHSI on four natural-image datasets and four remote-sensing scenes against conventional, RGB-based, and HSI-specific compression baselines. Across the evaluated datasets and scenes, both coding interfaces achieve improved PSNR relative to competing baselines in their respective comparisons over common bitrate ranges. Ablation studies further show that RDO is critical to realizing the benefits of PCA-based compression and reduces sensitivity to the number of retained principal components at low bitrates.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge</title>
-    <link href="http://arxiv.org/abs/2612.10495v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.10495v1</id>
-    <published>2026-12-02T00:00:00Z</published>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <author>
-      <name>Dávid Kerekes</name>
-    </author>
-    <author>
-      <name>Eric Brune</name>
-    </author>
-    <author>
-      <name>Ritu Yadav</name>
-    </author>
-    <author>
-      <name>Rikard Vinge</name>
-    </author>
-    <author>
-      <name>Isabelle Wittmann</name>
-    </author>
-    <author>
-      <name>Valerio Marsocci</name>
-    </author>
-    <author>
-      <name>Yuru Jia</name>
-    </author>
-    <author>
-      <name>Conrad M. Albrecht</name>
-    </author>
-    <author>
-      <name>Andrea Nascetti</name>
-    </author>
-    <summary type="text">We present the neural compression approach to fusing foundation model (FM) embeddings that won the Embed2Scale challenge. Our method compresses multiseasonal, multimodal Sentinel-1 (radar) and Sentinel-2 (optical) data cubes into a 1024-dimensional vector, a compression ratio of 7351:1, using a simple autoencoder with a two-layer encoder over the concatenated embeddings of five pretrained geospatial FMs: CROMA, DOFA, Scale-MAE, Copernicus-FM, and Prithvi-EO-2.0. On NeuCo-Bench, fusing five FM embeddings outperforms each individual FM, and fusing all embeddings performs at least as well as other combinations. Fusion is therefore a robust strategy when neither the downstream tasks nor the relative performance of the FMs is known a priori. Our attribution analysis shows that the benchmark's linear probes rely on different FMs for different tasks. We also uncover a disconnect between reconstruction error and performance on the NeuCo-Bench benchmark caused by a combination of low sample sizes and using weakly regularized linear probes for prediction.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 5 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Computer Vision; Image and Video Processing" />
   </entry>
 </feed>
