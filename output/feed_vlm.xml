@@ -4,12 +4,38 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-09T12:14:57Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 22 entries</subtitle>
+  <updated>2026-12-10T11:45:46Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 18 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time</title>
+    <link href="http://arxiv.org/abs/2612.14734v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14734v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Prajwal Khanal</name>
+    </author>
+    <author>
+      <name>Yijian Zeng</name>
+    </author>
+    <author>
+      <name>Joost Beckers</name>
+    </author>
+    <author>
+      <name>Jiangtao Cai</name>
+    </author>
+    <author>
+      <name>Zhongbo Su</name>
+    </author>
+    <summary type="text">Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived indices to estimate soil moisture. Geospatial foundation-model embeddings, learned representations of multimodal satellite imagery, offer an alternative to those maps and satellite-derived indices, but whether they carry spatial and temporal information on root-zone soil moisture is unknown. We hypothesize that per-acquisition Sentinel-1 and Sentinel-2 embeddings from TerraMind describe spatial and temporal land-surface variation useful for estimating soil moisture. Here, we present TerraMoisture, a transformer trained on 2016-2022 global in-situ observations to estimate daily soil moisture at 300 m resolution at 0-10, 10-30 and 30-100 cm, combining these embeddings with ERA5-Land meteorology and static and vegetation predictors. At new stations, in new years (2023-2025) and in both, the median unbiased root-mean-square error (ubRMSE) was between 0.043 and 0.049 m$^3$ m$^{-3}$ across depths. Bias was smaller than ERA5-Land, and at 0-10 cm ubRMSE was lower than SMAP and GSSM and similar to SoMo.ml. Input-exchange experiments and Shapley values showed that the embeddings had the largest share, 32-34 %, of the contribution of five predictor groups, and carried both spatial information, overlapping with the soil, elevation and land-cover maps, and temporal information, correlated with soil moisture anomalies and registering near-surface wetting after heavy precipitation. Per-acquisition embeddings thus open an avenue for estimating soil moisture across space and time, and could be extended to land-surface fluxes such as evapotranspiration.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 52 pages, 9 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Geophysics" />
+  </entry>
   <entry>
     <title>FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</title>
     <link href="http://arxiv.org/abs/2612.13625v1" rel="alternate" type="text/html" />
@@ -475,192 +501,6 @@
     <summary type="text">Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. We introduce TARget-aware Prompt LEarning (TARPLE), which learns semantic prototypes adapted to target objects using the aligned vision and text encoders of a pretrained VLM for few-shot object detection. We further study richer semantic supervision through object descriptions and find that, while class labels alone perform best, description-based prototypes become increasingly effective with more visual examples. Second, we examine robustness to image degradations common in satellite imagery and find that semantic prototypes remain substantially more stable than visual prototypes. This robustness is associated with improved vision-language alignment, measured by the shift between learned and hand-crafted prompt embeddings relative to target-object images. Across four remote sensing benchmarks, TARPLE consistently improves few-shot detection, with particularly strong gains for fine-grained categories that are difficult to distinguish visually.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.06315v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06315v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Ziqi Ye</name>
-    </author>
-    <author>
-      <name>Zepeng Xin</name>
-    </author>
-    <author>
-      <name>Zhen Zou</name>
-    </author>
-    <author>
-      <name>Danfeng Li</name>
-    </author>
-    <author>
-      <name>Ziyang Gong</name>
-    </author>
-    <author>
-      <name>Hongruixuan Chen</name>
-    </author>
-    <author>
-      <name>Di Wang</name>
-    </author>
-    <author>
-      <name>Xiaoxing Hu</name>
-    </author>
-    <author>
-      <name>Dongshuo Yin</name>
-    </author>
-    <author>
-      <name>Zhihang Zhong</name>
-    </author>
-    <author>
-      <name>Yue Zhou</name>
-    </author>
-    <author>
-      <name>Xiangyong Cao</name>
-    </author>
-    <author>
-      <name>Xue Yang</name>
-    </author>
-    <author>
-      <name>Yansheng Li</name>
-    </author>
-    <author>
-      <name>Haifeng Li</name>
-    </author>
-    <author>
-      <name>Feng Xu</name>
-    </author>
-    <author>
-      <name>Haipeng Wang</name>
-    </author>
-    <author>
-      <name>Junchi Yan</name>
-    </author>
-    <summary type="text">Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer. Its Memory-Efficient Regional Hybrid Attention (MERHA) decouples unmasked global visual context from spatially restricted regional text access, fusing both branches exactly via online log-sum-exp partition statistics without materializing dense joint masks. We also construct ControlEarth-4K, a dataset of 161,012 $4096\times4096$ EO images paired with dense semantic maps. Against 26 competing methods, ControlEarth achieves the best results on 10 of 12 generation metrics. With fixed real training sets, adding four times as many synthetic images improves all six evaluated downstream tasks under both in-domain and few-shot settings, and improves segmentation across four domain transfer directions. These results establish controllable 4K synthesis as an effective data augmentation resource for Earth observation. Our project homepage is available at https://conquer997.github.io/ControlEarth/.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 19 pages, 11 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs</title>
-    <link href="http://arxiv.org/abs/2612.06109v2" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06109v2</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Sihang Zhao</name>
-    </author>
-    <author>
-      <name>Chengjie Jiang</name>
-    </author>
-    <author>
-      <name>Jing Li</name>
-    </author>
-    <author>
-      <name>Yunqi Zhou</name>
-    </author>
-    <author>
-      <name>Jiafeng Yan</name>
-    </author>
-    <author>
-      <name>Jonathan Li</name>
-    </author>
-    <summary type="text">Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Code: https://github.com/sihang-ok/RSPrune.git Project page: https://sihang-ok.github.io/RSPrune/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification</title>
-    <link href="http://arxiv.org/abs/2612.05239v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05239v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Dubravko Ćulibrk</name>
-    </author>
-    <author>
-      <name>Nikola Marić</name>
-    </author>
-    <author>
-      <name>Filip Josifljević</name>
-    </author>
-    <author>
-      <name>Boshko Koloski</name>
-    </author>
-    <author>
-      <name>Dragi Kocev</name>
-    </author>
-    <author>
-      <name>Marko Pavlović</name>
-    </author>
-    <author>
-      <name>Sašo Džeroski</name>
-    </author>
-    <summary type="text">Multi-label classifiers typically assign each class its own token or query that attends over image patches, a design meant to let each class look at its own evidence. We show that in semi-supervised training scenario, typical in hierarchical multi-label classification this does not happen: without spatial supervision, the class tokens of a vision transformer collapse onto one attention map. This collapse is not caused by the classifier head, attention sinks or token initialisation. To address this deficiency we propose to ground the tokens. A training-free open-vocabulary segmenter marks, offline and without annotation, roughly where each class appears in every training image, labeled or not, and each class token's attention is trained to follow that map. The prior is used only during training, so inference costs nothing extra, and a constraint layer keeps predictions consistent with the label hierarchy. With 10% of images labeled and on representative data sets covering both remote sensing and general-purpose imagery (UC Merced, Potsdam, FLAIR #1 and COCO-Stuff), grounding raises AUPRC over the same model without it by 1.8 to 11.2 points, recovers 67-93% of the gain of grounding on true masks, outperforms state-of-the-art approaches on every dataset and generalises to methods relying on label queries. Our ablation study shows that the gain clearly comes from the models attending to where the prior points.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 8 pages main text, 27 pages with references and appendix&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding</title>
-    <link href="http://arxiv.org/abs/2612.05066v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05066v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yu Wan</name>
-    </author>
-    <author>
-      <name>Zaiyan Zhang</name>
-    </author>
-    <author>
-      <name>Jie Li</name>
-    </author>
-    <author>
-      <name>Liupeng Lin</name>
-    </author>
-    <author>
-      <name>Shaowei Shi</name>
-    </author>
-    <author>
-      <name>Yi Xiao</name>
-    </author>
-    <author>
-      <name>Rui Yu</name>
-    </author>
-    <author>
-      <name>Yao Zhang</name>
-    </author>
-    <author>
-      <name>Qiangqiang Yuan</name>
-    </author>
-    <summary type="text">Remote sensing visual grounding localizes an object specified by attributes, location, or contextual relations in a natural-language description. However, imaging modalities, description detail, and observation conditions alter the evidence used to identify a target, making language-target correspondence difficult to maintain. To this end, we introduce StableVG, an adaptation framework designed to maintain this correspondence through feature adaptation and prediction constraints. The physics-inspired mixture of experts (PI-MoE) combines shared features with modality-specific cues from optical, SAR, and infrared imagery. The target-indexed memory associates localization predictions across three description levels and provides historical references for target identity. To regularize sensitivity to appearance changes, we perturb the statistics of the adapted visual features and attenuate the perturbations at locations sensitive to the target's text-conditioned score. The perturbed predictions are constrained by both clean predictions and cross-description memory, linking robustness training to the same target references used for language consistency. Meanwhile we construct TriS-RSVG (Tri-Axis Stability Benchmark for Remote Sensing Visual Grounding), a ship-focused benchmark, and evaluate StableVG in 36 settings spanning three modalities, three description levels, and clean or modality-specific degraded conditions. On GroundingDINO, StableVG updates 1.54 million parameters and achieves 41.69% mIoU, averaged equally over the 36 settings, exceeding LoRA by 11.43 percentage points. The code will be released at https://github.com/KIKYOUWY/StableVG.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/KIKYOUWY/StableVG"&gt;https://github.com/KIKYOUWY/StableVG&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Sat360: Mask-Guided Text Alignment for Satellite Images</title>
-    <link href="http://arxiv.org/abs/2612.06606v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06606v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Brian Song</name>
-    </author>
-    <author>
-      <name>Aayush Dhakal</name>
-    </author>
-    <author>
-      <name>Nathan Jacobs</name>
-    </author>
-    <summary type="text">Understanding the relationship between satellite images and ground-level images is crucial for numerous geospatial applications, including autonomous navigation, urban planning, and search and rescue operations. Relevant works, such as GRAFT and Sat2Cap, have leveraged pre-trained vision-language models to learn the correspondence between satellite images and ground-level image descriptions. One key limitation of the existing approaches is that they learn a single ground-level representation for a given satellite image, resulting in coarse-grained information. In this work, we propose Sat360, a framework that learns how satellite images correspond to ground-level image descriptions for a given viewing direction. By matching directional crops from street-view panoramas to simple directional overhead masks, we learn fine-grained region alignment without manual labeling. We also study occlusion-aware masks as an exploratory visibility refinement and find that simple directional masks capture most of the benefit while requiring substantially less mask generation machinery. By leveraging the joint vision-language space, Sat360 enables zero-shot tasks such as fine-grained cross-view retrieval, orientation estimation, and open-vocabulary aerial segmentation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>

@@ -8852,5 +8852,24 @@
     "_added_date": "2026-12-09",
     "Category": "Method",
     "_tasks": "3D"
+  },
+  {
+    "Type": "Geophysics",
+    "Subtype": "",
+    "Date": "2026-12-09",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.14734v1",
+    "Abstract": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived indices to estimate soil moisture. Geospatial foundation-model embeddings, learned representations of multimodal satellite imagery, offer an alternative to those maps and satellite-derived indices, but whether they carry spatial and temporal information on root-zone soil moisture is unknown. We hypothesize that per-acquisition Sentinel-1 and Sentinel-2 embeddings from TerraMind describe spatial and temporal land-surface variation useful for estimating soil moisture. Here, we present TerraMoisture, a transformer trained on 2016-2022 global in-situ observations to estimate daily soil moisture at 300 m resolution at 0-10, 10-30 and 30-100 cm, combining these embeddings with ERA5-Land meteorology and static and vegetation predictors. At new stations, in new years (2023-2025) and in both, the median unbiased root-mean-square error (ubRMSE) was between 0.043 and 0.049 m$^3$ m$^{-3}$ across depths. Bias was smaller than ERA5-Land, and at 0-10 cm ubRMSE was lower than SMAP and GSSM and similar to SoMo.ml. Input-exchange experiments and Shapley values showed that the embeddings had the largest share, 32-34 %, of the contribution of five predictor groups, and carried both spatial information, overlapping with the soil, elevation and land-cover maps, and temporal information, correlated with soil moisture anomalies and registering near-surface wetting after heavy precipitation. Per-acquisition embeddings thus open an avenue for estimating soil moisture across space and time, and could be extended to land-surface fluxes such as evapotranspiration.",
+    "code": "",
+    "Publication": "52 pages, 9 figures",
+    "BibTex": "@article{khanal2026terramoisture,\n  title={TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time},\n  author={Prajwal Khanal and Yijian Zeng and Joost Beckers and Jiangtao Cai and Zhongbo Su},\n  journal={arXiv preprint arXiv:2612.14734v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.14734v1}\n}",
+    "Authors": "Prajwal Khanal, Yijian Zeng, Joost Beckers, Jiangtao Cai, Zhongbo Su",
+    "_added_date": "2026-12-10",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]

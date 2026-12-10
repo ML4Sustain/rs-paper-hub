@@ -4,12 +4,137 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-09T12:14:57Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 42 entries</subtitle>
+  <updated>2026-12-10T11:45:46Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 36 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization</title>
+    <link href="http://arxiv.org/abs/2612.15206v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.15206v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Bo Lv</name>
+    </author>
+    <author>
+      <name>Le Wu</name>
+    </author>
+    <author>
+      <name>Xinwang Xiao</name>
+    </author>
+    <author>
+      <name>Guoqi Wang</name>
+    </author>
+    <author>
+      <name>Yingying Zhu</name>
+    </author>
+    <summary type="text">Cross-View Object Geo-Localization (CVOGL) aims to localize a query-specified target by establishing object-level correspondence between the query target and its corresponding instance in a geo-referenced reference image. Existing methods usually represent object locations with horizontal bounding boxes (HBBs). However, many objects in remote sensing images exhibit diverse geometric layouts, for which HBBs provide limited geometric representations and often fail to accurately capture object locations and spatial extents, thereby restricting localization precision. Furthermore, due to the high annotation cost of oriented bounding boxes (OBBs) and segmentation masks, existing CVOGL datasets and methods remain predominantly focused on HBB-based localization. To address this gap, we formulate HBB-to-OBB CVOGL, a weakly supervised localization task that aims to learn OBB representations across views using only HBB annotations. To facilitate research on this problem and support standardized evaluation, we construct the CVROGL dataset and establish a corresponding benchmark. We further propose H2RBoxGeo, a weakly supervised framework for learning OBB localization from HBB-only supervision. Extensive experiments on CVROGL show that, despite using only HBB annotations, H2RBoxGeo learns effective OBB representations and achieves state-of-the-art performance across most OBB localization metrics, demonstrating that accurate localization can be achieved under low-cost HBB supervision.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc;OD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time</title>
+    <link href="http://arxiv.org/abs/2612.14734v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14734v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Prajwal Khanal</name>
+    </author>
+    <author>
+      <name>Yijian Zeng</name>
+    </author>
+    <author>
+      <name>Joost Beckers</name>
+    </author>
+    <author>
+      <name>Jiangtao Cai</name>
+    </author>
+    <author>
+      <name>Zhongbo Su</name>
+    </author>
+    <summary type="text">Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived indices to estimate soil moisture. Geospatial foundation-model embeddings, learned representations of multimodal satellite imagery, offer an alternative to those maps and satellite-derived indices, but whether they carry spatial and temporal information on root-zone soil moisture is unknown. We hypothesize that per-acquisition Sentinel-1 and Sentinel-2 embeddings from TerraMind describe spatial and temporal land-surface variation useful for estimating soil moisture. Here, we present TerraMoisture, a transformer trained on 2016-2022 global in-situ observations to estimate daily soil moisture at 300 m resolution at 0-10, 10-30 and 30-100 cm, combining these embeddings with ERA5-Land meteorology and static and vegetation predictors. At new stations, in new years (2023-2025) and in both, the median unbiased root-mean-square error (ubRMSE) was between 0.043 and 0.049 m$^3$ m$^{-3}$ across depths. Bias was smaller than ERA5-Land, and at 0-10 cm ubRMSE was lower than SMAP and GSSM and similar to SoMo.ml. Input-exchange experiments and Shapley values showed that the embeddings had the largest share, 32-34 %, of the contribution of five predictor groups, and carried both spatial information, overlapping with the soil, elevation and land-cover maps, and temporal information, correlated with soil moisture anomalies and registering near-surface wetting after heavy precipitation. Per-acquisition embeddings thus open an avenue for estimating soil moisture across space and time, and could be extended to land-surface fluxes such as evapotranspiration.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 52 pages, 9 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Geophysics" />
+  </entry>
+  <entry>
+    <title>GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models</title>
+    <link href="http://arxiv.org/abs/2612.14524v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14524v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Luca Marini</name>
+    </author>
+    <author>
+      <name>Joris Timmermans</name>
+    </author>
+    <author>
+      <name>Gabriele Meoni</name>
+    </author>
+    <author>
+      <name>Jian Guo</name>
+    </author>
+    <summary type="text">Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner, a largely automated pipeline that corrects these errors without satellite ephemeris, attitude records, a sensor model or manually collected ground control points. GeoRefiner matches each tile against a temporally close Sentinel-2 L1C reference with deep feature matchers, assigns each correspondence a digital elevation model (DEM) height and fits a 3D rational function model (RFM) with height-free denominators from scratch. Because the correspondences contain many outliers, hypotheses are generated with a six-point first-order RFM and the full model is estimated by local optimization (RFM1-LO). Per-pixel georeferencing maps are obtained by inverting the RFM, and monotonicity-constrained refinement (MCR) replaces local coordinate reversals. On seven PhiSat-2 tiles spanning coastal, urban, arid, forested and mountainous terrain, evaluated at 13-15 independent check points per tile, GeoRefiner reduces the RMSE with respect to Sentinel-2 to 4.9-18.4 m (mean 10.6 m). Among nine sparse and dense matchers, only RoMa stays below 19 m at every site. Compared with RANSAC on the full RFM, RFM1-LO lowers the error in most matcher-site pairs and halves RoMa's worst-site error. DEM heights reduce the error 20-fold on Alpine terrain viewed about 12° off nadir, whereas an optional water filter and MCR bring no significant gain.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc;3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal</title>
+    <link href="http://arxiv.org/abs/2612.14367v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14367v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Yuqian Meng</name>
+    </author>
+    <author>
+      <name>Ding Yuan</name>
+    </author>
+    <author>
+      <name>Yangyan Deng</name>
+    </author>
+    <author>
+      <name>Yifan Yang</name>
+    </author>
+    <author>
+      <name>Jiaxu Wan</name>
+    </author>
+    <summary type="text">Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) ambiguity between dark non-shadow and cast-shadow regions across diverse urban land-cover types; (3) high-resolution inference constrained by model input size, with detail loss from downsampling or illumination inconsistency from tiling. To address these issues, we make three contributions: (1) CCSR, a large real-world urban LARS shadow-removal dataset comprising over 11K aligned shadow/shadow-free pairs, evaluation images at 2K+/4K+ resolutions, and 4.44 km$^2$ of ground coverage; (2) GeoSurprise, a diffusion framework that models cast shadows as anomalous illumination attenuation within locally geometry-consistent surface neighborhoods and introduces geometry-aware spatial surprise (SpS) to measure this anomaly, thereby providing explicit spatial guidance for restoration and reducing over-correction of intrinsically dark regions; and (3) a hierarchical fusion strategy in Lab space for full-resolution restoration, providing multi-scale neighborhood context for SpS estimation and recursively fusing global references with local restorations to preserve illumination consistency and detail fidelity. Experiments on UAV-SC and CCSR show that GeoSurprise outperforms representative competing methods while supporting reliable restoration on high-resolution LARS imagery.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Hierarchical Rank Aggregation: A Unified Framework for Conformal Prediction</title>
+    <link href="http://arxiv.org/abs/2612.14238v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.14238v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Lan Wei</name>
+    </author>
+    <author>
+      <name>Yi Ding</name>
+    </author>
+    <author>
+      <name>Wenlin Dai</name>
+    </author>
+    <author>
+      <name>Xuehu Zhu</name>
+    </author>
+    <summary type="text">We propose Hierarchical Rank Aggregation (HRA), a rank-based framework for multivariate conformal prediction. Classical score-based methods compress multidimensional structure into scalar summaries. This distorts geometry, reduces dimensional adaptivity, and risks covering zero-density regions. HRA instead builds valid prediction sets through layer-wise rank consensus. It applies localized discrepancy operators across sequential coordinate tiers, combining the distribution-free robustness of ordinal ranking with the geometric clarity of metric evaluations. Theoretically, HRA achieves envelope fidelity and local ordinal stability. This circumvents the rank volatility implied by Arrow's Impossibility Theorem under sample augmentation. The resulting prediction regions are decoupled, geometrically transparent hyper-rectangles. Moreover, the hierarchical design prevents over-expansion into empty domains, regardless of the discrepancy metric used. Experiments on synthetic vector distributions, functional trajectories, and satellite remote sensing benchmarks show that HRA produces compact, adaptive prediction sets with exact finite-sample coverage.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 50 pages, 10 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="stat.ME" />
+    <category term="Machine Learning" />
+  </entry>
   <entry>
     <title>FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</title>
     <link href="http://arxiv.org/abs/2612.13625v1" rel="alternate" type="text/html" />
@@ -854,350 +979,5 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.06315v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06315v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Ziqi Ye</name>
-    </author>
-    <author>
-      <name>Zepeng Xin</name>
-    </author>
-    <author>
-      <name>Zhen Zou</name>
-    </author>
-    <author>
-      <name>Danfeng Li</name>
-    </author>
-    <author>
-      <name>Ziyang Gong</name>
-    </author>
-    <author>
-      <name>Hongruixuan Chen</name>
-    </author>
-    <author>
-      <name>Di Wang</name>
-    </author>
-    <author>
-      <name>Xiaoxing Hu</name>
-    </author>
-    <author>
-      <name>Dongshuo Yin</name>
-    </author>
-    <author>
-      <name>Zhihang Zhong</name>
-    </author>
-    <author>
-      <name>Yue Zhou</name>
-    </author>
-    <author>
-      <name>Xiangyong Cao</name>
-    </author>
-    <author>
-      <name>Xue Yang</name>
-    </author>
-    <author>
-      <name>Yansheng Li</name>
-    </author>
-    <author>
-      <name>Haifeng Li</name>
-    </author>
-    <author>
-      <name>Feng Xu</name>
-    </author>
-    <author>
-      <name>Haipeng Wang</name>
-    </author>
-    <author>
-      <name>Junchi Yan</name>
-    </author>
-    <summary type="text">Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guided by semantic layouts, injecting regional category prompts and structural conditions into a pretrained multimodal flow-matching Transformer. Its Memory-Efficient Regional Hybrid Attention (MERHA) decouples unmasked global visual context from spatially restricted regional text access, fusing both branches exactly via online log-sum-exp partition statistics without materializing dense joint masks. We also construct ControlEarth-4K, a dataset of 161,012 $4096\times4096$ EO images paired with dense semantic maps. Against 26 competing methods, ControlEarth achieves the best results on 10 of 12 generation metrics. With fixed real training sets, adding four times as many synthetic images improves all six evaluated downstream tasks under both in-domain and few-shot settings, and improves segmentation across four domain transfer directions. These results establish controllable 4K synthesis as an effective data augmentation resource for Earth observation. Our project homepage is available at https://conquer997.github.io/ControlEarth/.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 19 pages, 11 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs</title>
-    <link href="http://arxiv.org/abs/2612.06109v2" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06109v2</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Sihang Zhao</name>
-    </author>
-    <author>
-      <name>Chengjie Jiang</name>
-    </author>
-    <author>
-      <name>Jing Li</name>
-    </author>
-    <author>
-      <name>Yunqi Zhou</name>
-    </author>
-    <author>
-      <name>Jiafeng Yan</name>
-    </author>
-    <author>
-      <name>Jonathan Li</name>
-    </author>
-    <summary type="text">Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reducing the cost of downstream reasoning while leaving the visual encoding stage intact. Pruning at an intermediate vision encoder layer could further reduce this cost, but removing tokens at this stage may disrupt subsequent feature interactions. To investigate this issue, we conduct a layer-wise group-removal analysis and make three observations: (1) text-vision relevance alone can overlook visual groups whose removal substantially affects subsequent feature encoding; (2) these removal-sensitive groups often correspond to task-relevant visual regions; and (3) their relative removal sensitivity is consistent across layers. Motivated by these findings, we propose RSPrune, a training-free method for removal-sensitivity-guided visual token pruning at an intermediate ViT layer. RSPrune simulates group removal to estimate query-conditioned removal sensitivity, which guides token selection. We further formulate fixed-budget selection as a spatially constrained evidence coverage problem that jointly preserves semantic relevance and removal-sensitive contextual information. Compared with unpruned Qwen3-VL-8B, RSPrune improves average accuracy across three datasets from 41.6% to 47.1%. On XLRS-Bench, it prunes 80% of visual tokens, achieving a 6.43x inference speedup and reducing FLOPs by 55.8% relative to the same baseline.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Code: https://github.com/sihang-ok/RSPrune.git Project page: https://sihang-ok.github.io/RSPrune/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing</title>
-    <link href="http://arxiv.org/abs/2612.06068v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06068v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Lina Jarboui</name>
-    </author>
-    <author>
-      <name>Daniele Picone</name>
-    </author>
-    <summary type="text">Overall classification accuracy of land-cover maps provides little information about the reliability of individual pixel predictions. Standard conformal prediction provides marginal coverage, but coverage can be substantially lower for mixed pixels and rare classes in hyperspectral scenes. Prediction sets alone provide limited insight into the conditions associated with classification uncertainty. We propose a framework that employs spectral unmixing to enhance both the calibration and the diagnosis of classification uncertainty. Abundance entropy defines the calibration groups and, when enough labels are available, class membership refines them. Under random sampling of labeled pixels, we establish group-conditional coverage guarantees without requiring spatial independence. We adapt finite-population conformal inference to these groups and derive a bound on the joint probability of classification error and absence of a warning. A pixel is labeled reliable when its prediction set contains only the mapped class, and flagged for review otherwise. Each flagged pixel receives a diagnostic category by relating classification difficulty to abundance entropy, pixel brightness, and ensemble disagreement. Experiments on four hyperspectral scenes, with and without auxiliary LiDAR features, show that entropy-informed calibration improves coverage balance with limited increases in prediction-set size, and that class-entropy calibration further improves coverage of rare classes when sufficient calibration labels are available. The diagnosis maps concentrate most classification errors within a minority of evaluated pixels. By complementing overall accuracy with calibrated prediction sets and diagnostic information, the framework provides a basis for pixel-level reliability assessment and targeted map validation in hyperspectral remote sensing.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 42 pages, including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>Graph2Road: Remote Sensing Image Generation in Overpass Scenes Guided by Road Graphs</title>
-    <link href="http://arxiv.org/abs/2612.05330v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05330v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Pan Yin</name>
-    </author>
-    <author>
-      <name>Haotong Cai</name>
-    </author>
-    <author>
-      <name>Shuai Yang</name>
-    </author>
-    <author>
-      <name>Datao Tang</name>
-    </author>
-    <author>
-      <name>Yuntao Shou</name>
-    </author>
-    <author>
-      <name>Hao Wang</name>
-    </author>
-    <author>
-      <name>Kaiyu Li</name>
-    </author>
-    <author>
-      <name>Cong Zhao</name>
-    </author>
-    <author>
-      <name>Xiangyong Cao</name>
-    </author>
-    <summary type="text">Overpasses are among the most complex structures in road networks, yet paired satellite imagery and road graphs of overpass scenes remain scarce, as multilevel occlusion makes road graph annotation costly. Generating satellite imagery from road graphs offers a scalable alternative, but existing remote sensing generators rely on two dimensional conditions such as masks and edge contours, which cannot distinguish a crossroad from an overpass sharing the same footprint. In this paper, we propose Graph2Road, a framework that generates remote sensing imagery of overpass scenes guided by road graphs, whose explicit connectivity resolves this topological ambiguity. First, we construct RoadGen, a dedicated dataset centered on overpasses that pairs satellite images with road masks, local road graphs, and captions. Second, we design the Graph Spatial Encoder (GSE), which encodes local road trajectories and crossing connectivity into edge and relation tokens that participate in the joint attention of a diffusion transformer. Third, since road graphs do not specify which road passes above, we propose Overpass Structure Optimization (OSO), a crossing weighted preference optimization method that steers the generator toward physically plausible overpass structures. Experiments show that Graph2Road generates more realistic overpass-scene imagery and preserves road-network topology more faithfully than state-of-the-art methods.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Belay That Token: Free Spatial Priors for Semi-Supervised Hierarchical Multi-Label Classification</title>
-    <link href="http://arxiv.org/abs/2612.05239v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05239v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Dubravko Ćulibrk</name>
-    </author>
-    <author>
-      <name>Nikola Marić</name>
-    </author>
-    <author>
-      <name>Filip Josifljević</name>
-    </author>
-    <author>
-      <name>Boshko Koloski</name>
-    </author>
-    <author>
-      <name>Dragi Kocev</name>
-    </author>
-    <author>
-      <name>Marko Pavlović</name>
-    </author>
-    <author>
-      <name>Sašo Džeroski</name>
-    </author>
-    <summary type="text">Multi-label classifiers typically assign each class its own token or query that attends over image patches, a design meant to let each class look at its own evidence. We show that in semi-supervised training scenario, typical in hierarchical multi-label classification this does not happen: without spatial supervision, the class tokens of a vision transformer collapse onto one attention map. This collapse is not caused by the classifier head, attention sinks or token initialisation. To address this deficiency we propose to ground the tokens. A training-free open-vocabulary segmenter marks, offline and without annotation, roughly where each class appears in every training image, labeled or not, and each class token's attention is trained to follow that map. The prior is used only during training, so inference costs nothing extra, and a constraint layer keeps predictions consistent with the label hierarchy. With 10% of images labeled and on representative data sets covering both remote sensing and general-purpose imagery (UC Merced, Potsdam, FLAIR #1 and COCO-Stuff), grounding raises AUPRC over the same model without it by 1.8 to 11.2 points, recovers 67-93% of the gain of grounding on true masks, outperforms state-of-the-art approaches on every dataset and generalises to methods relying on label queries. Our ablation study shows that the gain clearly comes from the models attending to where the prior points.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 8 pages main text, 27 pages with references and appendix&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers</title>
-    <link href="http://arxiv.org/abs/2612.05229v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05229v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Bahadır Utku Kesgin</name>
-    </author>
-    <author>
-      <name>Eren Akyol</name>
-    </author>
-    <author>
-      <name>Murat Kuşcu</name>
-    </author>
-    <author>
-      <name>Uğur Teğin</name>
-    </author>
-    <summary type="text">Optical computing harnesses the parallelism of light for machine learning, but nonlinear functions that are necessary for neural networks remain difficult to realize optically. Random lasers draw their feedback from multiple scattering, so many lasing modes with random spatial profiles compete for one shared gain medium. Here, we show that this mode competition acts as a nonlinear medium for optical computing. Our processor is an optofluidic random laser, a dye solution flowing through a structured microchannel and pumped by a sub-nanosecond microchip laser. Input images are written as phase-only holograms that shape the pump at constant pump energy, so the data reshape the gain landscape rather than the emitted light. We first show analytically that pump-mode overlaps act as fixed random weights and that mode competition in a random laser acts as a nonlinear computing medium. We then show experimentally that the random laser yields high accuracies, on par with digital neural networks, in tasks ranging from remote sensing to biomedical image classification. With only a trained linear readout, the laser outperforms the same readout of the raw input on remote-sensing and material-texture classification and matches a deep residual network on breast ultrasound images. Our approach also enables all-optical classification by recognizing the spectral fingerprint of each class. Since the flowing dye renews the gain and the chip and the fluid set the modes, these results open a route to self-renewing and reconfigurable photonic neural networks.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 19 pages&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="physics.optics" />
-  </entry>
-  <entry>
-    <title>Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky</title>
-    <link href="http://arxiv.org/abs/2612.05086v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05086v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Geon Yeong Park</name>
-    </author>
-    <author>
-      <name>Gayoung Lee</name>
-    </author>
-    <author>
-      <name>Jungho Lee</name>
-    </author>
-    <author>
-      <name>Minhyeok Heo</name>
-    </author>
-    <author>
-      <name>Minkyung Kwon</name>
-    </author>
-    <author>
-      <name>Hyunwook Choi</name>
-    </author>
-    <author>
-      <name>Junho Kim</name>
-    </author>
-    <author>
-      <name>Jong Chul Ye</name>
-    </author>
-    <author>
-      <name>Sujung Kim</name>
-    </author>
-    <author>
-      <name>Jin-Hwa Kim</name>
-    </author>
-    <summary type="text">Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://seoul-world-model-2.github.io/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>StableVG: Maintaining Language-Target Correspondence for Robust Remote Sensing Visual Grounding</title>
-    <link href="http://arxiv.org/abs/2612.05066v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.05066v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Yu Wan</name>
-    </author>
-    <author>
-      <name>Zaiyan Zhang</name>
-    </author>
-    <author>
-      <name>Jie Li</name>
-    </author>
-    <author>
-      <name>Liupeng Lin</name>
-    </author>
-    <author>
-      <name>Shaowei Shi</name>
-    </author>
-    <author>
-      <name>Yi Xiao</name>
-    </author>
-    <author>
-      <name>Rui Yu</name>
-    </author>
-    <author>
-      <name>Yao Zhang</name>
-    </author>
-    <author>
-      <name>Qiangqiang Yuan</name>
-    </author>
-    <summary type="text">Remote sensing visual grounding localizes an object specified by attributes, location, or contextual relations in a natural-language description. However, imaging modalities, description detail, and observation conditions alter the evidence used to identify a target, making language-target correspondence difficult to maintain. To this end, we introduce StableVG, an adaptation framework designed to maintain this correspondence through feature adaptation and prediction constraints. The physics-inspired mixture of experts (PI-MoE) combines shared features with modality-specific cues from optical, SAR, and infrared imagery. The target-indexed memory associates localization predictions across three description levels and provides historical references for target identity. To regularize sensitivity to appearance changes, we perturb the statistics of the adapted visual features and attenuate the perturbations at locations sensitive to the target's text-conditioned score. The perturbed predictions are constrained by both clean predictions and cross-description memory, linking robustness training to the same target references used for language consistency. Meanwhile we construct TriS-RSVG (Tri-Axis Stability Benchmark for Remote Sensing Visual Grounding), a ship-focused benchmark, and evaluate StableVG in 36 settings spanning three modalities, three description levels, and clean or modality-specific degraded conditions. On GroundingDINO, StableVG updates 1.54 million parameters and achieves 41.69% mIoU, averaged equally over the 36 settings, exceeding LoRA by 11.43 percentage points. The code will be released at https://github.com/KIKYOUWY/StableVG.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/KIKYOUWY/StableVG"&gt;https://github.com/KIKYOUWY/StableVG&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ZSHSI: Zero-Shot Hyperspectral Compression via Spectral Dimensionality Reduction</title>
-    <link href="http://arxiv.org/abs/2612.04809v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.04809v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Mengyu Zhao</name>
-    </author>
-    <author>
-      <name>Yongyu Xie</name>
-    </author>
-    <author>
-      <name>Ali Zafari</name>
-    </author>
-    <author>
-      <name>Shirin Jalali</name>
-    </author>
-    <summary type="text">Hyperspectral images (HSIs) capture scene information across numerous spectral bands, exhibiting strong spectral redundancy that can be exploited for compression. We propose ZSHSI, a zero-shot HSI compression framework that combines PCA-based spectral dimensionality reduction with two neural coding interfaces, without requiring external HSI training data. PCA transforms the original HSI into a small number of spatial coefficient maps, which are compressed using either pretrained or per-image neural codecs. For pretrained coding, we develop a coefficient-map-level rate-distortion optimization (RDO) scheme to select the coding model and quality level for each map, or skip it, based on reconstructed-HSI distortion and bitrate. For per-image coding, we adapt per-image neural codecs to jointly encode coefficient maps using shared latent representations and network parameters optimized under an HSI-domain rate-distortion objective. We evaluate ZSHSI on four natural-image datasets and four remote-sensing scenes against conventional, RGB-based, and HSI-specific compression baselines. Across the evaluated datasets and scenes, both coding interfaces achieve improved PSNR relative to competing baselines in their respective comparisons over common bitrate ranges. Ablation studies further show that RDO is critical to realizing the benefits of PCA-based compression and reduces sensitivity to the number of retained principal components at low bitrates.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>Sat360: Mask-Guided Text Alignment for Satellite Images</title>
-    <link href="http://arxiv.org/abs/2612.06606v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06606v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Brian Song</name>
-    </author>
-    <author>
-      <name>Aayush Dhakal</name>
-    </author>
-    <author>
-      <name>Nathan Jacobs</name>
-    </author>
-    <summary type="text">Understanding the relationship between satellite images and ground-level images is crucial for numerous geospatial applications, including autonomous navigation, urban planning, and search and rescue operations. Relevant works, such as GRAFT and Sat2Cap, have leveraged pre-trained vision-language models to learn the correspondence between satellite images and ground-level image descriptions. One key limitation of the existing approaches is that they learn a single ground-level representation for a given satellite image, resulting in coarse-grained information. In this work, we propose Sat360, a framework that learns how satellite images correspond to ground-level image descriptions for a given viewing direction. By matching directional crops from street-view panoramas to simple directional overhead masks, we learn fine-grained region alignment without manual labeling. We also study occlusion-aware masks as an exploratory visibility refinement and find that simple directional masks capture most of the benefit while requiring substantially less mask generation machinery. By leveraging the joint vision-language space, Sat360 enables zero-shot tasks such as fine-grained cross-view retrieval, orientation estimation, and open-vocabulary aerial segmentation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment</title>
-    <link href="http://arxiv.org/abs/2612.06381v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06381v1</id>
-    <published>2026-12-03T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Mohamed Mouaici</name>
-    </author>
-    <author>
-      <name>Fr{é}d{é}ric Royet</name>
-    </author>
-    <summary type="text">This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records, traffic conditions, weather information, and road infrastructure characteristics. The proposed system identifies accident-prone zones by analyzing geospatial patterns in accident occurrences and clusters these zones based on multi-criteria similarities. Subsequently, six predictive models are trained separately on each cluster to capture context-specific risk factors. The performance of the cluster-based models is evaluated against a global model trained on the entire dataset, showing that specialized models outperform the global model in detecting accident occurrences, with significant improvements in recall and F1-score. Further, the generalization ability of the approach is assessed by predicting accident occurrences in previously unseen zones, demonstrating the effectiveness of the clustering approach. To enhance interpretability, the integration of LIME (Local Interpretable Model-agnostic Explanations) is proposed to provide textual explanations for each prediction, supporting informed decision-making and proactive accident prevention.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
   </entry>
 </feed>

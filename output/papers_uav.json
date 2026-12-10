@@ -7180,5 +7180,24 @@
     "_added_date": "2026-11-24",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-09",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.14367v1",
+    "Abstract": "Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) ambiguity between dark non-shadow and cast-shadow regions across diverse urban land-cover types; (3) high-resolution inference constrained by model input size, with detail loss from downsampling or illumination inconsistency from tiling. To address these issues, we make three contributions: (1) CCSR, a large real-world urban LARS shadow-removal dataset comprising over 11K aligned shadow/shadow-free pairs, evaluation images at 2K+/4K+ resolutions, and 4.44 km$^2$ of ground coverage; (2) GeoSurprise, a diffusion framework that models cast shadows as anomalous illumination attenuation within locally geometry-consistent surface neighborhoods and introduces geometry-aware spatial surprise (SpS) to measure this anomaly, thereby providing explicit spatial guidance for restoration and reducing over-correction of intrinsically dark regions; and (3) a hierarchical fusion strategy in Lab space for full-resolution restoration, providing multi-scale neighborhood context for SpS estimation and recursively fusing global references with local restorations to preserve illumination consistency and detail fidelity. Experiments on UAV-SC and CCSR show that GeoSurprise outperforms representative competing methods while supporting reliable restoration on high-resolution LARS imagery.",
+    "code": "",
+    "Publication": "AAAI 2027",
+    "BibTex": "@article{meng2026geosurprise,\n  title={GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal},\n  author={Yuqian Meng and Ding Yuan and Yangyan Deng and Yifan Yang and Jiaxu Wan},\n  journal={arXiv preprint arXiv:2612.14367v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.14367v1}\n}",
+    "Authors": "Yuqian Meng, Ding Yuan, Yangyan Deng, Yifan Yang, Jiaxu Wan",
+    "_added_date": "2026-12-10",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]
