@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_agent.xml</id>
   <link href="https://rspaper.top/output/feed_agent.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-10T14:58:50Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 5 entries</subtitle>
+  <updated>2026-12-11T12:29:52Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 2 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -63,78 +63,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling</title>
-    <link href="http://arxiv.org/abs/2612.07180v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07180v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Yu Yan</name>
-    </author>
-    <author>
-      <name>Ran Sun</name>
-    </author>
-    <author>
-      <name>Chengxi Zhang</name>
-    </author>
-    <author>
-      <name>Jihe Wang</name>
-    </author>
-    <summary type="text">The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design solvers. To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. AgentEOS-Bench provides a realistic scheduling model and multi-scale datasets with synthetic instances. Its evaluator returns detailed feedback, including objective scores, specific constraint violations, runtimes, and error messages. For fair comparison, the benchmark supports two modes: function-level generation and solver-level development from scratch. Using AgentEOS-Bench, we evaluate metaheuristics, deep reinforcement learning (DRL), evolutionary frameworks, and LLM agents. Without external optimization libraries, LLM agents build complete solvers from scratch using one to four formal evaluations. These solvers adapt to problem scale by combining greedy construction, dynamic programming, and local search. Our best agent achieves the highest mean reward across all six scales on development and unseen instances. Its frozen solvers also transfer well to larger scales without extra development. Compared with evolutionary baselines, it cuts formal evaluations by over tenfold and averages 0.54 hours per scale. Our code is available at https://github.com/YYan99/AgentEOS-Bench.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/YYan99/AgentEOS-Bench"&gt;https://github.com/YYan99/AgentEOS-Bench&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning</title>
-    <link href="http://arxiv.org/abs/2612.07138v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07138v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Zhehui Wu</name>
-    </author>
-    <author>
-      <name>Yong Chen</name>
-    </author>
-    <author>
-      <name>He Huang</name>
-    </author>
-    <author>
-      <name>Yu Sheng</name>
-    </author>
-    <author>
-      <name>Wei He</name>
-    </author>
-    <author>
-      <name>Naoto Yokoya</name>
-    </author>
-    <summary type="text">Hyperspectral images (HSIs) often suffer from diverse composite degradations during acquisition, which challenge restoration methods with fixed capabilities. Cascaded task-specific models accumulate errors, while all-in-one models suffer from interference among degradations in shared parameters. In this work, we propose SHARP, a self-improving HSI restoration agent that grows by filling its measured capability gaps. By evaluating the spatial and spectral quality of its restoration tools, SHARP locates coverage gaps where its tools perform worst and decision gaps where it overlooks suitable tools. For coverage gaps, a coding agent constructs base tools, spatial-spectral coordinators that fuse tool outputs across locations and bands, and adapters that make tool chains compatible. SHARP records new tools once they pass staged admission. To use these tools under user requirements such as spectral fidelity and efficiency, we build a shared decision model that performs pre-execution planning and post-execution assessment without clean references. The model is retrained when selection regret reveals a decision gap. Experiments on natural and remote sensing HSIs show that SHARP outperforms state-of-the-art all-in-one models and restoration agents, while demonstrating generalization and real-world applicability. Code is available at https://github.com/ZhehuiWu/SHARP.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/ZhehuiWu/SHARP"&gt;https://github.com/ZhehuiWu/SHARP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 23 pages, 14 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa</title>
-    <link href="http://arxiv.org/abs/2612.08248v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.08248v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Satiyabooshan Murugaboopathy</name>
-    </author>
-    <author>
-      <name>Connor T. Jerzak</name>
-    </author>
-    <author>
-      <name>Adel Daoud</name>
-    </author>
-    <summary type="text">Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 44,137 malaria raster cell-years, we develop a benchmark comparing five predictor families: direct language models (with and without reasoning), live web agents, web agents restricted to evidence archived by the end of the target year, a probabilistic forecasting system, and Earth observation models. Even without web search, reasoning models leak post-target information, mentioning later dates, surveys, or papers in 8.6% of wealth and 46.1% of malaria thinking traces. On household wealth, satellites capture local physical signal while language models echo regional trends, as modality permutations confirm; live web agents add only 0.00463 in spatial $R^2$ beyond imagery, direct descriptions, and geography. On malaria prevalence, country-year averages lead standard holdouts yet extrapolate poorly to later years or unseen countries, where reasoning models overtake them; the calibrated live web agent achieves the lowest error in later years, and the uncalibrated live agent leads in unseen countries. Together, these results show that LLMs and web agents can leak post-target information into wealth and health maps, and that evaluating on held-out survey years that predate pretraining cutoffs can overstate genuine forecasting accuracy. To enable leakage-free prospective evaluation, we release retrospective 2024 anchor estimates and 2030, 2040, and 2050 wealth and malaria forecasts for 791,535 African OpenStreetMap settlements.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="cs.CL" />
-    <category term="cs.CY" />
   </entry>
 </feed>

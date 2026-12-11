@@ -4,12 +4,85 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-10T14:58:50Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 18 entries</subtitle>
+  <updated>2026-12-11T12:29:52Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 16 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA</title>
+    <link href="http://arxiv.org/abs/2612.16608v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.16608v1</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Yuzeng Chen</name>
+    </author>
+    <author>
+      <name>Pengyu Dai</name>
+    </author>
+    <author>
+      <name>Junjue Wang</name>
+    </author>
+    <author>
+      <name>Hongruixuan Chen</name>
+    </author>
+    <author>
+      <name>Jian Song</name>
+    </author>
+    <author>
+      <name>Junshi Xia</name>
+    </author>
+    <author>
+      <name>Naoto Yokoya</name>
+    </author>
+    <summary type="text">For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a few tokens for tiny evidence and a crop drops the scene around it. A pilot study suggests that the MLLM already knows much of where the evidence lies, yet attention sinks mask this signal, as raw attention peaks in the evidence for only 1.6% of held-out questions against 55.5% for relative attention. Inspired by human perception, which resolves fine detail where the eye fixates while peripheral vision keeps the surrounding scene in view, this work presents an Attention-Guided Geospatial Focusing framework (GeoFocus), which reallocates the token budget toward where the model looks. In GeoFocus, sink-suppressed relative attention divides the question attention by its question-independent default and averages the middle layers into a fixation map of where the model looks. Context-preserving focus warping then gives the fixated regions more of the same budget through a continuous warp that keeps the whole scene in view and its objects in order, and scene-anchored native zoom anchors native detail to its place in this focused view, with confidence arbitrating between their answers. Spending a fixed budget where the model looks, GeoFocus resolves small evidence in fine detail while keeping its geospatial context. Training-free and plug-and-play, GeoFocus achieves leading average accuracy among the compared methods on four UHR remote sensing benchmarks and improves a variety of MLLMs. Code and models will be released at https://github.com/YZCU/GeoFocus.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/YZCU/GeoFocus"&gt;https://github.com/YZCU/GeoFocus&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</title>
+    <link href="http://arxiv.org/abs/2612.16118v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.16118v1</id>
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author>
+      <name>Zhongxiang Xie</name>
+    </author>
+    <author>
+      <name>Shuangxi Miao</name>
+    </author>
+    <author>
+      <name>Pinzhou Guan</name>
+    </author>
+    <author>
+      <name>Yelu Zeng</name>
+    </author>
+    <author>
+      <name>Wei Su</name>
+    </author>
+    <author>
+      <name>Jianxi Huang</name>
+    </author>
+    <author>
+      <name>Pedram Ghamisi</name>
+    </author>
+    <author>
+      <name>Jón Atli Benediktsson</name>
+    </author>
+    <author>
+      <name>Jing Yao</name>
+    </author>
+    <summary type="text">Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into "addition" and "removal" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric $S_m^*$, while reducing instance-level $\mathrm{CHAIR}_i$ to 8.72% and 10.87%, respectively. Code and weights will be available at https://github.com/zxXie-Air/TrustCC after a possible publication.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/zxXie-Air/TrustCC"&gt;https://github.com/zxXie-Air/TrustCC&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; IC;CD;VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time</title>
     <link href="http://arxiv.org/abs/2612.14734v1" rel="alternate" type="text/html" />
@@ -35,6 +108,24 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 52 pages, 9 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Geophysics" />
+  </entry>
+  <entry>
+    <title>Knowledge-Guided Geometric Adaptation of Vision-Language Models</title>
+    <link href="http://arxiv.org/abs/2612.15686v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.15686v1</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author>
+      <name>Akash Rao</name>
+    </author>
+    <author>
+      <name>Sathyanarayanan N. Aakur</name>
+    </author>
+    <summary type="text">Vision-language models (VLMs) encode rich visual-semantic knowledge, yet their transfer to new tasks and specialized domains is limited by similarity relationships learned during pretraining. We hypothesize that relevant information may already exist within these representations but remain insufficiently emphasized by their native geometry. We introduce KGAlign, a training-free framework that uses structured domain knowledge to identify a shared visual-semantic subspace aligned with downstream requirements. By translating relational knowledge into a target geometry, KGAlign adapts frozen representations without labeled target images or encoder updates. We evaluate two complementary forms of transfer. For functional affordance grounding, which requires action-object reasoning beyond conventional visual recognition, KGAlign improves accuracy by 11.68 percentage points over native CLIP under matched inference. For specialized-domain recognition, KGAlign improves performance across seven biological benchmarks and two remote-sensing datasets, demonstrating its effectiveness across both general-purpose and domain-specialized VLMs. Ablations against conventional projections and randomized knowledge further demonstrate the importance of meaningful relational structure.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 19 pages, 7 Tables, 15 Figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <title>FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning</title>
@@ -369,138 +460,6 @@
     <summary type="text">Remote sensing (RS) imagery exhibits wide-ranging ground sampling distances (GSDs), leading to drastic differences in object scales and spatial details. However, existing instruction-driven segmentation models largely overlook GSD variations, limiting their cross-resolution localization and boundary delineation capabilities. To bridge this gap, we introduce GeoScaleSeg-1M, the first million-scale multi-GSD instruction segmentation dataset curated via an automated mask-filtering and reasoning-guided generation pipeline. Spanning GSDs from 0.05m to 153m, GeoScaleSeg-1M contains 768K images, 50 categories, 2.24M mask instances, and 1M image-mask-instruction triplets, alongside GeoScaleSeg-Bench for holistic cross-scale evaluation. Furthermore, we propose GeoScaleSeg, a scale-aware vision-language model employing a dual-branch teacher-student training paradigm with single-branch inference. To align cross-scale representations, GeoScaleSeg incorporates Hierarchical Region-Balanced Spatial Consistency (HRSC) to stabilize macro-level backbone features for small and multi-scale targets, and Semantic-Conditioned Affinity Distillation (SCAD) to preserve micro-level boundary structures within the pixel decoder. Extensive experiments show that GeoScaleSeg achieves state-of-the-art performance on GeoScaleSeg-Bench and demonstrates strong zero-shot and multi-task generalization. Codes will be available at https://github.com/Dongtcs/GeoScaleSeg.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/Dongtcs/GeoScaleSeg"&gt;https://github.com/Dongtcs/GeoScaleSeg&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling</title>
-    <link href="http://arxiv.org/abs/2612.07180v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07180v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Yu Yan</name>
-    </author>
-    <author>
-      <name>Ran Sun</name>
-    </author>
-    <author>
-      <name>Chengxi Zhang</name>
-    </author>
-    <author>
-      <name>Jihe Wang</name>
-    </author>
-    <summary type="text">The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design solvers. To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. AgentEOS-Bench provides a realistic scheduling model and multi-scale datasets with synthetic instances. Its evaluator returns detailed feedback, including objective scores, specific constraint violations, runtimes, and error messages. For fair comparison, the benchmark supports two modes: function-level generation and solver-level development from scratch. Using AgentEOS-Bench, we evaluate metaheuristics, deep reinforcement learning (DRL), evolutionary frameworks, and LLM agents. Without external optimization libraries, LLM agents build complete solvers from scratch using one to four formal evaluations. These solvers adapt to problem scale by combining greedy construction, dynamic programming, and local search. Our best agent achieves the highest mean reward across all six scales on development and unseen instances. Its frozen solvers also transfer well to larger scales without extra development. Compared with evolutionary baselines, it cuts formal evaluations by over tenfold and averages 0.54 hours per scale. Our code is available at https://github.com/YYan99/AgentEOS-Bench.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/YYan99/AgentEOS-Bench"&gt;https://github.com/YYan99/AgentEOS-Bench&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models</title>
-    <link href="http://arxiv.org/abs/2612.07039v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07039v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Yuxuan Hu</name>
-    </author>
-    <author>
-      <name>Haojian Liang</name>
-    </author>
-    <author>
-      <name>Hao Wang</name>
-    </author>
-    <author>
-      <name>Xinyi Liu</name>
-    </author>
-    <author>
-      <name>Zijun Zhou</name>
-    </author>
-    <author>
-      <name>Shaohua Wang</name>
-    </author>
-    <summary type="text">Spatial reasoning in vision-language models (VLMs) presupposes complete local visual observations. In high-stakes observation scenarios, exemplified by disaster-response remote sensing, clouds, smoke, or shadows frequently cause severe local occlusions that deprive the model of reasoning evidence, making unsupported guesses particularly dangerous. We propose CLEG (Claim-Level Evidence Gating), which uses ClaimZoom for aperture-aligned local views and Aperture-Conditioned Witness Statistics (ACWS) to aggregate multi-ring visibility, occlusion, geometric coverage, and context-residual cues, then places a one-way safety gate behind a frozen answerer to retain YES/NO only when evidence suffices and downgrade unsupported guesses to UNKNOWN. Through teacher-student distillation, we further compress this capability, originally reliant on pre-event imagery and prior maps, into CLEG-Student, a post-event-only module enabling zero-overhead plug-and-play deployment. On SpaceNet-8 Germany, CLEG retains 99.13% of clear samples while suppressing evidence-deficient submissions to 3.95%. On xBD-SoCal at 80.00% coverage, CLEG cuts answered error rate from 7.74% to 4.39% over answer-confidence baselines and boosts answered balanced accuracy (BAcc) to 95.75% (95.24% with CLEG-Student), transferring zero-shot across unseen disasters and VLM backbones. By empowering VLMs to "acknowledge ignorance rather than fabricate answers" under insufficient evidence, our framework establishes a reliable foundation poised to benefit diverse downstream tasks across remote sensing and general computer vision.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 12 pages, 3 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Generalist VLMs Are (Almost) Natural Earth Observers</title>
-    <link href="http://arxiv.org/abs/2612.06651v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06651v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Niccolo Avogaro</name>
-    </author>
-    <author>
-      <name>Adrian Selk</name>
-    </author>
-    <author>
-      <name>Li Mi</name>
-    </author>
-    <author>
-      <name>Benedikt Blumenstiel</name>
-    </author>
-    <author>
-      <name>Konrad Schindler</name>
-    </author>
-    <author>
-      <name>Mattia Rigotti</name>
-    </author>
-    <summary type="text">Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and training recipe all at once, it is difficult to ascertain which design choices actually matter. We study this through a controlled analysis with $\approx$10M training instructions, distributed over 28 evaluation tracks and six downstream use cases, where we fix the VLM backbone and training setup, isolating the contribution of bespoke geospatial encoders. Surprisingly, we find that an off-the-shelf VLM, without dedicated encoder for geospatial data, already establishes a strong baseline for Earth observation. The frustratingly simple trick is to render non-RGB bands as additional three-channel images and process them within the same multi-image context. Fine-tuning a generic VLM with this RGB re-projection and LoRA matches or surpasses custom multi-modal architectures, both at million-sample scale and in few-shot settings with as few as 128 labels. Moreover, while fine-tuning to a specific geospatial domain does not guarantee zero-shot transfer, the associated adapters are highly reusable and straightforward to update for a new domain.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa</title>
-    <link href="http://arxiv.org/abs/2612.08248v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.08248v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Satiyabooshan Murugaboopathy</name>
-    </author>
-    <author>
-      <name>Connor T. Jerzak</name>
-    </author>
-    <author>
-      <name>Adel Daoud</name>
-    </author>
-    <summary type="text">Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 44,137 malaria raster cell-years, we develop a benchmark comparing five predictor families: direct language models (with and without reasoning), live web agents, web agents restricted to evidence archived by the end of the target year, a probabilistic forecasting system, and Earth observation models. Even without web search, reasoning models leak post-target information, mentioning later dates, surveys, or papers in 8.6% of wealth and 46.1% of malaria thinking traces. On household wealth, satellites capture local physical signal while language models echo regional trends, as modality permutations confirm; live web agents add only 0.00463 in spatial $R^2$ beyond imagery, direct descriptions, and geography. On malaria prevalence, country-year averages lead standard holdouts yet extrapolate poorly to later years or unseen countries, where reasoning models overtake them; the calibrated live web agent achieves the lowest error in later years, and the uncalibrated live agent leads in unseen countries. Together, these results show that LLMs and web agents can leak post-target information into wealth and health maps, and that evaluating on held-out survey years that predate pretraining cutoffs can overstate genuine forecasting accuracy. To enable leakage-free prospective evaluation, we release retrospective 2024 anchor estimates and 2030, 2040, and 2050 wealth and malaria forecasts for 791,535 African OpenStreetMap settlements.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="cs.CL" />
-    <category term="cs.CY" />
-  </entry>
-  <entry>
-    <title>TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing</title>
-    <link href="http://arxiv.org/abs/2612.08219v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.08219v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Madeline Anderson</name>
-    </author>
-    <author>
-      <name>Miriam Cha</name>
-    </author>
-    <author>
-      <name>Nathaniel Maidel</name>
-    </author>
-    <author>
-      <name>William T. Freeman</name>
-    </author>
-    <author>
-      <name>Sara Beery</name>
-    </author>
-    <author>
-      <name>J. Taylor Perron</name>
-    </author>
-    <author>
-      <name>Kerri Cahoy</name>
-    </author>
-    <summary type="text">Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. We introduce TARget-aware Prompt LEarning (TARPLE), which learns semantic prototypes adapted to target objects using the aligned vision and text encoders of a pretrained VLM for few-shot object detection. We further study richer semantic supervision through object descriptions and find that, while class labels alone perform best, description-based prototypes become increasingly effective with more visual examples. Second, we examine robustness to image degradations common in satellite imagery and find that semantic prototypes remain substantially more stable than visual prototypes. This robustness is associated with improved vision-language alignment, measured by the shift between learned and hand-crafted prompt embeddings relative to target-object images. Across four remote sensing benchmarks, TARPLE consistently improves few-shot detection, with particularly strong gains for fine-grained categories that are difficult to distinguish visually.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>

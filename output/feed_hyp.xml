@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-10T14:58:50Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
+  <updated>2026-12-11T12:29:52Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 2 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -57,111 +57,6 @@
     <summary type="text">Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner, a largely automated pipeline that corrects these errors without satellite ephemeris, attitude records, a sensor model or manually collected ground control points. GeoRefiner matches each tile against a temporally close Sentinel-2 L1C reference with deep feature matchers, assigns each correspondence a digital elevation model (DEM) height and fits a 3D rational function model (RFM) with height-free denominators from scratch. Because the correspondences contain many outliers, hypotheses are generated with a six-point first-order RFM and the full model is estimated by local optimization (RFM1-LO). Per-pixel georeferencing maps are obtained by inverting the RFM, and monotonicity-constrained refinement (MCR) replaces local coordinate reversals. On seven PhiSat-2 tiles spanning coastal, urban, arid, forested and mountainous terrain, evaluated at 13-15 independent check points per tile, GeoRefiner reduces the RMSE with respect to Sentinel-2 to 4.9-18.4 m (mean 10.6 m). Among nine sparse and dense matchers, only RoMa stays below 19 m at every site. Compared with RANSAC on the full RFM, RFM1-LO lowers the error in most matcher-site pairs and halves RoMa's worst-site error. DEM heights reduce the error 20-fold on Alpine terrain viewed about 12° off nadir, whereas an optional water filter and MCR bring no significant gain.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc;3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</title>
-    <link href="http://arxiv.org/abs/2612.07850v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07850v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Patrick N. Hadinata</name>
-    </author>
-    <author>
-      <name>Zachary Crennen</name>
-    </author>
-    <author>
-      <name>Rodman R. Linn</name>
-    </author>
-    <author>
-      <name>Adam Atchley</name>
-    </author>
-    <author>
-      <name>Ertugrul Taciroglu</name>
-    </author>
-    <summary type="text">Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints. Satellite-only approaches, in contrast, have more frequent revisits. However, it has coarser resolution and requires rigorous data cleaning, bias correction, and spatial alignment. Recent advances in remote sensing foundation models, such as Google's AlphaEarth Foundations (AEF), have generated dense multimodal embeddings that can mitigate this gap by accounting for heterogeneous data from various sources, but their effectiveness in discriminating tree species or genus remains unexplored. We benchmark AEF embeddings on NEON field inventories from several ecologically diverse U.S. sites, probing (i) cross-site consistency of species-specific embeddings, (ii) the effect of different classifier heads, (iii) performance relative to conventional multi-sensor satellite inputs, (iv) the usefulness of AEF alone for site-specific genus classification, (v) the benefit of adding tree-structure information, (vi) the effect of higher-spatial-purity pure-pixel subsets, (vii) transferability from GBIF occurrence records, and (viii) the effect of restricting the prediction set using prior information on locally occurring taxa. The results show that AEF embeddings provide useful species or genus information when labels are sufficient locally. We show that AEF embeddings outperform traditional multisensor baselines and adding supplementary structural information or finer-resolution pixel selections only adds a modest improvement. However, transferring this information to large scale regions requires substantially better spatial and temporal sampling.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction</title>
-    <link href="http://arxiv.org/abs/2612.07719v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07719v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Luis Marchante Arjona</name>
-    </author>
-    <author>
-      <name>Protim Bhattacharjee</name>
-    </author>
-    <author>
-      <name>Peter Jung</name>
-    </author>
-    <summary type="text">Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift. To study such integrated sensor-AI systems we turn to conformal prediction, which returns a set of labels rather than a point prediction and carries a finite-sample, distribution-free coverage guarantee: the true label lies in the prediction set with probability at least $1-α$, provided calibration and test data are exchangeable. Distribution shift breaks exactly this condition. This work proposes a label-free framework that restores it. A first-order perturbation analysis identifies two quantities governing how far a prediction can move: the magnitude of the corruption, measured by the reconstruction error of a frozen autoencoder, together with the local sensitivity of the model, measured by its input-output Jacobian. Their product defines an ordinal score that partitions the input space into separately calibrated groups, a conformal Mondrian construction, so that the shift is absorbed among groups rather than corrected by density ratios. The framework requires no labels, no access to the test inputs and no retraining, reducing to one threshold per group. Across five remote sensing datasets spanning hyperspectral, multispectral and aerial imagery, three tasks, four CNN and foundation models and four corruption types, it attains the $1-α$ level in up to 89% of configurations against 41% for weighted conformal prediction, the standard baseline under shift. It is optimal in the undercoverage versus set size trade-off in eight of ten dataset and severity pairs, with the most stable coverage across methods and provides operating limits at deployment.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Artificial Intelligence; Computer Vision; Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning</title>
-    <link href="http://arxiv.org/abs/2612.07138v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.07138v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Zhehui Wu</name>
-    </author>
-    <author>
-      <name>Yong Chen</name>
-    </author>
-    <author>
-      <name>He Huang</name>
-    </author>
-    <author>
-      <name>Yu Sheng</name>
-    </author>
-    <author>
-      <name>Wei He</name>
-    </author>
-    <author>
-      <name>Naoto Yokoya</name>
-    </author>
-    <summary type="text">Hyperspectral images (HSIs) often suffer from diverse composite degradations during acquisition, which challenge restoration methods with fixed capabilities. Cascaded task-specific models accumulate errors, while all-in-one models suffer from interference among degradations in shared parameters. In this work, we propose SHARP, a self-improving HSI restoration agent that grows by filling its measured capability gaps. By evaluating the spatial and spectral quality of its restoration tools, SHARP locates coverage gaps where its tools perform worst and decision gaps where it overlooks suitable tools. For coverage gaps, a coding agent constructs base tools, spatial-spectral coordinators that fuse tool outputs across locations and bands, and adapters that make tool chains compatible. SHARP records new tools once they pass staged admission. To use these tools under user requirements such as spectral fidelity and efficiency, we build a shared decision model that performs pre-execution planning and post-execution assessment without clean references. The model is retrained when selection regret reveals a decision gap. Experiments on natural and remote sensing HSIs show that SHARP outperforms state-of-the-art all-in-one models and restoration agents, while demonstrating generalization and real-world applicability. Code is available at https://github.com/ZhehuiWu/SHARP.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/ZhehuiWu/SHARP"&gt;https://github.com/ZhehuiWu/SHARP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 23 pages, 14 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning</title>
-    <link href="http://arxiv.org/abs/2612.06662v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.06662v1</id>
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <author>
-      <name>Sha Lu</name>
-    </author>
-    <author>
-      <name>Jixue Liu</name>
-    </author>
-    <author>
-      <name>Lin Liu</name>
-    </author>
-    <author>
-      <name>Jiuyong Li</name>
-    </author>
-    <author>
-      <name>Kaylen Smith</name>
-    </author>
-    <author>
-      <name>Stefan Peters</name>
-    </author>
-    <summary type="text">Dense labels for remote-sensing segmentation are expensive, and boundaries such as smoke margins or ecotones are hard to label reliably, whereas an analyst can quickly mark a limited number of regions with confidence. We propose COIN, a training-free method that propagates such labeled regions to a full map: it decomposes each scene into superpixels, describes every region with a compact descriptor, and labels all remaining regions by in-context prediction with a frozen tabular foundation model (TabPFN), using the labeled regions as its context. On twelve hyperspectral smoke scenes, each mapped from seed regions that an analyst drew in it, COIN reached a mean smoke F1 of 0.71, against at most 0.63 for random forests, gradient-boosted trees and nearest-neighbor classifiers trained on the same seeds, and had the highest F1 in ten of the twelve scenes. A multispectral vegetation benchmark of six sites, on which region labels were simulated from dense reference masks, allowed a controlled study of the labeling budget and of COIN's design: with 1000 labeled regions per site COIN reached a present-class mean intersection over union (mIoU) of 0.71 on test tiles from separate spatial blocks, against at most 0.67 for the same classifiers, and it was the most accurate method in every site with 250 or 1000 regions; tree ensembles given up to 44 times more regions did not close the gap on average. Ablations showed that the region descriptor, above all the near-infrared band, mattered more than how the context was built.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 6 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>
