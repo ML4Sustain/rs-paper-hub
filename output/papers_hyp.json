@@ -22589,5 +22589,24 @@
     "_added_date": "2026-12-10",
     "Category": "Method",
     "_tasks": "GeoLoc;3D"
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "Artificial Intelligence; Machine Learning",
+    "Date": "2026-12-11",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.18500v1",
+    "Abstract": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-specific input adapters. A wavelength-conditioned dynamic hypernetwork supports different optical band configurations when wavelengths are provided, such as Sentinel-2 and Landsat; dedicated RGB and convolutional SAR adapters process high-resolution RGB and dual-polarization radar imagery. Training follows a teacher-student framework using an exponential-moving-average teacher and augmented global and local views. Sketched Isotropic Gaussian Regularization (SIGReg) complements self-distillation by encouraging the learned image representations to follow an isotropic Gaussian distribution, while masked patch prediction preserves spatial information. Together, these objectives learn image-level and local representations without labels. Pretraining uses multispectral optical and dual-polarization SAR observations alongside sub-meter-resolution RGB imagery, without requiring paired acquisitions across sensors. Across 18 classification, segmentation, and change-detection tasks, EO-DINO achieves the best average rank among the evaluated models and leads on six tasks, supporting high-resolution RGB, multispectral, and radar inputs within one model.",
+    "code": "",
+    "Publication": "20 pages, including supplementary material",
+    "BibTex": "@article{ladhar2026eodino,\n  title={EO-DINO: Self-Distillation with No Labels for Earth Observation},\n  author={Gajesh Ladhar and Shashank Vasisht and Bharati Khanijo and Prajwal S and Rohit Singh},\n  journal={arXiv preprint arXiv:2612.18500v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.18500v1}\n}",
+    "Authors": "Gajesh Ladhar, Shashank Vasisht, Bharati Khanijo, Prajwal S, Rohit Singh",
+    "_added_date": "2026-12-14",
+    "Category": "Method",
+    "_tasks": "CLS"
   }
 ]
