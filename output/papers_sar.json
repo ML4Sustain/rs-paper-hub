@@ -8909,5 +8909,24 @@
     "_added_date": "2026-12-14",
     "Category": "Method",
     "_tasks": "CLS"
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-13",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.20684v1",
+    "Abstract": "Earth observation imagery captures discrete measurements of a continuously evolving Earth system under specific acquisition conditions, leaving substantial gaps in its temporal coverage, spatial detail, and sensor observations. We propose TerraWorld, an observation-state-driven generative foundation model that approaches sparse-to-continuous Earth observation as conditional target observation estimation. TerraWorld formulates diverse EO generation tasks through real reference observations and a specified target observation state. Its Earth observation prior is established through two-stage continual pretraining on 3,002,337 image--text samples. The first stage emphasizes optical remote sensing imagery, while the second introduces SAR and NIR observations. Subsequent adaptation uses 698,582 conditional samples comprising 1,488,619 images to model observation transitions along the temporal, spatial, and sensor-modality axes. Global--local observation retrieval control (GLoR-Control) anchors generation to stable geographical evidence from the reference imagery. Observation-state transition modulation (OSTM) adapts this evidence to the requested target state. During sampling, reference-information residual guidance (RIRG) incorporates spatially weighted reference information to guide scene reconstruction.} \\rev{We evaluate TerraWorld on six EO generation tasks. Compared with the strongest competing result on each task, TerraWorld reduces FID by 64.77% for SAR-to-optical generation and by 49.38% for temporal interpolation. Under $8\\times$ super-resolution, it improves peak signal-to-noise ratio by 1.50 dB.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{hou2026terraworld,\n  title={TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation},\n  author={Yingyan Hou and Xianchi Dong and Fangjie Tan and Boqian Lin and Jinzhao Zhu and Wanxuan Lu and Chao Ren and Yixiao Wang and Hongfeng Yu and Peijin Wang and Xian Sun},\n  journal={arXiv preprint arXiv:2612.20684v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.20684v1}\n}",
+    "Authors": "Yingyan Hou, Xianchi Dong, Fangjie Tan, Boqian Lin, Jinzhao Zhu, Wanxuan Lu, Chao Ren, Yixiao Wang, Hongfeng Yu, Peijin Wang, Xian Sun",
+    "_added_date": "2026-12-15",
+    "Category": "Method",
+    "_tasks": "SR"
   }
 ]

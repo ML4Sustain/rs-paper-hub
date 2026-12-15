@@ -4,37 +4,84 @@
   <id>https://rspaper.top/output/feed_agent.xml</id>
   <link href="https://rspaper.top/output/feed_agent.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-14T15:08:20Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 1 entries</subtitle>
+  <updated>2026-12-15T17:15:41Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 2 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
   <entry>
-    <title>GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation</title>
-    <link href="http://arxiv.org/abs/2612.12374v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.12374v1</id>
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
+    <title>EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation</title>
+    <link href="http://arxiv.org/abs/2612.22462v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.22462v1</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
     <author>
-      <name>Hao Zhou</name>
+      <name>Bingxian Wu</name>
     </author>
     <author>
-      <name>Quanjun Zhang</name>
+      <name>Zhounan Yu</name>
     </author>
     <author>
-      <name>Jingzhou Chen</name>
+      <name>Jin Bai</name>
     </author>
     <author>
-      <name>Weifeng Sun</name>
+      <name>Zhuoxuan Li</name>
     </author>
     <author>
-      <name>Liang Xiao</name>
+      <name>Yidan Zhang</name>
     </author>
-    <summary type="text">Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark for geospatial code generation. It comprises 178 end-to-end tasks reconstructed from real open-source projects and covers four core categories of geospatial applications. Each task provides a natural-language specification, real geospatial input data, and a reproducible Docker environment, together with a dedicated evaluator for validating the results. Models must generate code that completes the full processing workflow and produces the required geospatial data products. We evaluate 11 state-of-the-art LLMs and two agent frameworks. Even the best-performing model-agent configuration achieves a correctness pass rate below 58%, revealing clear limitations of current code-generation systems on real-world geospatial tasks. GeoCodeBench provides a reproducible testbed for identifying these capability boundaries, and we hope it will advance the development of LLMs and agents for scientific code generation, particularly in the geospatial domain.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;</content>
+    <author>
+      <name>Tang Liu</name>
+    </author>
+    <author>
+      <name>Yukun Yan</name>
+    </author>
+    <author>
+      <name>Ling Yao</name>
+    </author>
+    <author>
+      <name>Zonghao Guo</name>
+    </author>
+    <author>
+      <name>Maosong Sun</name>
+    </author>
+    <summary type="text">Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdependent stages. Spatiotemporal misalignments, preprocessing errors, and physical inconsistencies can propagate through these workflows and undermine scientific conclusions. Yet existing benchmarks provide limited evidence of whether AI agents can maintain scientific validity throughout realistic EO investigations. We introduce EarthArena, a benchmark comprising 129 executable tasks derived from 36 peer-reviewed publications across diverse EO domains. Each case organizes interdependent tasks around a scientific question, with reference results and human-reviewed rubrics for evaluating answers, intermediate artifacts, and execution evidence. Scientific feedback supports revision after an unsuccessful initial submission, with at most two submissions per task. Across six models and three agent harnesses, the best-performing configuration achieves a case-averaged Rubric score of 43.92, indicating substantial room for improvement. Further analyses suggest that visual access can support geospatial data interpretation and result verification, while performance varies with context management, scientific feedback, and domain tool availability. Model rankings also shift across harnesses, underscoring the importance of evaluating the complete agent system. Together, these findings highlight the need for stronger visual understanding and harnesses tailored to scientific workflows to advance AI agents in Earth observation.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, including supplementary material&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Artificial Intelligence" />
-    <category term="cs.SE" />
+  </entry>
+  <entry>
+    <title>MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions</title>
+    <link href="http://arxiv.org/abs/2612.21859v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.21859v1</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <author>
+      <name>Chuyue Wang</name>
+    </author>
+    <author>
+      <name>Zhen Tu</name>
+    </author>
+    <author>
+      <name>Yuru Li</name>
+    </author>
+    <author>
+      <name>Hongsheng Wu</name>
+    </author>
+    <author>
+      <name>Yuxi Wu</name>
+    </author>
+    <author>
+      <name>Jie Feng</name>
+    </author>
+    <author>
+      <name>RuiFang Li</name>
+    </author>
+    <summary type="text">Online map search is moving beyond keyword retrieval toward conversational and agentic interaction, where users express spatial constraints, local-service needs, and multi-step planning intents in natural language. Existing geospatial and local-search benchmarks do not fully capture this pipeline, which involves query routing, intent understanding, evidence-grounded response generation, and end-to-end system behavior. We introduce MapSearchBench, a real-world benchmark built from anonymized user interactions collected from a large-scale commercial map application. It evaluates LLMs across staged map-search tasks, including scene routing, macro and micro intent recognition, controlled response generation, and end-to-end response quality. MapSearchBench combines accuracy-based metrics with five-dimensional response scoring, multi-judge evaluation, and controlled pairwise comparison. Experiments across 17 models and 4 complete systems show that domain adaptation substantially improves map-search understanding, while response generation and end-to-end performance depend on evidence synthesis, grounding, and service-aware system design. These findings suggest that intelligent map search requires diagnostic evaluation across pipeline stages rather than a single aggregate score. MapSearchBench is open-sourced at https://anonymous.4open.science/r/MapSearchBench-0336</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 4 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Information Retrieval" />
   </entry>
 </feed>
