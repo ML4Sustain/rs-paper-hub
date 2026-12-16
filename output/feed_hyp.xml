@@ -4,12 +4,108 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-15T19:57:35Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 3 entries</subtitle>
+  <updated>2026-12-16T10:26:05Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 4 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</title>
+    <link href="http://arxiv.org/abs/2612.24482v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.24482v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Filip Wolf</name>
+    </author>
+    <author>
+      <name>Blaž Rolih</name>
+    </author>
+    <author>
+      <name>Luka Čehovin Zajc</name>
+    </author>
+    <summary type="text">Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While often effective, this design inherits assumptions from classical segmentation pipelines, namely that the extracted features are already well-suited to the downstream task. In this work, we show that this is not always the case across diverse Earth observation semantic segmentation tasks. We therefore revisit the downstream adaptation stage of foundation models for Earth observation segmentation and investigate whether such heavy decoder architectures are necessary. We propose a lightweight adaptation framework that augments the backbone with a detail-oriented input encoding module and an efficient segmentation head that integrates these features with pretrained foundation model representations. Compared with commonly used decoder-based approaches, the proposed design requires significantly fewer additional parameters while maintaining strong computational efficiency. Extensive experiments across seven optical and multispectral Earth observation segmentation datasets and multiple backbone architectures show that the proposed approach consistently outperforms standard UPerNet-based fine-tuning while requiring substantially less memory and compute. These results suggest that effective adaptation of foundation models for Earth observation should prioritize efficient feature upsampling and detail-oriented input encoding over increasingly complex decoder architectures. Code: https://github.com/wolfilip/FMRefineSeg.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/wolfilip/FMRefineSeg"&gt;https://github.com/wolfilip/FMRefineSeg&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning</title>
+    <link href="http://arxiv.org/abs/2612.24001v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.24001v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Kan Wei</name>
+    </author>
+    <author>
+      <name>Hengyu Lin</name>
+    </author>
+    <author>
+      <name>Xukun Zhu</name>
+    </author>
+    <author>
+      <name>Jiahui Cui</name>
+    </author>
+    <author>
+      <name>Yanru Wang</name>
+    </author>
+    <author>
+      <name>Lang Sun</name>
+    </author>
+    <author>
+      <name>Luxiao Xu</name>
+    </author>
+    <author>
+      <name>Zhan Chen</name>
+    </author>
+    <author>
+      <name>Min He</name>
+    </author>
+    <author>
+      <name>Yinglu Liu</name>
+    </author>
+    <author>
+      <name>Haoran Zhou</name>
+    </author>
+    <author>
+      <name>Lei Wang</name>
+    </author>
+    <author>
+      <name>Xinyu Zhao</name>
+    </author>
+    <author>
+      <name>Jing Yao</name>
+    </author>
+    <summary type="text">Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefit reasoning. We evaluate 13 general-purpose and remote-sensing VLMs, revealing substantial limitations in quantitative assessment, grounding, energy reasoning, and structured instruction following. Instruction fine-tuning on HelioBench raises Qwen3.5-9B from 23.0% to 50.7% average accuracy and produces more balanced accuracy across PV categories. The task-dependent gains from multispectral fine-tuning highlight the value of HelioBench in making explicit how modern VLMs can better exploit spectral evidence for PV understanding.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders</title>
+    <link href="http://arxiv.org/abs/2612.23633v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.23633v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Pranav Asthana</name>
+    </author>
+    <author>
+      <name>Elizabeth Mary Hou</name>
+    </author>
+    <author>
+      <name>Matthias Zwicker</name>
+    </author>
+    <summary type="text">High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods typically operate at small, fixed upsampling ratios. Consequently, they offer limited scale flexibility and do not yield sharp images that align with human preferences. We present TerraZoom-RAE, a generative framework for high-fidelity super-resolution (SR) of Sentinel-2 imagery with continuous scale control. Given a low-resolution Sentinel-2 RGB image, our method generates high-resolution imagery at smoothly variable SR factors up to 29.5$\times$. Our approach trains a flow-matching model in the representation space of DINOv2, leveraging its strong pre-trained visual prior for large-factor image SR. We condition our model on physical ground scale and train with augmented data for continuous scale control. We evaluate on functional map of the world (fMoW-Sentinel), WorldStrat and GeoSR-Bench; at large and moderate factor SR, we outperform prior approaches on perceptual, semantic and distributional quality metrics, with FID 10.7 on 25-29.5$\times$ SR, compared to 35.4 for the next best method.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://terrazoom-rae.github.io/&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>EO-DINO: Self-Distillation with No Labels for Earth Observation</title>
     <link href="http://arxiv.org/abs/2612.18500v1" rel="alternate" type="text/html" />
@@ -37,54 +133,5 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Artificial Intelligence; Machine Learning" />
-  </entry>
-  <entry>
-    <title>TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time</title>
-    <link href="http://arxiv.org/abs/2612.14734v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.14734v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Prajwal Khanal</name>
-    </author>
-    <author>
-      <name>Yijian Zeng</name>
-    </author>
-    <author>
-      <name>Joost Beckers</name>
-    </author>
-    <author>
-      <name>Jiangtao Cai</name>
-    </author>
-    <author>
-      <name>Zhongbo Su</name>
-    </author>
-    <summary type="text">Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived indices to estimate soil moisture. Geospatial foundation-model embeddings, learned representations of multimodal satellite imagery, offer an alternative to those maps and satellite-derived indices, but whether they carry spatial and temporal information on root-zone soil moisture is unknown. We hypothesize that per-acquisition Sentinel-1 and Sentinel-2 embeddings from TerraMind describe spatial and temporal land-surface variation useful for estimating soil moisture. Here, we present TerraMoisture, a transformer trained on 2016-2022 global in-situ observations to estimate daily soil moisture at 300 m resolution at 0-10, 10-30 and 30-100 cm, combining these embeddings with ERA5-Land meteorology and static and vegetation predictors. At new stations, in new years (2023-2025) and in both, the median unbiased root-mean-square error (ubRMSE) was between 0.043 and 0.049 m$^3$ m$^{-3}$ across depths. Bias was smaller than ERA5-Land, and at 0-10 cm ubRMSE was lower than SMAP and GSSM and similar to SoMo.ml. Input-exchange experiments and Shapley values showed that the embeddings had the largest share, 32-34 %, of the contribution of five predictor groups, and carried both spatial information, overlapping with the soil, elevation and land-cover maps, and temporal information, correlated with soil moisture anomalies and registering near-surface wetting after heavy precipitation. Per-acquisition embeddings thus open an avenue for estimating soil moisture across space and time, and could be extended to land-surface fluxes such as evapotranspiration.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 52 pages, 9 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Geophysics" />
-  </entry>
-  <entry>
-    <title>GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models</title>
-    <link href="http://arxiv.org/abs/2612.14524v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.14524v1</id>
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-09T00:00:00Z</updated>
-    <author>
-      <name>Luca Marini</name>
-    </author>
-    <author>
-      <name>Joris Timmermans</name>
-    </author>
-    <author>
-      <name>Gabriele Meoni</name>
-    </author>
-    <author>
-      <name>Jian Guo</name>
-    </author>
-    <summary type="text">Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner, a largely automated pipeline that corrects these errors without satellite ephemeris, attitude records, a sensor model or manually collected ground control points. GeoRefiner matches each tile against a temporally close Sentinel-2 L1C reference with deep feature matchers, assigns each correspondence a digital elevation model (DEM) height and fits a 3D rational function model (RFM) with height-free denominators from scratch. Because the correspondences contain many outliers, hypotheses are generated with a six-point first-order RFM and the full model is estimated by local optimization (RFM1-LO). Per-pixel georeferencing maps are obtained by inverting the RFM, and monotonicity-constrained refinement (MCR) replaces local coordinate reversals. On seven PhiSat-2 tiles spanning coastal, urban, arid, forested and mountainous terrain, evaluated at 13-15 independent check points per tile, GeoRefiner reduces the RMSE with respect to Sentinel-2 to 4.9-18.4 m (mean 10.6 m). Among nine sparse and dense matchers, only RoMa stays below 19 m at every site. Compared with RANSAC on the full RFM, RFM1-LO lowers the error in most matcher-site pairs and halves RoMa's worst-site error. DEM heights reduce the error 20-fold on Alpine terrain viewed about 12° off nadir, whereas an optional water filter and MCR bring no significant gain.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc;3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

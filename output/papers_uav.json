@@ -7199,5 +7199,24 @@
     "_added_date": "2026-12-10",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-15",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.24413v1",
+    "Abstract": "UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation Satellite System (GNSS)-denied environments. However, disparities in imaging scale and field of view induce shifts in local spatial structures and frequency statistics, while UAV heading variations alter the spatial organization of visual features, degrading cross-view matching accuracy. Moreover, conventional task-specific models often require extensive annotated data and prolonged training. To address these challenges, this paper proposes the Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network (SSP-DINO-Net). A remote-sensing-pretrained DINOv3 backbone is employed, with parameter updates restricted to its final two Transformer blocks. A Zero-Init Spatial-Spectral Adapter (ZSSA) refines patch-level representations through local spatial interactions and frequency modulation, with zero-initialized residual scaling limiting perturbations to pretrained features during initial adaptation. A Polar-Frequency Aggregator (PFA) organizes local features in radial-angular coordinates and extracts angular Fourier magnitude responses to improve descriptor stability under heading variations. Experiments on UAV-VisLoc and SUES-200 demonstrate that SSP-DINO-Net outperforms most representative state-of-the-art methods across diverse cross-view imaging conditions. Further evaluations demonstrate high retrieval accuracy under limited training samples and reduced training budgets, highlighting its data efficiency and training effectiveness.",
+    "code": "",
+    "Publication": "11 pages, 9 figures",
+    "BibTex": "@article{huang2026sspdinonet,\n  title={SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization},\n  author={Weidong Huang and Zhou Yang and Pu Wang and Sheng Nie and Xiaohuan Xi and Zijia Wang and Cheng Wang},\n  journal={arXiv preprint arXiv:2612.24413v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.24413v1}\n}",
+    "Authors": "Weidong Huang, Zhou Yang, Pu Wang, Sheng Nie, Xiaohuan Xi, Zijia Wang, Cheng Wang",
+    "_added_date": "2026-12-16",
+    "Category": "Method",
+    "_tasks": "GeoLoc"
   }
 ]
