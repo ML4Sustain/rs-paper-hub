@@ -31595,5 +31595,43 @@
     "_added_date": "2026-12-17",
     "Category": "Method",
     "_tasks": "CLS"
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-17",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.29418v1",
+    "Abstract": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.",
+    "code": "",
+    "Publication": "Project page: https://mbzuai-oryx.github.io/HierGeo/",
+    "BibTex": "@article{patle2026hiergeo,\n  title={HierGeo: Place-Aware Image-Text Retrieval for Earth Observation},\n  author={Shubham Patle and Muhammad Zaigham Zaheer and Salman Khan},\n  journal={arXiv preprint arXiv:2612.29418v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.29418v1}\n}",
+    "Authors": "Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan",
+    "_added_date": "2026-12-18",
+    "Category": "Method",
+    "_tasks": "CLS;ITR"
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "Artificial Intelligence",
+    "Date": "2026-12-17",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.28734v1",
+    "Abstract": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{zeng2026street,\n  title={Street to Earth: Image Geo-localization with Earth Embedding Fields},\n  author={Zichao Zeng and Junyuan Liu and Xinglei Wang and Yitai Cheng and Konstantin Klemmer and Tao Cheng and James Haworth and Jan Boehm},\n  journal={arXiv preprint arXiv:2612.28734v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.28734v1}\n}",
+    "Authors": "Zichao Zeng, Junyuan Liu, Xinglei Wang, Yitai Cheng, Konstantin Klemmer, Tao Cheng, James Haworth, Jan Boehm",
+    "_added_date": "2026-12-18",
+    "Category": "Method",
+    "_tasks": "GeoLoc"
   }
 ]
