@@ -4,12 +4,42 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-17T06:49:28Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 36 entries</subtitle>
+  <updated>2026-12-18T02:55:19Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 35 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>TerriFi: Territory Fields of the Earth</title>
+    <link href="http://arxiv.org/abs/2612.27792v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.27792v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Maan Qraitem</name>
+    </author>
+    <author>
+      <name>Brian Wei</name>
+    </author>
+    <author>
+      <name>Daniel Cher</name>
+    </author>
+    <author>
+      <name>Eric Xing</name>
+    </author>
+    <author>
+      <name>Isaac Corley</name>
+    </author>
+    <author>
+      <name>Nathan Jacobs</name>
+    </author>
+    <summary type="text">Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models represent the Earth through scale-ambiguous points, whereas people understand geography through various regions, from cities to biomes. Building on this intuition, we propose TerriFi, which partitions the Earth into semantically coherent territories that can be fitted and updated independently, mirroring how geospatial data is natively stored. Each territory is represented by a compact local code that a shared decoder maps to a full embedding. This structure enables efficient, localized updates, as fitting to new imagery only requires updating the territories the new data covers, while additional modalities can be incorporated as independent layers. TerriFi also natively represents the Earth as a collection of regions instead of scale-ambiguous points, giving a native way to answer region and polygon queries: any area is a composition of the lightweight territories it overlaps with no expensive point sampling. Despite being one-third the size of the strongest published location encoder, TerriFi outperforms it on point and regional benchmarks. Compared with an implicit encoder trained on the same data, TerriFi is more accurate and faster, while supporting local updates and additional modalities without degrading performance.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project Page: https://mvrl.github.io/Terrifi/&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Machine Learning" />
+  </entry>
   <entry>
     <title>Level-Aware Consistent Multilevel Map Translation From Satellite Imagery</title>
     <link href="http://arxiv.org/abs/2612.26200v1" rel="alternate" type="text/html" />
@@ -94,6 +124,33 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 6 pages, 4 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="cs.NI" />
+  </entry>
+  <entry>
+    <title>SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents</title>
+    <link href="http://arxiv.org/abs/2612.27330v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.27330v1</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <author>
+      <name>Wenrui Xu</name>
+    </author>
+    <author>
+      <name>Gabriel Agostini</name>
+    </author>
+    <author>
+      <name>Joshua Blumenstock</name>
+    </author>
+    <author>
+      <name>Lu Liang</name>
+    </author>
+    <author>
+      <name>Emma Pierson</name>
+    </author>
+    <summary type="text">Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embeddings and (2) developing an agentic approach to describe each sparse dimension from satellite imagery (e.g., fields crossed by "dark, winding hedgerows"). We show, on two widely used Earth embeddings (AlphaEarth and TESSERA), that our sparse representations are both interpretable and information-preserving: our natural-language descriptions accurately describe the sparse dimensions, and the representations largely preserve the information in the original embeddings with only slight decreases in downstream performance. Both steps of our pipeline improve on natural alternatives: sparse representations are more interpretable than the original embeddings or dense representations, and our agentic approach produces more accurate descriptions than alternative approaches. Finally, our sparse representations yield interpretable insights in real-world applications, including wealth prediction and conflict monitoring. We release our representations, interpretations and code at https://github.com/ruaruaxu/saearth, with an interactive concept explorer at https://saearth.wenruixu.com.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/ruaruaxu/saearth"&gt;https://github.com/ruaruaxu/saearth&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 27 pages. Code: https://github.com/ruaruaxu/saearth. Website: https://saearth.wenruixu.com&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <title>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</title>
@@ -974,83 +1031,6 @@
     <summary type="text">Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these tasks, leaving the cross-task spatiotemporal regularities that connect them largely unmodeled. Moreover, world models developed for natural scenes cannot be directly transferred to RS due to its densely co-existing targets, tightly coupled spatiotemporal interactions, and broad scales ranging from sub-meter to kilometers and from seconds to decades. To address these gaps, we propose RingMo-World, an RS world modeling framework that couples representation learning with generative modeling through two components. The world representation model (WR-Model) integrates a hypergraph correlation module with a spatiotemporally decoupled self-attention design under a Joint Embedding Predictive Architecture, and is pre-trained in two stages to progressively learn spatial structure and joint temporal evolution. The world generation model (WG-Model) injects WR-Model representations into a video generation backbone and routes inputs to three regime-specific LoRA experts that decouple object motion from background changes across distinct dynamic regimes. The two components are trained in stages, with task-specific heads and adapters attached to the shared WR-Model representations. To support training, we further construct a large-scale multi-platform spatiotemporal RS corpus comprising 8.8 million frames with temporal scales spanning from seconds to decades. Experiments on 8 representative RS tasks show competitive performance across the four task families, including a 35.6\% FVD reduction over the strongest baseline on the RS video prediction task. The code is publicly available at https://github.com/AICyberTeam/RingMo-World.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/AICyberTeam/RingMo-World"&gt;https://github.com/AICyberTeam/RingMo-World&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>EO-DINO: Self-Distillation with No Labels for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.18500v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.18500v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Gajesh Ladhar</name>
-    </author>
-    <author>
-      <name>Shashank Vasisht</name>
-    </author>
-    <author>
-      <name>Bharati Khanijo</name>
-    </author>
-    <author>
-      <name>Prajwal S</name>
-    </author>
-    <author>
-      <name>Rohit Singh</name>
-    </author>
-    <summary type="text">We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-specific input adapters. A wavelength-conditioned dynamic hypernetwork supports different optical band configurations when wavelengths are provided, such as Sentinel-2 and Landsat; dedicated RGB and convolutional SAR adapters process high-resolution RGB and dual-polarization radar imagery. Training follows a teacher-student framework using an exponential-moving-average teacher and augmented global and local views. Sketched Isotropic Gaussian Regularization (SIGReg) complements self-distillation by encouraging the learned image representations to follow an isotropic Gaussian distribution, while masked patch prediction preserves spatial information. Together, these objectives learn image-level and local representations without labels. Pretraining uses multispectral optical and dual-polarization SAR observations alongside sub-meter-resolution RGB imagery, without requiring paired acquisitions across sensors. Across 18 classification, segmentation, and change-detection tasks, EO-DINO achieves the best average rank among the evaluated models and leads on six tasks, supporting high-resolution RGB, multispectral, and radar inputs within one model.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 20 pages, including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence; Machine Learning" />
-  </entry>
-  <entry>
-    <title>SW-CAST: Solar Wind Convolutional-Attention Spatio-Temporal Forecaster</title>
-    <link href="http://arxiv.org/abs/2612.18081v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.18081v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Yaroslav Egorov</name>
-    </author>
-    <author>
-      <name>V. G. Fainshtein</name>
-    </author>
-    <summary type="text">Forecasts of the solar wind at Earth begin near the Sun, where heliospheric models require an inner boundary condition that no spacecraft measures routinely. Coronal models infer this boundary from photospheric magnetograms, which sample only the Earth-facing hemisphere; magnetic geometry is then converted into wind speed through empirical relations calibrated on limited data. The resulting forecasts misplace high-speed stream arrivals by days and incur speed errors of order 100 km/s. Here we show that the inner boundary can instead be learned directly from solar wind already measured at Earth.   SW-CAST couples a convolutional encoder with a Transformer to map 27 days of past near-Sun wind profiles, reconstructed from near-Earth observations by inverse backmapping, onto the equatorial boundary profile of a future day, which the HUXt model then maps to 1 AU. Trained on 1996-2016, validated on 2017-2019, and evaluated on an out-of-sample benchmark during Solar Cycle 25 (2020-2025), SW-CAST predicts daily-mean speed five days ahead with a root-mean-square error (RMSE) of 76.6 km/s against ICME-free daily-mean OMNI.   Unlike point-forecast networks, SW-CAST returns a boundary condition into which transients can be inserted: in a single-event retrospective coupling demonstration, superposing six catalogued coronal mass ejections for the May 2024 superstorm reproduces the storm surge and reduces the 1 AU RMSE against raw OMNI from 170 to 73 km/s. Past solar-wind measurements alone can therefore anchor interpretable, propagation-ready forecasts of the equatorial ambient wind and provide the background medium required for coupled ambient-CME propagation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="astro-ph.SR" />
-  </entry>
-  <entry>
-    <title>RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?</title>
-    <link href="http://arxiv.org/abs/2612.19231v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.19231v1</id>
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-11T00:00:00Z</updated>
-    <author>
-      <name>Shengji Jin</name>
-    </author>
-    <author>
-      <name>Yao Yao</name>
-    </author>
-    <author>
-      <name>Haibo Xu</name>
-    </author>
-    <author>
-      <name>Nuojunxi Zhang</name>
-    </author>
-    <author>
-      <name>Yonggang Liu</name>
-    </author>
-    <author>
-      <name>Chuanmin Hu</name>
-    </author>
-    <author>
-      <name>Yi Sheng</name>
-    </author>
-    <summary type="text">Forecasting harmful algal blooms (HABs) requires not only predicting the evolution of existing blooms but also anticipating when and where new blooms will emerge. However, it remains unclear how much predictive skill modern spatiotemporal models can achieve beyond simple persistence and climatological patterns. To systematically investigate this challenge, we introduce RedTideBench, a multi-source benchmark for weekly Karenia brevis bloom forecasting on the West Florida Shelf. RedTideBench aligns 870 weeks of 1-km bloom maps with 23 input channels from 10 data sources and establishes unified evaluation protocols for two complementary tasks: forecasting active blooms and anticipating bloom emergence under bloom-free conditions. These tasks present substantial challenges, as blooms occupy less than 1% of shelf pixels, satellite-derived labels contain observation gaps, and simple historical and seasonal priors provide strong forecasts. We systematically evaluate nine deep spatiotemporal models and four classical machine learning methods against persistence, climatology, and other task-specific baselines. Even the best-performing learned method improves forecasting CSI over persistence by only 0.0088, while active-bloom onset warning barely exceeds a simple spatial dilation baseline. Under bloom-free conditions, the best onset-warning F1 reaches 0.352, compared with 0.290 for seasonal climatology. Furthermore, incorporating additional environmental sources or even providing oracle future drivers does not consistently improve performance. These findings expose a fundamental challenge for current spatiotemporal forecasting methods: extracting predictive information about rare bloom events beyond strong historical and seasonal priors. RedTideBench provides a standardized testbed for investigating this challenge and advancing geospatial forecasting under sparse and incomplete observations.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages main text, 17 pages appendix&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
     <category term="Computer Vision" />
   </entry>
 </feed>
