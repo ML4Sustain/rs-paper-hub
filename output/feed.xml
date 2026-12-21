@@ -4,12 +4,41 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-18T06:06:28Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 42 entries</subtitle>
+  <updated>2026-12-21T02:52:04Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 32 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>ODADi: Online Detection and Attribution of Forest Disturbances</title>
+    <link href="http://arxiv.org/abs/2612.29827v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.29827v1</id>
+    <published>2026-12-18T00:00:00Z</published>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <author>
+      <name>Yohann Perron</name>
+    </author>
+    <author>
+      <name>Damien Robert</name>
+    </author>
+    <author>
+      <name>Jonas Viehweger</name>
+    </author>
+    <author>
+      <name>Manuela Hirschmugl</name>
+    </author>
+    <author>
+      <name>Loic Landrieu</name>
+    </author>
+    <author>
+      <name>Jan Dirk Wegner</name>
+    </author>
+    <summary type="text">Rapidly detecting forest disturbances and identifying their causes is essential for timely and appropriate intervention. However, the scarcity of expert annotations limits the development and evaluation of models capable of performing both tasks. We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitoring 3777 sites across Europe for six disturbance classes. This spatio-temporal task also provides a challenging and practical testbed for geospatial foundation models (GFMs), allowing us to assess their pretrained representations through both learned and nonparametric probes. We further propose a simple recurrent monitoring pipeline that processes satellite images as they arrive and issues attributed disturbance alerts. Our best models outperform all tested baselines, detecting disturbances earlier and more accurately than near real-time detectors while also identifying their causes. The data, including exact coordinates, code, and model weights, will be available at https://embed2scale.github.io/odadi</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 31 pages. Project page with code, data and model weights: https://embed2scale.github.io/odadi&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>TerriFi: Territory Fields of the Earth</title>
     <link href="http://arxiv.org/abs/2612.27792v1" rel="alternate" type="text/html" />
@@ -268,6 +297,26 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
     <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>geossm: A Python Package for Multivariate Spatio-Temporal Process Modelling</title>
+    <link href="http://arxiv.org/abs/2612.29670v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.29670v1</id>
+    <published>2026-12-17T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Jacopo Rodeschini</name>
+    </author>
+    <author>
+      <name>Lorenzo Tedesco</name>
+    </author>
+    <author>
+      <name>Philipp Otto</name>
+    </author>
+    <summary type="text">Modelling modern spatio-temporal data, such as remote-sensing observations, requires a scalable computational framework that can accommodate complex dependence structures. We develop geossm, a Python package implementing a low-rank Gaussian state-space model (LR-SSM) for multivariate spatio-temporal processes. The package embeds the Stochastic Partial Differential Equation (SPDE) approach in a state-space framework to approximate spatial dependence on a coarse triangulation of the spatial domain, yielding a scalable Kalman filter while preserving the model's physical interpretation. Parameters are estimated by maximum likelihood using the expectation--maximisation (EM) algorithm. The package relies on JAX for numerical computation, automatic differentiation and just-in-time (JIT) compilation, so the same code runs on CPU, GPU or TPU backends. Estimation, goodness of fit and dynamic kriging are demonstrated in two case studies on ground-level air quality in Italy: a univariate $\mathrm{PM}_{10}$ model and a bivariate $\mathrm{PM}_{10}$--$\mathrm{PM}_{2.5}$ model.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="stat.CO" />
+    <category term="stat.ME" />
   </entry>
   <entry>
     <title>Level-Aware Consistent Multilevel Map Translation From Satellite Imagery</title>
@@ -890,376 +939,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="astro-ph.SR" />
     <category term="physics.plasm-ph; physics.space-ph" />
-  </entry>
-  <entry>
-    <title>CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation</title>
-    <link href="http://arxiv.org/abs/2612.22630v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.22630v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Qianying Liu</name>
-    </author>
-    <author>
-      <name>Zhuo He</name>
-    </author>
-    <author>
-      <name>Nanqing Guo</name>
-    </author>
-    <author>
-      <name>Zhongfei Qing</name>
-    </author>
-    <author>
-      <name>Wanxuan Ru</name>
-    </author>
-    <author>
-      <name>Xiaojian Yuan</name>
-    </author>
-    <author>
-      <name>Yiran Guo</name>
-    </author>
-    <author>
-      <name>Yu Lu</name>
-    </author>
-    <author>
-      <name>Paul Henderson</name>
-    </author>
-    <summary type="text">Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because existing methods rely on instantaneous quality indicators, such as one-time logit confidence or logit-representation consistency, to select unlabeled samples for training. These indicators are inadequate for assessing the model's dynamic state and often fail to identify reliable samples, especially during the highly noisy early stages of training. It leads to low utilization of unlabeled data and noisy pseudo-label propagation. We propose CollaSpace, an S4 framework that mitigates these issues by fusing information from logits and internal representations to improve the quality-quantity trade-off of pseudo-labels. At its core, a novel indicator called Consistency Count (CC) tracks each pixel's logit-representation consistency over time, providing a robust way to discover useful unlabeled pixels even in noisy conditions. Based on CC and confidence measures, we dynamically partition the unlabeled pixels into easy, ambiguous, and hard subsets. Ambiguous pixels, often discarded by prior methods, are refined using information from both supervision sources. Extensive experiments show state-of-the-art results on three medical benchmarks in low-label regimes, with effective transfer to natural image and remote-sensing benchmarks.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.22462v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.22462v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Bingxian Wu</name>
-    </author>
-    <author>
-      <name>Zhounan Yu</name>
-    </author>
-    <author>
-      <name>Jin Bai</name>
-    </author>
-    <author>
-      <name>Zhuoxuan Li</name>
-    </author>
-    <author>
-      <name>Yidan Zhang</name>
-    </author>
-    <author>
-      <name>Tang Liu</name>
-    </author>
-    <author>
-      <name>Yukun Yan</name>
-    </author>
-    <author>
-      <name>Ling Yao</name>
-    </author>
-    <author>
-      <name>Zonghao Guo</name>
-    </author>
-    <author>
-      <name>Maosong Sun</name>
-    </author>
-    <summary type="text">Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdependent stages. Spatiotemporal misalignments, preprocessing errors, and physical inconsistencies can propagate through these workflows and undermine scientific conclusions. Yet existing benchmarks provide limited evidence of whether AI agents can maintain scientific validity throughout realistic EO investigations. We introduce EarthArena, a benchmark comprising 129 executable tasks derived from 36 peer-reviewed publications across diverse EO domains. Each case organizes interdependent tasks around a scientific question, with reference results and human-reviewed rubrics for evaluating answers, intermediate artifacts, and execution evidence. Scientific feedback supports revision after an unsuccessful initial submission, with at most two submissions per task. Across six models and three agent harnesses, the best-performing configuration achieves a case-averaged Rubric score of 43.92, indicating substantial room for improvement. Further analyses suggest that visual access can support geospatial data interpretation and result verification, while performance varies with context management, scientific feedback, and domain tool availability. Model rankings also shift across harnesses, underscoring the importance of evaluating the complete agent system. Together, these findings highlight the need for stronger visual understanding and harnesses tailored to scientific workflows to advance AI agents in Earth observation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Analytical set-up for measuring the Infrared Spectral Emissivity of Materials at High Temperature and Microscale</title>
-    <link href="http://arxiv.org/abs/2612.21958v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.21958v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Jonas Biren</name>
-    </author>
-    <author>
-      <name>Esteban Gazel</name>
-    </author>
-    <author>
-      <name>Lisa Kaltenegger</name>
-    </author>
-    <summary type="text">Knowledge of how radiative properties vary with temperature in natural and synthetic materials at the microscale is essential for both research and high-temperature industrial applications. During volcanic eruptions, lava temperatures are commonly retrieved using ground- or satellite-based infrared radiance measurements, a technique also applied to volcanic materials across the Solar System and beyond. However, current spectral libraries lack high-temperature, microscale radiative data, partly because emission experiments are technically complex and typically average out small-scale phase heterogeneities. To address this gap, we developed a new analytical set-up capable of measuring in situ radiative properties of homogeneous and heterogeneous opaque material samples at 673-1773 K over a wide spectral range (3-15 μm / 3333-666 cm-1) under a microscope. We present a calibration procedure and methodology to retrieve accurate temperatures for both the sample and blackbody reference, enabling improved remote-sensing calibration for terrestrial and extraterrestrial applications.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; journal&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="physics.ins-det" />
-    <category term="astro-ph.IM; cond-mat.mtrl-sci" />
-  </entry>
-  <entry>
-    <title>GeoShape: Remote Sensing Image Generation with Target Shape and Shadow Consistency</title>
-    <link href="http://arxiv.org/abs/2612.21923v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.21923v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Xiao Ling</name>
-    </author>
-    <author>
-      <name>Yuxin Zhu</name>
-    </author>
-    <author>
-      <name>Qinghong Sheng</name>
-    </author>
-    <author>
-      <name>Yihui Wang</name>
-    </author>
-    <author>
-      <name>Jun Li</name>
-    </author>
-    <author>
-      <name>Bo Wang</name>
-    </author>
-    <author>
-      <name>Xiang Liu</name>
-    </author>
-    <summary type="text">Layout-conditioned remote sensing image generation synthesizes scenes with specified object categories, locations, and orientations, requiring consistency in both object shape and surrounding shadows. Geometry determines object form, whereas shadows connect objects to their backgrounds and provide visual cues for recognition and spatial structure perception. However, existing methods primarily rely on bounding boxes, which lack category-specific contour details and can lead to distorted shapes and blurred boundaries. Boxes also inadequately describe cast shadows governed by illumination and three-dimensional structure, limiting spatial consistency between objects and shadows. We propose GeoShape, a shape- and shadow-conditioned diffusion framework that converts object geometry and shadow attenuation into layout-driven generation conditions. The geometric branch learns shape knowledge from training pseudo masks through a shape codebook to construct fine-grained shape priors. The shadow branch predicts soft shadow and illumination attenuation maps through teacher decomposition and distillation without shadow annotations, constraining local light--dark relationships around objects. The two conditions are fused to guide diffusion generation at multiple scales. Inference requires only rotated boxes and category labels. Across DIOR-R, DOTA, and HRSC, GeoShape reduces FID by an average of 6.60 relative to the best external baseline on each dataset. Augmentation with generated samples improves downstream mAP$_{50:95}$ by an average of 3.05 percentage points.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 39 pages, 13 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions</title>
-    <link href="http://arxiv.org/abs/2612.21859v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.21859v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Chuyue Wang</name>
-    </author>
-    <author>
-      <name>Zhen Tu</name>
-    </author>
-    <author>
-      <name>Yuru Li</name>
-    </author>
-    <author>
-      <name>Hongsheng Wu</name>
-    </author>
-    <author>
-      <name>Yuxi Wu</name>
-    </author>
-    <author>
-      <name>Jie Feng</name>
-    </author>
-    <author>
-      <name>RuiFang Li</name>
-    </author>
-    <summary type="text">Online map search is moving beyond keyword retrieval toward conversational and agentic interaction, where users express spatial constraints, local-service needs, and multi-step planning intents in natural language. Existing geospatial and local-search benchmarks do not fully capture this pipeline, which involves query routing, intent understanding, evidence-grounded response generation, and end-to-end system behavior. We introduce MapSearchBench, a real-world benchmark built from anonymized user interactions collected from a large-scale commercial map application. It evaluates LLMs across staged map-search tasks, including scene routing, macro and micro intent recognition, controlled response generation, and end-to-end response quality. MapSearchBench combines accuracy-based metrics with five-dimensional response scoring, multi-judge evaluation, and controlled pairwise comparison. Experiments across 17 models and 4 complete systems show that domain adaptation substantially improves map-search understanding, while response generation and end-to-end performance depend on evidence synthesis, grounding, and service-aware system design. These findings suggest that intelligent map search requires diagnostic evaluation across pipeline stages rather than a single aggregate score. MapSearchBench is open-sourced at https://anonymous.4open.science/r/MapSearchBench-0336</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 4 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Information Retrieval" />
-  </entry>
-  <entry>
-    <title>Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion</title>
-    <link href="http://arxiv.org/abs/2612.21763v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.21763v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Zhihua Hu</name>
-    </author>
-    <author>
-      <name>Shihao Zhao</name>
-    </author>
-    <author>
-      <name>Kao Zhang</name>
-    </author>
-    <author>
-      <name>Ming Li</name>
-    </author>
-    <author>
-      <name>Quan Wu</name>
-    </author>
-    <author>
-      <name>Xin Ding</name>
-    </author>
-    <author>
-      <name>Zhenglong Ding</name>
-    </author>
-    <author>
-      <name>Feng Jiang</name>
-    </author>
-    <author>
-      <name>Yuxuan Liu</name>
-    </author>
-    <summary type="text">Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially varying blur, elevation errors, and geometric information loss make HRSI-DSM fusion, cross-scale interaction, and boundary preservation difficult. To address these problems, we propose DA-GDAD, a degradation-aware HRSI-guided DSM super-resolution framework. Specifically, the Multi-Scale Geometry-Aware Degradation Estimator (MGDE) predicts scale-specific degradation maps to guide adaptive HRSI feature injection. Bidirectional Degradation-Aware Cross-Scale Interaction (BDCSI) uses adjacent-scale feature differences and degradation estimates to exchange complementary information across scales. Finally, HRSI-Calibrated Anisotropic Diffusion (HCAD) combines learned HRSI-DSM structural guidance with calibrated HRSI feature gradients to suppress local surface fluctuations while preserving elevation boundaries. Experiments on SWISS, Potsdam, and Vaihingen show RMSE reductions of 10.1%-32.0%, 5.6%-35.4%, and 10.4%-36.8%, respectively, compared with other learning-based methods. DA-GDAD also reduces building-boundary position error by 11.0% and improves elevation-profile SSIM by 10.6%. It consistently achieves the lowest RMSE under different degradation conditions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 18 pages, including supplementary material&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR;3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives</title>
-    <link href="http://arxiv.org/abs/2612.23292v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.23292v1</id>
-    <published>2026-12-14T00:00:00Z</published>
-    <updated>2026-12-14T00:00:00Z</updated>
-    <author>
-      <name>Qingsong Xu</name>
-    </author>
-    <author>
-      <name>Yao Li</name>
-    </author>
-    <author>
-      <name>Jonathan L. Bamber</name>
-    </author>
-    <author>
-      <name>Xiao Xiang Zhu</name>
-    </author>
-    <summary type="text">As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monitoring focuses on extracting observed hazard states from Earth observation (EO) data, whereas forecasting seeks to predict their subsequent spatiotemporal evolution. This fragmentation limits systematic comparison across hazards and modelling paradigms and constrains the development of multimodal foundation models. Here, we introduce HazardX, a unified framework for multimodal foundation models in natural hazard monitoring and forecasting. Specifically, HazardX-Monitoring reviews representative monitoring datasets and methods and organizes heterogeneous spatial, spectral, temporal, and cross-sensor EO information within a common multimodal representation paradigm. HazardX-Forecasting reviews natural hazard forecasting datasets and modelling approaches and establishes a multimodal spatiotemporal formulation that integrates evolving hazard states and dynamic forcings with static environmental attributes. HazardX-Bench independently evaluates monitoring and forecasting capabilities across floods, landslides, and wildfires, benchmarking 20 methods on six monitoring datasets and 11 methods on four forecasting datasets. The results show that no single architecture or model scale is consistently optimal; performance instead depends on hazard characteristics, sensing configuration, temporal context, pretraining domain, and downstream adaptation. These findings motivate HazardX-Agent as a perspective on modular hazard intelligence, in which multimodal foundation models serve as reusable components for integrated monitoring, forecasting, and decision support. The HazardX community is publicly available at https://github.com/HydroPML/HazardX.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/HydroPML/HazardX"&gt;https://github.com/HydroPML/HazardX&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted for publication in IEEE Geoscience and Remote Sensing Magazine. Project page: https://github.com/HydroPML/HazardX&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence; Machine Learning; Geophysics" />
-  </entry>
-  <entry>
-    <title>Radiation-Aware Green Satellite Edge Computing via Perturbed Lyapunov Control and Analytical Checkpointing</title>
-    <link href="http://arxiv.org/abs/2612.21017v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.21017v1</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <author>
-      <name>Keyvan Aghababaiyan</name>
-    </author>
-    <summary type="text">Low-Earth-orbit (LEO) satellites use commercial off-the-shelf (COTS) processors for onboard remote sensing and Internet of Things (IoT) tasks. Standard power controllers lower voltage and clock frequency through dynamic voltage and frequency scaling (DVFS) to save energy. Inside trapped-proton belts such as the South Atlantic Anomaly (SAA) and polar horns, lower supply voltage reduces noise margins and causes an exponential rise in transient single-event upsets (SEUs), so repeated restarts increase both delay and total energy. We address this conflict with a radiation-aware Lyapunov controller (RA-GLyapunov) that joins orbital radiation maps, voltage-dependent SEU rates, and renewal checkpointing with Ka-band inter-satellite link (ISL) offloading under eclipse battery limits and a soft-error reliability bound. A perturbed quadratic Lyapunov function avoids idle stalling and splits each slot into onboard compute and peer dispatch subproblems. We derive exact principal Lambert-$W$ optima for checkpoint interval and weighted ISL power, and prove $O(1/\sqrt{T})$ mean-rate stability, zero SLA violation, and a $V$-independent $[O(1/V), O(V)]$ bound. Five-seed and five-orbit tests on a 16-satellite plane show that RA-GLyapunov lowers total and wasted energy, avoids battery outages, and meets reliability and deadline targets where baselines fail.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 5 figures, 5 tables. Submitted to IEEE Transactions on Green Communications and Networking (TGCN)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="cs.NI" />
-  </entry>
-  <entry>
-    <title>The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding</title>
-    <link href="http://arxiv.org/abs/2612.20919v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.20919v1</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <author>
-      <name>Yongjie Zheng</name>
-    </author>
-    <author>
-      <name>Hao Liu</name>
-    </author>
-    <author>
-      <name>Sicong Liu</name>
-    </author>
-    <author>
-      <name>Lorenzo Bruzzone</name>
-    </author>
-    <summary type="text">Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly comparable: differences in sensing mechanism, spatial resolution, registration accuracy, and acquisition time produce false changes that obscure real ones. Many applications also require information beyond binary change maps, including the type of change, its temporal evolution, and a description in natural language. Change analysis is therefore moving from change detection (CD) toward change understanding (CU), which extends change localization to semantic, temporal, and language-driven interpretation. This survey groups existing work into four task families, namely binary, multiclass, time-series, and language-driven change analysis, and reviews representative public benchmarks for each family. Methods are reviewed according to four research questions: how to represent change, how to align and integrate multisource and multitemporal data, how to decompose a change task into related sub-tasks, and how to learn from limited labels. We further review how visual foundation models, vision-language models, and multimodal large language models are adapted to change localization, open-vocabulary recognition and description, and instruction-driven interpretation. Finally, we compare evaluation measures and reference data across tasks and discuss open challenges.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.20684v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.20684v1</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <author>
-      <name>Yingyan Hou</name>
-    </author>
-    <author>
-      <name>Xianchi Dong</name>
-    </author>
-    <author>
-      <name>Fangjie Tan</name>
-    </author>
-    <author>
-      <name>Boqian Lin</name>
-    </author>
-    <author>
-      <name>Jinzhao Zhu</name>
-    </author>
-    <author>
-      <name>Wanxuan Lu</name>
-    </author>
-    <author>
-      <name>Chao Ren</name>
-    </author>
-    <author>
-      <name>Yixiao Wang</name>
-    </author>
-    <author>
-      <name>Hongfeng Yu</name>
-    </author>
-    <author>
-      <name>Peijin Wang</name>
-    </author>
-    <author>
-      <name>Xian Sun</name>
-    </author>
-    <summary type="text">Earth observation imagery captures discrete measurements of a continuously evolving Earth system under specific acquisition conditions, leaving substantial gaps in its temporal coverage, spatial detail, and sensor observations. We propose TerraWorld, an observation-state-driven generative foundation model that approaches sparse-to-continuous Earth observation as conditional target observation estimation. TerraWorld formulates diverse EO generation tasks through real reference observations and a specified target observation state. Its Earth observation prior is established through two-stage continual pretraining on 3,002,337 image--text samples. The first stage emphasizes optical remote sensing imagery, while the second introduces SAR and NIR observations. Subsequent adaptation uses 698,582 conditional samples comprising 1,488,619 images to model observation transitions along the temporal, spatial, and sensor-modality axes. Global--local observation retrieval control (GLoR-Control) anchors generation to stable geographical evidence from the reference imagery. Observation-state transition modulation (OSTM) adapts this evidence to the requested target state. During sampling, reference-information residual guidance (RIRG) incorporates spatially weighted reference information to guide scene reconstruction.} \rev{We evaluate TerraWorld on six EO generation tasks. Compared with the strongest competing result on each task, TerraWorld reduces FID by 64.77% for SAR-to-optical generation and by 49.38% for temporal interpolation. Under $8\times$ super-resolution, it improves peak signal-to-noise ratio by 1.50 dB.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>GeoBanana: Unified Generative Learning for Remote Sensing Perception</title>
-    <link href="http://arxiv.org/abs/2612.20380v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.20380v1</id>
-    <published>2026-12-13T00:00:00Z</published>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <author>
-      <name>Ruizhe Ou</name>
-    </author>
-    <author>
-      <name>Yong Li</name>
-    </author>
-    <author>
-      <name>Jiapeng Li</name>
-    </author>
-    <author>
-      <name>Fan Zhang</name>
-    </author>
-    <summary type="text">Remote sensing perception spans individual objects, extended land-cover regions, continuous geometry, and spatial localization. Unifying these predictions offers an opportunity for annotations at different spatial granularities to jointly train a common predictor and for feedback on its outputs to guide further learning. Realizing this requires a shared representation that preserves task-relevant spatial information and connects supervision with output-level evaluation. We introduce GeoBanana, a unified generative learning framework that brings these elements together through text and image generation. We construct the GeoBanana Corpus, converting annotations from 16 public sources into 195,968 instruction-response requests across nine tasks while preserving spatial detail, referring context, and instance identity. Joint supervised fine-tuning (SFT) adapts a pretrained generator to these tasks. To extend this shared learning process to output-level feedback, we apply category-level reinforcement learning to generated semantic maps. The resulting model achieves 69.96% mIoU on UAVid and 77.62% on VDD, exceeding its SFT initialization by 2.01 and 6.77 percentage points, respectively. Improvements across all four semantic segmentation datasets demonstrate an effective feedback-driven learning path within the unified framework. The supervised model also performs well on referring segmentation, relative depth estimation, and visual grounding.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG;SEG;3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation</title>
-    <link href="http://arxiv.org/abs/2612.20098v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.20098v1</id>
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <author>
-      <name>Yingyan Hou</name>
-    </author>
-    <author>
-      <name>Yi Jiang</name>
-    </author>
-    <author>
-      <name>Wanxuan Lu</name>
-    </author>
-    <author>
-      <name>Liangyu Xu</name>
-    </author>
-    <author>
-      <name>Yilong Zhang</name>
-    </author>
-    <author>
-      <name>Chao Ren</name>
-    </author>
-    <author>
-      <name>Hongfeng Yu</name>
-    </author>
-    <author>
-      <name>Yixiao Wang</name>
-    </author>
-    <author>
-      <name>Xian Sun</name>
-    </author>
-    <summary type="text">Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these tasks, leaving the cross-task spatiotemporal regularities that connect them largely unmodeled. Moreover, world models developed for natural scenes cannot be directly transferred to RS due to its densely co-existing targets, tightly coupled spatiotemporal interactions, and broad scales ranging from sub-meter to kilometers and from seconds to decades. To address these gaps, we propose RingMo-World, an RS world modeling framework that couples representation learning with generative modeling through two components. The world representation model (WR-Model) integrates a hypergraph correlation module with a spatiotemporally decoupled self-attention design under a Joint Embedding Predictive Architecture, and is pre-trained in two stages to progressively learn spatial structure and joint temporal evolution. The world generation model (WG-Model) injects WR-Model representations into a video generation backbone and routes inputs to three regime-specific LoRA experts that decouple object motion from background changes across distinct dynamic regimes. The two components are trained in stages, with task-specific heads and adapters attached to the shared WR-Model representations. To support training, we further construct a large-scale multi-platform spatiotemporal RS corpus comprising 8.8 million frames with temporal scales spanning from seconds to decades. Experiments on 8 representative RS tasks show competitive performance across the four task families, including a 35.6\% FVD reduction over the strongest baseline on the RS video prediction task. The code is publicly available at https://github.com/AICyberTeam/RingMo-World.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/AICyberTeam/RingMo-World"&gt;https://github.com/AICyberTeam/RingMo-World&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>
