@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-21T02:52:04Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 12 entries</subtitle>
+  <updated>2026-12-21T06:44:09Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 13 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -362,5 +362,42 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling</title>
+    <link href="http://arxiv.org/abs/2612.31071v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.31071v1</id>
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Linxia Ji</name>
+    </author>
+    <author>
+      <name>Li Yan</name>
+    </author>
+    <author>
+      <name>Changjun Chen</name>
+    </author>
+    <author>
+      <name>Hao Wu</name>
+    </author>
+    <author>
+      <name>Longze Zhu</name>
+    </author>
+    <author>
+      <name>Shengming Xu</name>
+    </author>
+    <author>
+      <name>Tengfei Wang</name>
+    </author>
+    <author>
+      <name>Hong Xie</name>
+    </author>
+    <summary type="text">Open-vocabulary object detection (OVD) enables dynamic category specification via text prompts, providing a flexible paradigm for remote sensing applications. However, OVD requires large-scale training data with broad category coverage, motivating multi-source joint training. Integrating multi-source remote sensing datasets remains challenging due to heterogeneity in annotation formats, image dimensions, and category terminology, as well as incomplete annotations that induce conflicting supervision from unannotated objects. Furthermore, the limited granularity of cross-modal alignment impedes fine-grained category discrimination. To address these issues, this study proposes Geo-DINO for open-vocabulary oriented object detection in remote sensing imagery. First, a unified data organization and training strategy integrates selective horizontal-to-oriented box conversion, category prompt expansion, and dynamic resolution with dynamic batching, enabling efficient joint training while preserving spatial details. Second, a consistency-guided missing-annotation handling strategy operates without auxiliary teacher models. Cross-layer prediction consistency mines suspected unannotated objects online and suppresses erroneous negative supervision, while cross-epoch stability filtering converts these candidates into supplementary annotations for self-training. Third, a phrase-level visual-semantic alignment mechanism elevates supervision from local tokens to holistic category phrases and fuses token and phrase scores for inference reranking, enhancing fine-grained discrimination. Experiments on 11 remote sensing datasets show that Geo-DINO achieves highly competitive accuracy compared with existing OVD methods. Zero-shot evaluations on four unseen datasets further validate its robust generalization capability. Code and models are available at https://github.com/jilinxia0825/Geo-DINO.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/jilinxia0825/Geo-DINO"&gt;https://github.com/jilinxia0825/Geo-DINO&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 25 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
   </entry>
 </feed>
