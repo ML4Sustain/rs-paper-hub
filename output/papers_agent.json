@@ -5717,5 +5717,24 @@
     "_added_date": "2026-12-18",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Artificial Intelligence",
+    "Subtype": "",
+    "Date": "2026-12-20",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.32926v1",
+    "Abstract": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.",
+    "code": "",
+    "Publication": "10 pages, 6 figures",
+    "BibTex": "@article{wang2026geoskill,\n  title={GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents},\n  author={Fengxiang Wang and Yueying Li and Mingshuo Chen and Qiuyang Yu and Haoxiang Xia and Boya Miao and Yajie Yang and Hao Chen and Haiyan Zhao and Wenjing Yang and Long Lan},\n  journal={arXiv preprint arXiv:2612.32926v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.32926v1}\n}",
+    "Authors": "Fengxiang Wang, Yueying Li, Mingshuo Chen, Qiuyang Yu, Haoxiang Xia, Boya Miao, Yajie Yang, Hao Chen, Haiyan Zhao, Wenjing Yang, Long Lan",
+    "_added_date": "2026-12-22",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]

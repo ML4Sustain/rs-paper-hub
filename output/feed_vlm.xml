@@ -4,12 +4,112 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-21T06:44:09Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 13 entries</subtitle>
+  <updated>2026-12-22T04:34:55Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 7 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents</title>
+    <link href="http://arxiv.org/abs/2612.32926v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32926v1</id>
+    <published>2026-12-20T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <author>
+      <name>Fengxiang Wang</name>
+    </author>
+    <author>
+      <name>Yueying Li</name>
+    </author>
+    <author>
+      <name>Mingshuo Chen</name>
+    </author>
+    <author>
+      <name>Qiuyang Yu</name>
+    </author>
+    <author>
+      <name>Haoxiang Xia</name>
+    </author>
+    <author>
+      <name>Boya Miao</name>
+    </author>
+    <author>
+      <name>Yajie Yang</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Haiyan Zhao</name>
+    </author>
+    <author>
+      <name>Wenjing Yang</name>
+    </author>
+    <author>
+      <name>Long Lan</name>
+    </author>
+    <summary type="text">Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows</title>
+    <link href="http://arxiv.org/abs/2612.32658v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32658v1</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <author>
+      <name>Md Aminur Hossain</name>
+    </author>
+    <author>
+      <name>Rajeev Ranjan Dwivedi</name>
+    </author>
+    <author>
+      <name>Vinod K. Kurmi</name>
+    </author>
+    <author>
+      <name>Sanjay K. Singh</name>
+    </author>
+    <author>
+      <name>Biplab Banerjee</name>
+    </author>
+    <summary type="text">In remote sensing and Earth observation (EO), classical feature extraction and dimensionality reduction make it difficult to isolate the contribution of quantum machine learning (QML). We review 101 studies available through November 2026 and identify six families of quantum-executable methods. We classify each study by design philosophy, data encoding, architectural placement, EO task, sensor modality, and execution environment. Of the 83 studies assessed in full text, 41 compare a quantum component with a classical replacement at the same position and on the same inputs. Among these comparisons, 19 favour the quantum or hybrid model, two favour the classical model, 12 show comparable results, and eight yield mixed results. None establishes quantum advantage under matched information and resource budgets. Of the 17 studies reporting task results from physical devices, we assessed 13 in full text and four from abstracts alone. Quantum annealers account for 10 of these studies. At 1,000 shots per evaluation and 10,000 shots per second, the estimated device time for one forward pass over a Sentinel-2 tile is about 50 minutes on a compressed feature grid and 140 days for a per-pixel circuit. Among the 14 multisource studies, only one documents direct fusion by a quantum circuit, combining two bands from a single sensor. Under our definition, none documents direct quantum fusion across sensors. We propose a radar-optical flood-mapping benchmark to test whether a quantum circuit improves cross-sensor fusion when a classical operator receives the same features and both are evaluated on geographically held-out events.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 50 pages&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Survey&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models</title>
+    <link href="http://arxiv.org/abs/2612.32332v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32332v1</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <author>
+      <name>Giuseppe Guarino</name>
+    </author>
+    <author>
+      <name>Cássio F. Dantas</name>
+    </author>
+    <author>
+      <name>Roberto Interdonato</name>
+    </author>
+    <author>
+      <name>Raffaele Gaetano</name>
+    </author>
+    <author>
+      <name>Matteo Ciotola</name>
+    </author>
+    <author>
+      <name>Dino Ienco</name>
+    </author>
+    <summary type="text">Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to 32 times coarser than the input, and recover the input resolution by interpolation, so that class boundaries are placed at the token scale rather than at the pixel scale. To address this, we propose IGLOO, a lightweight image-guided segmentation head that follows a simple division of labour: what is in a region is read from the encoder tokens, where its boundaries lie is read from the pixels. Specifically, a thin convolutional branch extracts multi-scale detail from all spectral bands of the input, including those the encoder never saw during pre-training. A gated decoder then fuses the projected encoder features with this detail at every scale down to the input resolution, where every pixel is classified without interpolating logits. Extensive experiments on seven multispectral datasets with five GFMs that differ in pre-training strategy, input bands and patch size demonstrate that IGLOO achieves, on average, the best mIoU and boundary IoU with every GFM, outperforming both feature-only and image-aware heads, with 34x fewer parameters than the standard UPerNet head. The code is available at https://github.com/giu-guarino/IGLOO.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/giu-guarino/IGLOO"&gt;https://github.com/giu-guarino/IGLOO&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>ODADi: Online Detection and Attribution of Forest Disturbances</title>
     <link href="http://arxiv.org/abs/2612.29827v1" rel="alternate" type="text/html" />
@@ -131,273 +231,5 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.24920v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24920v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Atul Dev</name>
-    </author>
-    <author>
-      <name>Shivank Garg</name>
-    </author>
-    <author>
-      <name>Gaurav Kumar Nayak</name>
-    </author>
-    <summary type="text">Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning required for operational decision-making. Recent evaluations on benchmarks like GeoBench-VLM highlight this shortcoming: even state-of-the-art models show low accuracy and frequently struggle with tasks requiring precise numerical reasoning and domain-specific knowledge, such as object counting, crop-type classification, and assessing vegetation health. These limitations stem from their static, monolithic inference pipeline, which prevents adaptive analysis and error correction. To address these limitations, we introduce GeoScout-Agent, an autonomous agentic framework designed to overcome these constraints by coupling GPT-5-mini's tool capabilities. The system built upon LangChain dynamically invokes code execution, progressive zooming, sharpening, and external context verification, while DINOv3 and SAM3 provide zero-shot segmentation and high-quality feature extraction for richer LLM context. This coordinated framework enables the model to iteratively decompose, validate, and refine its predictions rather than relying on a single forward pass. Evaluated on GeoBench-VLM, our approach achieves substantial gains over standard VLM baselines. GeoScout-Agent consistently resolves intermediate failures, improves geospatial understanding, and achieves a relative 17.3% improvement across the evaluated tasks over the baseline approach.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; TMLR 2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</title>
-    <link href="http://arxiv.org/abs/2612.24630v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24630v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Evania Cheng</name>
-    </author>
-    <author>
-      <name>Daniela Ushizima</name>
-    </author>
-    <summary type="text">Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims. Such hallucinations are especially problematic in geospatial analysis, where unsupported interpretations can affect environmental monitoring, urban planning, disaster response, and resource management. Visual Retrieval Augmented Generation (Visual RAG) improves grounding by retrieving relevant reference images, but retrieval is typically performed once, with no check of whether the retrieved evidence actually supports the generated claims. To address this limitation, we propose Agentic Visual RAG, a software framework that retrieves similar reference images, conditions a VLM's geospatial interpretation on the class labels of those neighbors, and verifies the remaining claims against the query image and the retrieved evidence in an iterative verify and revise loop. The loop identifies insufficient or contradictory statements and gathers additional evidence when uncertainty remains. This workflow mirrors how geospatial analysts compare reference imagery, weigh alternative interpretations, and revise conclusions as new evidence becomes available. We evaluate the framework on the UC Merced Land Use Dataset with four vision language backbones (LLaVA-v1.6-Mistral-7B, Qwen3-VL-2B, Qwen3-VL-8B, Qwen3-VL-8B-Thinking), comparing it with direct VLM inference and an agentic ablation without image retrieval in terms of task accuracy, hallucination ratio, and retrieval effectiveness. This work contributes to reliable, transparent, and evidence grounded AI systems for geospatial characterization and broader scientific image analysis.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;ITR;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation</title>
-    <link href="http://arxiv.org/abs/2612.24190v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24190v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Ziyi Wang</name>
-    </author>
-    <author>
-      <name>Maonan Wang</name>
-    </author>
-    <author>
-      <name>Ziyao Wang</name>
-    </author>
-    <author>
-      <name>Hongyang Zhang</name>
-    </author>
-    <author>
-      <name>Xianping Ma</name>
-    </author>
-    <author>
-      <name>Man On Pun</name>
-    </author>
-    <summary type="text">Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual guidance for remote sensing categories that vary substantially across regions and are often distinguished by their morphology and surrounding context. We observe that a category unseen during training is not necessarily entirely novel in the visual space, because its constituent visual attributes and spatial relations may already be encoded in representations learned from seen categories. Based on this observation, we propose ReDAT, a Reasoning-Enriched Description-Anchored Transfer paradigm for OVRSIS. Specifically, our framework first synthesizes comprehensive textual profiles covering identity, texture, geometry, and context via a Multi-Expert Reasoning Description Synthesis (MRDS). To effectively harness these rich semantics, we integrate Semantically Anchored Visual Transfer (SAVT) into the hierarchical visual encoder, where textual semantics align with target-scene visuals to form aware anchors that transfer source-domain RS representations to the target RS scene. Ultimately, Reliability Calibrated Class Refinement (RCCR) estimates the reliability of textual semantics in the current scene and selectively suppresses unreliable semantics during class refinement, thereby mitigating negative transfer. Extensive experiments on 14 datasets spanning four RS scenarios, including entirely unseen scenes, demonstrate state-of-the-art performance.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>DESPINA: Synthesis of High-Fidelity Planetary Horizon Reconstructions Using DEM-Guided Diffusion</title>
-    <link href="http://arxiv.org/abs/2612.24010v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24010v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Adam Nelson-Archer</name>
-    </author>
-    <author>
-      <name>Raunak Sarbajna</name>
-    </author>
-    <author>
-      <name>Christoph F. Eick</name>
-    </author>
-    <summary type="text">Ground-level horizon imagery is scarce across planetary bodies, making representation-centred approaches attractive for downstream geospatial tasks. We present DESPINA, a geospatial representation system that converts digital elevation models (DEMs) into structured neural embeddings of terrain geometry that condition a diffusion model to produce geometry-preserving, terrain-consistent visual reconstructions for a specified location and view direction.   Our pipeline integrates numeric elevation data (DEMs), structural embeddings (inverse-depth and soft edges), and textual priors, unifying heterogeneous geospatial signals into a shared, metric conditioning space. Using a Stable Diffusion model constrained with ControlNet, we can generate geologically consistent yet texturally diverse horizon datasets. Appearance priors are learned from historical surface photography to capture realistic textures and lighting cues, and geometric validation is performed against DEM-derived skylines and depth structure, independent of photographic training data. Through quantitative evaluation and a pilot qualitative study, DESPINA maintains skyline fidelity and geological boundaries while improving structural similarity relative to an image-conditioned baseline. Although our experiments use lunar DEMs and historical surface photography, the method is domain-agnostic and applicable to Earth, Mars, and other planetary DEMs.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; the ISPRS Annals of the Photogrammetry&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; 3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning</title>
-    <link href="http://arxiv.org/abs/2612.24001v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24001v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Kan Wei</name>
-    </author>
-    <author>
-      <name>Hengyu Lin</name>
-    </author>
-    <author>
-      <name>Xukun Zhu</name>
-    </author>
-    <author>
-      <name>Jiahui Cui</name>
-    </author>
-    <author>
-      <name>Yanru Wang</name>
-    </author>
-    <author>
-      <name>Lang Sun</name>
-    </author>
-    <author>
-      <name>Luxiao Xu</name>
-    </author>
-    <author>
-      <name>Zhan Chen</name>
-    </author>
-    <author>
-      <name>Min He</name>
-    </author>
-    <author>
-      <name>Yinglu Liu</name>
-    </author>
-    <author>
-      <name>Haoran Zhou</name>
-    </author>
-    <author>
-      <name>Lei Wang</name>
-    </author>
-    <author>
-      <name>Xinyu Zhao</name>
-    </author>
-    <author>
-      <name>Jing Yao</name>
-    </author>
-    <summary type="text">Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefit reasoning. We evaluate 13 general-purpose and remote-sensing VLMs, revealing substantial limitations in quantitative assessment, grounding, energy reasoning, and structured instruction following. Instruction fine-tuning on HelioBench raises Qwen3.5-9B from 23.0% to 50.7% average accuracy and produces more balanced accuracy across PV categories. The task-dependent gains from multispectral fine-tuning highlight the value of HelioBench in making explicit how modern VLMs can better exploit spectral evidence for PV understanding.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection</title>
-    <link href="http://arxiv.org/abs/2612.23991v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.23991v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Kan Wei</name>
-    </author>
-    <author>
-      <name>Jiahui Cui</name>
-    </author>
-    <author>
-      <name>Enze Zhu</name>
-    </author>
-    <author>
-      <name>Yichang Luo</name>
-    </author>
-    <author>
-      <name>Haoran Zhou</name>
-    </author>
-    <author>
-      <name>Lei Wang</name>
-    </author>
-    <author>
-      <name>Xinyu Zhao</name>
-    </author>
-    <author>
-      <name>Gemine Vivone</name>
-    </author>
-    <author>
-      <name>Jing Yao</name>
-    </author>
-    <summary type="text">Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Models (VFMs) under severe cross-sensor domain shifts. We propose CoReFlow, a unified framework that bridges cross-sensor gaps by coupling common-feature representation learning (CFRL) with bidirectional flow matching. In CoReFlow, a generative reconstruction paradigm with dual modality-specific decoders and a re-encoding consistency loop drives a frozen VFM to distill modality-invariant features during training, while all generative components are discarded at inference, therefore incurring zero additional cost. Furthermore, a mutual flow matching (MFM) module performs symmetric spatial alignment to eliminate single-anchor bias, while a parameter-free similarity-guided token exchange (SGTE) mechanism suppresses pseudo-variations. Experiments on benchmarks covering binary change detection, semantic change detection, and building damage assessment demonstrate that CoReFlow achieves leading performance and strongest resilience to misregistration with a compact parameter footprint and low memory consumption.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Where Does More Computation Help? Investigating Spatial Heterogeneity in Geospatial Forecasting with Looped Transformers</title>
-    <link href="http://arxiv.org/abs/2612.23966v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.23966v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Kaiqi Chen</name>
-    </author>
-    <author>
-      <name>Min Deng</name>
-    </author>
-    <summary type="text">Geospatial forecasting models increasingly account for spatial heterogeneity through location-specific representations, spatial dependencies, and model parameters, yet typically apply the same computational depth to all locations. Do different geographical locations benefit from different amounts of computation? Inspired by recent advances in large language models, we develop two looped Transformer architectures for geospatial forecasting, Mid-Loop and Tail-Loop, which repeatedly execute the middle and final spatial blocks, respectively. We evaluate both architectures under training from scratch and loop conversion on eight datasets. First, computational gains saturate rapidly, with 25 of 32 configurations reaching near-optimal overall forecasting accuracy by depth two at their primary horizons. The near-optimal band allows 0.2% of depth-one mean absolute error (MAE) above the minimum. Second, the benefits of additional computation exhibit spatial heterogeneity, spatial clustering, and non-monotonic variations with forecast horizon. In New York taxi forecasting, the proportion of locations reaching computational saturation at depth four rises from 2.3% at 30 minutes to 55.5% at three hours and then falls to 3.8% at six hours. Third, fixed location-specific depths improve MAE by at most 0.324% across Native Tail-Loop models, but spatially adaptive depth allocation offers substantial potential for computational savings. At the same overall accuracy requirement, spatially adaptive depth allocation could reduce theoretical recurrent node updates relative to uniform depth in 15 of 32 configurations, including nearly 50% in New York taxi forecasting at the 0.2% error tolerance. These findings reveal a computational dimension of spatial heterogeneity and provide empirical guidance for developing spatially adaptive geospatial forecasting models.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 20 pages, 17 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models</title>
-    <link href="http://arxiv.org/abs/2612.23758v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.23758v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Zhouyi Qian</name>
-    </author>
-    <author>
-      <name>Dazhi Zhang</name>
-    </author>
-    <author>
-      <name>Junqi Gao</name>
-    </author>
-    <author>
-      <name>Yuanxun Xu</name>
-    </author>
-    <author>
-      <name>Yao Li</name>
-    </author>
-    <author>
-      <name>Zhichang Guo</name>
-    </author>
-    <summary type="text">Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization errors propagate through subsequent computation and may be amplified across quantization sites. To address this limitation, we propose Transition Reconstruction for Quantizing Diffusion Models (TRecQ-DM), a PTQ framework that directly reconstructs the model-native reverse transition. TRecQ-DM comprises Denoising Transition Reconstruction (DTR) and Transition-Guided Quantization Solver (TQS). DTR aligns full-precision and quantized next states under identical current states, conditions, timesteps, and sampling innovations. Under this objective, TQS initializes equivalent channel scales and jointly optimizes them with per-weight rounding, weight scales, and timestep-conditioned activation grids. We evaluate TRecQ-DM on six U-Net and DiT backbones across natural-image and remote-sensing super-resolution benchmarks. Under 4-bit weight and activation quantization, TRecQ-DM achieves the best PSNR, SSIM, and LPIPS among compared baselines on all six backbones. In calibration efficiency comparisons, it achieves both the shortest calibration time, up to 3.75$\times$ faster than the fastest baseline, and the lowest peak memory. Under native INT4 deployment, TRecQ-DM provides 2.91-4.55$\times$ denoiser speedup and 6.19-6.48$\times$ denoiser storage compression. Furthermore, we demonstrate its generalization to text-to-image generation on Stable Diffusion v1.4.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Open-Vocabulary Oriented Object Detection in Remote Sensing Imagery via Consistency-Guided Incomplete Annotation Handling</title>
-    <link href="http://arxiv.org/abs/2612.31071v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.31071v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Linxia Ji</name>
-    </author>
-    <author>
-      <name>Li Yan</name>
-    </author>
-    <author>
-      <name>Changjun Chen</name>
-    </author>
-    <author>
-      <name>Hao Wu</name>
-    </author>
-    <author>
-      <name>Longze Zhu</name>
-    </author>
-    <author>
-      <name>Shengming Xu</name>
-    </author>
-    <author>
-      <name>Tengfei Wang</name>
-    </author>
-    <author>
-      <name>Hong Xie</name>
-    </author>
-    <summary type="text">Open-vocabulary object detection (OVD) enables dynamic category specification via text prompts, providing a flexible paradigm for remote sensing applications. However, OVD requires large-scale training data with broad category coverage, motivating multi-source joint training. Integrating multi-source remote sensing datasets remains challenging due to heterogeneity in annotation formats, image dimensions, and category terminology, as well as incomplete annotations that induce conflicting supervision from unannotated objects. Furthermore, the limited granularity of cross-modal alignment impedes fine-grained category discrimination. To address these issues, this study proposes Geo-DINO for open-vocabulary oriented object detection in remote sensing imagery. First, a unified data organization and training strategy integrates selective horizontal-to-oriented box conversion, category prompt expansion, and dynamic resolution with dynamic batching, enabling efficient joint training while preserving spatial details. Second, a consistency-guided missing-annotation handling strategy operates without auxiliary teacher models. Cross-layer prediction consistency mines suspected unannotated objects online and suppresses erroneous negative supervision, while cross-epoch stability filtering converts these candidates into supplementary annotations for self-training. Third, a phrase-level visual-semantic alignment mechanism elevates supervision from local tokens to holistic category phrases and fuses token and phrase scores for inference reranking, enhancing fine-grained discrimination. Experiments on 11 remote sensing datasets show that Geo-DINO achieves highly competitive accuracy compared with existing OVD methods. Zero-shot evaluations on four unseen datasets further validate its robust generalization capability. Code and models are available at https://github.com/jilinxia0825/Geo-DINO.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/jilinxia0825/Geo-DINO"&gt;https://github.com/jilinxia0825/Geo-DINO&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 25 pages, 7 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

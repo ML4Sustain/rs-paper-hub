@@ -4,12 +4,56 @@
   <id>https://rspaper.top/output/feed_agent.xml</id>
   <link href="https://rspaper.top/output/feed_agent.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-21T06:44:09Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 4 entries</subtitle>
+  <updated>2026-12-22T04:34:55Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 2 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents</title>
+    <link href="http://arxiv.org/abs/2612.32926v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32926v1</id>
+    <published>2026-12-20T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <author>
+      <name>Fengxiang Wang</name>
+    </author>
+    <author>
+      <name>Yueying Li</name>
+    </author>
+    <author>
+      <name>Mingshuo Chen</name>
+    </author>
+    <author>
+      <name>Qiuyang Yu</name>
+    </author>
+    <author>
+      <name>Haoxiang Xia</name>
+    </author>
+    <author>
+      <name>Boya Miao</name>
+    </author>
+    <author>
+      <name>Yajie Yang</name>
+    </author>
+    <author>
+      <name>Hao Chen</name>
+    </author>
+    <author>
+      <name>Haiyan Zhao</name>
+    </author>
+    <author>
+      <name>Wenjing Yang</name>
+    </author>
+    <author>
+      <name>Long Lan</name>
+    </author>
+    <summary type="text">Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry out such guidance on UHR tasks remains unclear. We introduce GeoSkillBench, with 1,385 questions across 13 UHR tasks, a skill directory mixing 27 expert documents with 87 distractors, reference annotations of each question's relevant procedures, and a shared geospatial tool environment. We compare agents without skills, with autonomous access to the directory, and with self-generated plans. GPT-5.6-Terra reads a full skill document on 91.12% of questions, whereas the two Qwen models do so on at most 4.91%, so access does not imply use. Paired trajectories show that guidance does not ensure execution: agents lose spatial scope, leave joint constraints unresolved, and miss temporal correspondence. Skill access raises task-averaged accuracy by only 0.51 to 2.19 points, as corrections are largely offset by regressions on other questions. These failures and regressions motivate GeoSkillAgent, which extracts procedural corrections from failed trajectories and adopts individual and merged library updates only when they improve validation accuracy without lowering held-out stability, keeping model parameters fixed. With GPT-5.6-Terra, it raises task-averaged accuracy from 44.09% to 46.53% and improves nine of the 13 tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Artificial Intelligence" />
+  </entry>
   <entry>
     <title>SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents</title>
     <link href="http://arxiv.org/abs/2612.27330v1" rel="alternate" type="text/html" />
@@ -35,78 +79,6 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/ruaruaxu/saearth"&gt;https://github.com/ruaruaxu/saearth&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 27 pages. Code: https://github.com/ruaruaxu/saearth. Website: https://saearth.wenruixu.com&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.24920v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24920v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Atul Dev</name>
-    </author>
-    <author>
-      <name>Shivank Garg</name>
-    </author>
-    <author>
-      <name>Gaurav Kumar Nayak</name>
-    </author>
-    <summary type="text">Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essential. Yet, current Vision-Language Models are limited to coarse-grained perception, struggling to execute the precise, multi-step reasoning required for operational decision-making. Recent evaluations on benchmarks like GeoBench-VLM highlight this shortcoming: even state-of-the-art models show low accuracy and frequently struggle with tasks requiring precise numerical reasoning and domain-specific knowledge, such as object counting, crop-type classification, and assessing vegetation health. These limitations stem from their static, monolithic inference pipeline, which prevents adaptive analysis and error correction. To address these limitations, we introduce GeoScout-Agent, an autonomous agentic framework designed to overcome these constraints by coupling GPT-5-mini's tool capabilities. The system built upon LangChain dynamically invokes code execution, progressive zooming, sharpening, and external context verification, while DINOv3 and SAM3 provide zero-shot segmentation and high-quality feature extraction for richer LLM context. This coordinated framework enables the model to iteratively decompose, validate, and refine its predictions rather than relying on a single forward pass. Evaluated on GeoBench-VLM, our approach achieves substantial gains over standard VLM baselines. GeoScout-Agent consistently resolves intermediate failures, improves geospatial understanding, and achieves a relative 17.3% improvement across the evaluated tasks over the baseline approach.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; TMLR 2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</title>
-    <link href="http://arxiv.org/abs/2612.24630v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24630v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Evania Cheng</name>
-    </author>
-    <author>
-      <name>Daniela Ushizima</name>
-    </author>
-    <summary type="text">Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims. Such hallucinations are especially problematic in geospatial analysis, where unsupported interpretations can affect environmental monitoring, urban planning, disaster response, and resource management. Visual Retrieval Augmented Generation (Visual RAG) improves grounding by retrieving relevant reference images, but retrieval is typically performed once, with no check of whether the retrieved evidence actually supports the generated claims. To address this limitation, we propose Agentic Visual RAG, a software framework that retrieves similar reference images, conditions a VLM's geospatial interpretation on the class labels of those neighbors, and verifies the remaining claims against the query image and the retrieved evidence in an iterative verify and revise loop. The loop identifies insufficient or contradictory statements and gathers additional evidence when uncertainty remains. This workflow mirrors how geospatial analysts compare reference imagery, weigh alternative interpretations, and revise conclusions as new evidence becomes available. We evaluate the framework on the UC Merced Land Use Dataset with four vision language backbones (LLaVA-v1.6-Mistral-7B, Qwen3-VL-2B, Qwen3-VL-8B, Qwen3-VL-8B-Thinking), comparing it with direct VLM inference and an agentic ablation without image retrieval in terms of task accuracy, hallucination ratio, and retrieval effectiveness. This work contributes to reliable, transparent, and evidence grounded AI systems for geospatial characterization and broader scientific image analysis.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;ITR;VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization</title>
-    <link href="http://arxiv.org/abs/2612.24413v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24413v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Weidong Huang</name>
-    </author>
-    <author>
-      <name>Zhou Yang</name>
-    </author>
-    <author>
-      <name>Pu Wang</name>
-    </author>
-    <author>
-      <name>Sheng Nie</name>
-    </author>
-    <author>
-      <name>Xiaohuan Xi</name>
-    </author>
-    <author>
-      <name>Zijia Wang</name>
-    </author>
-    <author>
-      <name>Cheng Wang</name>
-    </author>
-    <summary type="text">UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation Satellite System (GNSS)-denied environments. However, disparities in imaging scale and field of view induce shifts in local spatial structures and frequency statistics, while UAV heading variations alter the spatial organization of visual features, degrading cross-view matching accuracy. Moreover, conventional task-specific models often require extensive annotated data and prolonged training. To address these challenges, this paper proposes the Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network (SSP-DINO-Net). A remote-sensing-pretrained DINOv3 backbone is employed, with parameter updates restricted to its final two Transformer blocks. A Zero-Init Spatial-Spectral Adapter (ZSSA) refines patch-level representations through local spatial interactions and frequency modulation, with zero-initialized residual scaling limiting perturbations to pretrained features during initial adaptation. A Polar-Frequency Aggregator (PFA) organizes local features in radial-angular coordinates and extracts angular Fourier magnitude responses to improve descriptor stability under heading variations. Experiments on UAV-VisLoc and SUES-200 demonstrate that SSP-DINO-Net outperforms most representative state-of-the-art methods across diverse cross-view imaging conditions. Further evaluations demonstrate high retrieval accuracy under limited training samples and reduced training budgets, highlighting its data efficiency and training effectiveness.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 11 pages, 9 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>

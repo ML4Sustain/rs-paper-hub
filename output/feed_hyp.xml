@@ -4,12 +4,68 @@
   <id>https://rspaper.top/output/feed_hyp.xml</id>
   <link href="https://rspaper.top/output/feed_hyp.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-21T06:44:09Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 5 entries</subtitle>
+  <updated>2026-12-22T04:34:55Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 4 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>A Critical Review of Quantum Machine Learning for Remote Sensing: Where Quantum Components Fit and What the Evidence Shows</title>
+    <link href="http://arxiv.org/abs/2612.32658v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32658v1</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <author>
+      <name>Md Aminur Hossain</name>
+    </author>
+    <author>
+      <name>Rajeev Ranjan Dwivedi</name>
+    </author>
+    <author>
+      <name>Vinod K. Kurmi</name>
+    </author>
+    <author>
+      <name>Sanjay K. Singh</name>
+    </author>
+    <author>
+      <name>Biplab Banerjee</name>
+    </author>
+    <summary type="text">In remote sensing and Earth observation (EO), classical feature extraction and dimensionality reduction make it difficult to isolate the contribution of quantum machine learning (QML). We review 101 studies available through November 2026 and identify six families of quantum-executable methods. We classify each study by design philosophy, data encoding, architectural placement, EO task, sensor modality, and execution environment. Of the 83 studies assessed in full text, 41 compare a quantum component with a classical replacement at the same position and on the same inputs. Among these comparisons, 19 favour the quantum or hybrid model, two favour the classical model, 12 show comparable results, and eight yield mixed results. None establishes quantum advantage under matched information and resource budgets. Of the 17 studies reporting task results from physical devices, we assessed 13 in full text and four from abstracts alone. Quantum annealers account for 10 of these studies. At 1,000 shots per evaluation and 10,000 shots per second, the estimated device time for one forward pass over a Sentinel-2 tile is about 50 minutes on a compressed feature grid and 140 days for a per-pixel circuit. Among the 14 multisource studies, only one documents direct fusion by a quantum circuit, combining two bands from a single sensor. Under our definition, none documents direct quantum fusion across sensors. We propose a radar-optical flood-mapping benchmark to test whether a quantum circuit improves cross-sensor fusion when a classical operator receives the same features and both are evaluated on geographically held-out events.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 50 pages&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Survey&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models</title>
+    <link href="http://arxiv.org/abs/2612.32332v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.32332v1</id>
+    <published>2026-12-19T00:00:00Z</published>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <author>
+      <name>Giuseppe Guarino</name>
+    </author>
+    <author>
+      <name>Cássio F. Dantas</name>
+    </author>
+    <author>
+      <name>Roberto Interdonato</name>
+    </author>
+    <author>
+      <name>Raffaele Gaetano</name>
+    </author>
+    <author>
+      <name>Matteo Ciotola</name>
+    </author>
+    <author>
+      <name>Dino Ienco</name>
+    </author>
+    <summary type="text">Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to 32 times coarser than the input, and recover the input resolution by interpolation, so that class boundaries are placed at the token scale rather than at the pixel scale. To address this, we propose IGLOO, a lightweight image-guided segmentation head that follows a simple division of labour: what is in a region is read from the encoder tokens, where its boundaries lie is read from the pixels. Specifically, a thin convolutional branch extracts multi-scale detail from all spectral bands of the input, including those the encoder never saw during pre-training. A gated decoder then fuses the projected encoder features with this detail at every scale down to the input resolution, where every pixel is classified without interpolating logits. Extensive experiments on seven multispectral datasets with five GFMs that differ in pre-training strategy, input bands and patch size demonstrate that IGLOO achieves, on average, the best mIoU and boundary IoU with every GFM, outperforming both feature-only and image-aware heads, with 34x fewer parameters than the standard UPerNet head. The code is available at https://github.com/giu-guarino/IGLOO.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/giu-guarino/IGLOO"&gt;https://github.com/giu-guarino/IGLOO&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
   <entry>
     <title>ODADi: Online Detection and Attribution of Forest Disturbances</title>
     <link href="http://arxiv.org/abs/2612.29827v1" rel="alternate" type="text/html" />
@@ -82,102 +138,6 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Artificial Intelligence" />
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models</title>
-    <link href="http://arxiv.org/abs/2612.24482v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24482v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Filip Wolf</name>
-    </author>
-    <author>
-      <name>Blaž Rolih</name>
-    </author>
-    <author>
-      <name>Luka Čehovin Zajc</name>
-    </author>
-    <summary type="text">Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone features. While often effective, this design inherits assumptions from classical segmentation pipelines, namely that the extracted features are already well-suited to the downstream task. In this work, we show that this is not always the case across diverse Earth observation semantic segmentation tasks. We therefore revisit the downstream adaptation stage of foundation models for Earth observation segmentation and investigate whether such heavy decoder architectures are necessary. We propose a lightweight adaptation framework that augments the backbone with a detail-oriented input encoding module and an efficient segmentation head that integrates these features with pretrained foundation model representations. Compared with commonly used decoder-based approaches, the proposed design requires significantly fewer additional parameters while maintaining strong computational efficiency. Extensive experiments across seven optical and multispectral Earth observation segmentation datasets and multiple backbone architectures show that the proposed approach consistently outperforms standard UPerNet-based fine-tuning while requiring substantially less memory and compute. These results suggest that effective adaptation of foundation models for Earth observation should prioritize efficient feature upsampling and detail-oriented input encoding over increasingly complex decoder architectures. Code: https://github.com/wolfilip/FMRefineSeg.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/wolfilip/FMRefineSeg"&gt;https://github.com/wolfilip/FMRefineSeg&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning</title>
-    <link href="http://arxiv.org/abs/2612.24001v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.24001v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Kan Wei</name>
-    </author>
-    <author>
-      <name>Hengyu Lin</name>
-    </author>
-    <author>
-      <name>Xukun Zhu</name>
-    </author>
-    <author>
-      <name>Jiahui Cui</name>
-    </author>
-    <author>
-      <name>Yanru Wang</name>
-    </author>
-    <author>
-      <name>Lang Sun</name>
-    </author>
-    <author>
-      <name>Luxiao Xu</name>
-    </author>
-    <author>
-      <name>Zhan Chen</name>
-    </author>
-    <author>
-      <name>Min He</name>
-    </author>
-    <author>
-      <name>Yinglu Liu</name>
-    </author>
-    <author>
-      <name>Haoran Zhou</name>
-    </author>
-    <author>
-      <name>Lei Wang</name>
-    </author>
-    <author>
-      <name>Xinyu Zhao</name>
-    </author>
-    <author>
-      <name>Jing Yao</name>
-    </author>
-    <summary type="text">Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefit reasoning. We evaluate 13 general-purpose and remote-sensing VLMs, revealing substantial limitations in quantitative assessment, grounding, energy reasoning, and structured instruction following. Instruction fine-tuning on HelioBench raises Qwen3.5-9B from 23.0% to 50.7% average accuracy and produces more balanced accuracy across PV categories. The task-dependent gains from multispectral fine-tuning highlight the value of HelioBench in making explicit how modern VLMs can better exploit spectral evidence for PV understanding.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders</title>
-    <link href="http://arxiv.org/abs/2612.23633v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.23633v1</id>
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Pranav Asthana</name>
-    </author>
-    <author>
-      <name>Elizabeth Mary Hou</name>
-    </author>
-    <author>
-      <name>Matthias Zwicker</name>
-    </author>
-    <summary type="text">High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods typically operate at small, fixed upsampling ratios. Consequently, they offer limited scale flexibility and do not yield sharp images that align with human preferences. We present TerraZoom-RAE, a generative framework for high-fidelity super-resolution (SR) of Sentinel-2 imagery with continuous scale control. Given a low-resolution Sentinel-2 RGB image, our method generates high-resolution imagery at smoothly variable SR factors up to 29.5$\times$. Our approach trains a flow-matching model in the representation space of DINOv2, leveraging its strong pre-trained visual prior for large-factor image SR. We condition our model on physical ground scale and train with augmented data for continuous scale control. We evaluate on functional map of the world (fMoW-Sentinel), WorldStrat and GeoSR-Bench; at large and moderate factor SR, we outperform prior approaches on perceptual, semantic and distributional quality metrics, with FID 10.7 on 25-29.5$\times$ SR, compared to 35.4 for the next best method.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://terrazoom-rae.github.io/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>
