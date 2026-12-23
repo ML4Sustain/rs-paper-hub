@@ -8966,5 +8966,24 @@
     "_added_date": "2026-12-21",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-22",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.36568v1",
+    "Abstract": "Recent multimodal large language models (MLLMs) have achieved remarkable progress in the general domain, motivating their adaptation to Earth observation (EO). However, real-world EO missions often require comprehensive capabilities across diverse tasks. Retraining a unified EO MLLM is computationally expensive and difficult to scale, while maintaining multiple specialized models increases storage, memory, maintenance, and deployment costs. In this context, model merging offers a promising alternative by integrating multiple specialized models into a single model without retraining from scratch. Despite rapid progress in natural language processing and computer vision, the effectiveness of model merging for EO MLLMs remains largely unexplored. In this work, we present the first systematic study of model merging for EO MLLMs in the parameter-efficient setting. We construct a new benchmark consisting of 12 EO image-language understanding datasets organized into two groups: a Resolution Set (EO-Res) covering six spatial resolutions from 30 m to 0.01 m, and a Modality Set (EO-Mod) covering six data modalities, including optical imagery, synthetic aperture radar (SAR) imagery, infrared imagery, OpenStreetMap maps, normalized digital surface model (nDSM), and street-view imagery. For each base MLLM, we independently fine-tune 12 LoRA adapters and conduct a systematic evaluation of representative merging techniques across three spaces: Full, KnOTS, and Core. Across different backbones, our findings indicate that while EO model merging is achievable, it proves substantially more challenging than its general-domain counterpart. Overall, this work provides the first benchmark and empirical study of model merging for EO MLLMs, offering practical insights into when and how unified EO model deployment through merging can succeed.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{li2026can,\n  title={Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing},\n  author={Qingyu Li and Lichao Mou},\n  journal={arXiv preprint arXiv:2612.36568v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.36568v1}\n}",
+    "Authors": "Qingyu Li, Lichao Mou",
+    "_added_date": "2026-12-23",
+    "Category": "Dataset",
+    "_tasks": "3D"
   }
 ]
