@@ -4,12 +4,111 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-23T06:49:24Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 31 entries</subtitle>
+  <updated>2026-12-24T03:52:03Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 26 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing</title>
+    <link href="http://arxiv.org/abs/2612.38717v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.38717v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Zitong Wang</name>
+    </author>
+    <author>
+      <name>Jiahui Li</name>
+    </author>
+    <author>
+      <name>Xiulai Li</name>
+    </author>
+    <author>
+      <name>Chengchao Wang</name>
+    </author>
+    <summary type="text">Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student's scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IAIC 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps</title>
+    <link href="http://arxiv.org/abs/2612.38404v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.38404v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Zhiyun Deng</name>
+    </author>
+    <author>
+      <name>Shuo Xing</name>
+    </author>
+    <author>
+      <name>Austin Case</name>
+    </author>
+    <author>
+      <name>Sichang Su</name>
+    </author>
+    <author>
+      <name>Zeping Liu</name>
+    </author>
+    <author>
+      <name>Qian Cao</name>
+    </author>
+    <author>
+      <name>Yutian Pang</name>
+    </author>
+    <author>
+      <name>John-Paul Clarke</name>
+    </author>
+    <author>
+      <name>Zhengzhong Tu</name>
+    </author>
+    <author>
+      <name>Gengchen Mai</name>
+    </author>
+    <author>
+      <name>Luis Sentis</name>
+    </author>
+    <summary type="text">Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Robotics" />
+  </entry>
+  <entry>
+    <title>PUCS MinHash: Product-Union Consistent Sampling for Product Jaccard Similarity Estimation</title>
+    <link href="http://arxiv.org/abs/2612.38366v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.38366v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Raja Sunkara</name>
+    </author>
+    <author>
+      <name>Alima Subedi</name>
+    </author>
+    <author>
+      <name>Sankalpa Pokharel</name>
+    </author>
+    <author>
+      <name>Sai Yashwanth Rohith Sathinapalli</name>
+    </author>
+    <author>
+      <name>Oluwadamilola Durowoju</name>
+    </author>
+    <author>
+      <name>Satish Puri</name>
+    </author>
+    <summary type="text">Jaccard similarity underpins large-scale similarity search, and MinHash is its canonical locality-sensitive hashing (LSH) family. For real-valued vectors, existing MinHash methods target the weighted Jaccard similarity ($J_{wt}$), which uses element-wise minimum and maximum. We study a different measure, the Product Jaccard index ($J_{prod}$), which replaces the minimum with a product and the maximum with a probabilistic sum. $J_{prod}$ arises wherever fractional values behave as independent occurrence probabilities: it is the ratio of the expected intersection to the expected union of independently sampled realizations, the expected overlap of rasterized shapes placed at random within grid cells, and the coefficient underlying the soft Jaccard objective used in image segmentation. Yet no MinHash scheme estimates $J_{prod}$: standard weighted MinHash converges to $J_{wt}$, not $J_{prod}$. We introduce Product-Union Consistent Sampling (PUCS), the first MinHash-style sketch for $J_{prod}$. PUCS models each vector element as an independent Poisson race whose arrivals are thinned by the element's magnitude, so that two objects collide exactly when their earliest retained arrival coincides. We prove that PUCS satisfies the exact collision identity $\Pr[h(A)=h(B)] = J_{prod}(A,B)$ for all distinct $A, B \in [0,1]^d$, while identical inputs always collide. PUCS recovers classical MinHash on binary inputs, and we show that $1 - J_{prod}$ satisfies the triangle inequality. Across geospatial polygon vectors and cheminformatics fingerprints, PUCS yields low-error estimates of $J_{prod}$. For geospatial vectors, it attains a target accuracy at shorter signature lengths than existing weighted MinHash baselines. Integrated into a filter-and-refine LSH system, PUCS enables accurate, scalable approximate nearest-neighbor search, with higher recall than FAISS-LSH on shape-similarity queries.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.DS" />
+    <category term="cs.DB; Information Retrieval; Machine Learning" />
+  </entry>
   <entry>
     <title>Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing</title>
     <link href="http://arxiv.org/abs/2612.36568v1" rel="alternate" type="text/html" />
@@ -134,6 +233,26 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/virdx/mcdino"&gt;https://github.com/virdx/mcdino&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics</title>
+    <link href="http://arxiv.org/abs/2612.37910v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.37910v1</id>
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <author>
+      <name>Giorgio Panichi</name>
+    </author>
+    <author>
+      <name>Francesco Monzani</name>
+    </author>
+    <author>
+      <name>Enrico Prati</name>
+    </author>
+    <summary type="text">Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="quant-ph" />
   </entry>
   <entry>
     <title>FGSC-RSCIR: Fine-Grained Semantic Composition for Remote Sensing Composed Image Retrieval</title>
@@ -569,284 +688,5 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT)2026&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="eess.SY" />
-  </entry>
-  <entry>
-    <title>TerriFi: Territory Fields of the Earth</title>
-    <link href="http://arxiv.org/abs/2612.27792v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.27792v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Maan Qraitem</name>
-    </author>
-    <author>
-      <name>Brian Wei</name>
-    </author>
-    <author>
-      <name>Daniel Cher</name>
-    </author>
-    <author>
-      <name>Eric Xing</name>
-    </author>
-    <author>
-      <name>Isaac Corley</name>
-    </author>
-    <author>
-      <name>Nathan Jacobs</name>
-    </author>
-    <summary type="text">Location encoders map geographic coordinates to representations summarizing local semantic information. However, most use a single network to represent a huge, constantly changing Earth. Fitting this into one model is difficult, and updating it as new data arrives is costly. Moreover, these models represent the Earth through scale-ambiguous points, whereas people understand geography through various regions, from cities to biomes. Building on this intuition, we propose TerriFi, which partitions the Earth into semantically coherent territories that can be fitted and updated independently, mirroring how geospatial data is natively stored. Each territory is represented by a compact local code that a shared decoder maps to a full embedding. This structure enables efficient, localized updates, as fitting to new imagery only requires updating the territories the new data covers, while additional modalities can be incorporated as independent layers. TerriFi also natively represents the Earth as a collection of regions instead of scale-ambiguous points, giving a native way to answer region and polygon queries: any area is a composition of the lightweight territories it overlaps with no expensive point sampling. Despite being one-third the size of the strongest published location encoder, TerriFi outperforms it on point and regional benchmarks. Compared with an implicit encoder trained on the same data, TerriFi is more accurate and faster, while supporting local updates and additional modalities without degrading performance.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project Page: https://mvrl.github.io/Terrifi/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>HierGeo: Place-Aware Image-Text Retrieval for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.29418v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29418v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Shubham Patle</name>
-    </author>
-    <author>
-      <name>Muhammad Zaigham Zaheer</name>
-    </author>
-    <author>
-      <name>Salman Khan</name>
-    </author>
-    <summary type="text">Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Project page: https://mbzuai-oryx.github.io/HierGeo/&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS;ITR&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Ultracold atom accelerometer in the Raman double diffraction regime in microgravity</title>
-    <link href="http://arxiv.org/abs/2612.29018v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29018v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Romain Calviac</name>
-    </author>
-    <author>
-      <name>Matteo Marchesini</name>
-    </author>
-    <author>
-      <name>Iratxe Beitia Fernandez</name>
-    </author>
-    <author>
-      <name>Ali Mouttaki</name>
-    </author>
-    <author>
-      <name>Julien Le Mener</name>
-    </author>
-    <author>
-      <name>Clément Metayer</name>
-    </author>
-    <author>
-      <name>Baptiste Battelier</name>
-    </author>
-    <summary type="text">Ultracold atom accelerometers are considered as promising sensors for the next generation of space missions from Earth observation to fundamental physics. Here, we performed an atom accelerometer in microgravity using a Bose Einstein condensate of Rubidium atoms. We led a statistical study of the atom interferometer in the double diffraction regime by repeating a thousand times the experimental sequence, and demonstrated an acceleration sensitivity of $3.9 \pm 0.2 \times 10^{-7}\,m/s^{2}$ per shot, for a total interrogation time $2T= 200\,ms$. We developed a model to evaluate the contrast loss due to parasitic transitions and the instability of the ultracold atom source, which is validated by the experimental data.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 9 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="physics.atom-ph" />
-    <category term="quant-ph" />
-  </entry>
-  <entry>
-    <title>Faster, lighter, better: compressed earth observation foundation models</title>
-    <link href="http://arxiv.org/abs/2612.28965v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28965v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Mengting Ai</name>
-    </author>
-    <author>
-      <name>Alice L. Fan</name>
-    </author>
-    <author>
-      <name>Xinrui He</name>
-    </author>
-    <author>
-      <name>Xinyu He</name>
-    </author>
-    <author>
-      <name>Sirui Chen</name>
-    </author>
-    <author>
-      <name>Yikun Han</name>
-    </author>
-    <author>
-      <name>Maggie Zarekarizi</name>
-    </author>
-    <author>
-      <name>Kommy Weldemariam</name>
-    </author>
-    <author>
-      <name>Hanghang Tong</name>
-    </author>
-    <author>
-      <name>Jingrui He</name>
-    </author>
-    <summary type="text">Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural importance can change as the pretrained encoder and a newly initialized decoder learn together, while heterogeneous EO data make importance estimates sensitive to the calibration inputs. NewOrder addresses these challenges by combining output-sensitive scoring, progressive pruning, and representative calibration. Across four encoders and four tasks, three-seed evaluation at approximately 50% encoder compression gives the best mean performance among the compared pruning methods in 14 of 16 settings and exceeds the dense mean in 8. Accuracy gains are task-dependent: task averages improve on HLS and DFC2020, remain close on MMEarth, and decrease on Five-Billion-Pixels. Additionally, full efficiency profiling shows up to 1.73x inference speedup, 1.72x training-step speedup, and 33.4% lower peak training memory. These findings suggest that deciding which pretrained structures to retain is an integral part of downstream adaptation, with potential benefits for both predictive performance and computational efficiency. The code can be found at https: //github.com/famous-blue-raincoat/Efficient_EOFM.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Towards a Universal Optical Foundation Model for Earth Observation</title>
-    <link href="http://arxiv.org/abs/2612.28858v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28858v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Xuyang Li</name>
-    </author>
-    <author>
-      <name>Danfeng Hong</name>
-    </author>
-    <author>
-      <name>Chenyu Li</name>
-    </author>
-    <author>
-      <name>Jocelyn Chanussot</name>
-    </author>
-    <summary type="text">Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typically requires channel dropping, input-layer reinitialization, or separate model variants. To address this interface-level bottleneck, we propose Any-Optical-Model (AOM), a unified foundation model designed for joint spectral--scale compatibility. \rev{AOM introduces a spectrum-independent tokenizer that applies shared single-band patch projection with explicit band-identity encoding, enabling a single backbone to accept arbitrary band subsets without architectural modification. To support varying resolutions and compute budgets, AOM employs multi-scale adaptive patch embedding to adapt a bank of pretrained patch kernels to target patch sizes via pseudoinverse kernel resizing.} During pretraining, AOM couples channel-wise masked reconstruction with in-batch cross-scale semantic alignment to preserve band-sensitive local structure while stabilizing global semantics across token granularities. Extensive experiments across 13 multi-sensor segmentation and classification benchmarks under partial fine-tuning, linear probing, and full fine-tuning show that AOM ranks first on 11 tasks, including gains of +4.53 mIoU overall on Geo-Bench and +10.9 mIoU on cross-sensor SPARCS segmentation, while maintaining consistent robustness under missing bands and varying patch sizes.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE TIP&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Street to Earth: Image Geo-localization with Earth Embedding Fields</title>
-    <link href="http://arxiv.org/abs/2612.28734v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28734v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Zichao Zeng</name>
-    </author>
-    <author>
-      <name>Junyuan Liu</name>
-    </author>
-    <author>
-      <name>Xinglei Wang</name>
-    </author>
-    <author>
-      <name>Yitai Cheng</name>
-    </author>
-    <author>
-      <name>Konstantin Klemmer</name>
-    </author>
-    <author>
-      <name>Tao Cheng</name>
-    </author>
-    <author>
-      <name>James Haworth</name>
-    </author>
-    <author>
-      <name>Jan Boehm</name>
-    </author>
-    <summary type="text">Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent Earth observation foundation models offer a simpler reference source: broadly available satellite observations are transformed into location-indexed, compact, precomputed embedding fields which are easy to update and rich in natural and built-environment semantics. We formulate Street-view to Earth-embedding Geo-Localization (S2EGL), a task setting that localizes street-view images against dense Earth embedding fields. To support systematic evaluation, we align multi-city street-view data with several Earth embedding sources and design approaches for both labeled-gallery retrieval and dense city-scale search. We further benchmark combinations of visual foundation models and Earth embeddings under a unified cross-representation alignment framework. As a lightweight spatial baseline for this setting, we introduce Spatial Earth-Embedding Kernel (SEEK), which aggregates center and neighboring Earth embeddings with shared kernel weights to address local spatial mismatch. Within-city experiments across multiple visual encoders and Earth embedding models establish S2EGL baselines and show consistent retrieval gains from local Earth embedding structure. Compared with higher-dimensional reference descriptors, low-dimensional Earth descriptors reduce storage by up to 132 times and speed up exact search by up to 66 times.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; GeoLoc&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>IIT Patna at "ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026"</title>
-    <link href="http://arxiv.org/abs/2612.28273v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.28273v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Soumyajyoti Mohanta</name>
-    </author>
-    <author>
-      <name>Sasmit Shashwat</name>
-    </author>
-    <author>
-      <name>Shresth Kasyap</name>
-    </author>
-    <author>
-      <name>Ayush Bansal</name>
-    </author>
-    <author>
-      <name>Tejas Tanmay Singh</name>
-    </author>
-    <author>
-      <name>Abhay V. Hegde</name>
-    </author>
-    <author>
-      <name>Saba Akram</name>
-    </author>
-    <author>
-      <name>Kumari Priya</name>
-    </author>
-    <author>
-      <name>Utsav Kumar Nareti</name>
-    </author>
-    <author>
-      <name>Bibek Das</name>
-    </author>
-    <author>
-      <name>Chandranath Adak</name>
-    </author>
-    <summary type="text">The competition "Beyond Visible Spectrum: AI for Agriculture 2026" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution frameworks, two for Task 1 and one for Task 2. Task 1, "Automated Multimodal Crop Disease Diagnosis from Multimodal Remote Sensing Imagery," involved crop disease recognition from co-registered RGB, multispectral, and hyperspectral UAV imagery. Two of our submitted solutions, represented by the teams 21XA Soumyajyoti Mohanta and IITP_CV_1, achieved 1st and 3rd positions, respectively, on the final Task 1 leaderboard. These solutions explored complementary strategies, including temperature-calibrated multimodal ensemble fusion with physical modeling and optimal transport, and multimodal deep representation learning with hard-voting ensembles. Task 2, "Boosting Automatic Crop Diseases Classification Using Sentinel Satellite Data and Self-Supervised Learning," addressed crop disease classification from multispectral Sentinel satellite imagery. Our third solution, submitted by IITP CV TEAM 9, employed a hierarchical classification framework based on a pretrained Swin Transformer, combining a parent classifier with specialized child classifiers to address fine-grained class confusion, and achieved 10th position on the final Task 2 leaderboard. This report provides a concise overview of the three approaches, their underlying methodologies, and their competition results, highlighting the effectiveness of multimodal fusion, spectral representation learning, ensemble methods, and hierarchical classification for agricultural disease recognition.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution</title>
-    <link href="http://arxiv.org/abs/2612.27968v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.27968v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Yunan Liu</name>
-    </author>
-    <author>
-      <name>Yueming Hu</name>
-    </author>
-    <author>
-      <name>Man Wu</name>
-    </author>
-    <author>
-      <name>Chen Li</name>
-    </author>
-    <author>
-      <name>Hao Yang</name>
-    </author>
-    <author>
-      <name>Lu Wang</name>
-    </author>
-    <summary type="text">Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the interpolated input provides little guidance about where individual edges should fall. We propose high-frequency prior-guided latent diffusion (HFPLD), which uses one learned detail prior to guide both latent generation and image reconstruction. A neural operator first predicts an image on the target grid from the low-resolution observation, and a lightweight adapter encodes this prediction to condition four reverse diffusion steps. The reconstruction branch receives the same prior on the input grid and combines its features with the decoded latent at the requested scale. Trained on AID and applied directly to DOTA and DIOR, HFPLD achieves the lowest learned perceptual image patch similarity (LPIPS) in all 24 dataset and scale combinations and the lowest Fréchet inception distance (FID) in 20 among the continuous methods evaluated. At eightfold magnification on AID, it reduces FID from 69.08 to 52.25 and LPIPS from 0.408 to 0.359 relative to the latent diffusion baseline LDCSR.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SR&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>geossm: A Python Package for Multivariate Spatio-Temporal Process Modelling</title>
-    <link href="http://arxiv.org/abs/2612.29670v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29670v1</id>
-    <published>2026-12-17T00:00:00Z</published>
-    <updated>2026-12-17T00:00:00Z</updated>
-    <author>
-      <name>Jacopo Rodeschini</name>
-    </author>
-    <author>
-      <name>Lorenzo Tedesco</name>
-    </author>
-    <author>
-      <name>Philipp Otto</name>
-    </author>
-    <summary type="text">Modelling modern spatio-temporal data, such as remote-sensing observations, requires a scalable computational framework that can accommodate complex dependence structures. We develop geossm, a Python package implementing a low-rank Gaussian state-space model (LR-SSM) for multivariate spatio-temporal processes. The package embeds the Stochastic Partial Differential Equation (SPDE) approach in a state-space framework to approximate spatial dependence on a coarse triangulation of the spatial domain, yielding a scalable Kalman filter while preserving the model's physical interpretation. Parameters are estimated by maximum likelihood using the expectation--maximisation (EM) algorithm. The package relies on JAX for numerical computation, automatic differentiation and just-in-time (JIT) compilation, so the same code runs on CPU, GPU or TPU backends. Estimation, goodness of fit and dynamic kriging are demonstrated in two case studies on ground-level air quality in Italy: a univariate $\mathrm{PM}_{10}$ model and a bivariate $\mathrm{PM}_{10}$--$\mathrm{PM}_{2.5}$ model.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="stat.CO" />
-    <category term="stat.ME" />
   </entry>
 </feed>

@@ -31861,5 +31861,24 @@
     "_added_date": "2026-12-23",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "Robotics",
+    "Date": "2026-12-23",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.38404v1",
+    "Abstract": "Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.",
+    "code": "",
+    "Publication": "ICLR 2027",
+    "BibTex": "@article{deng2026uavmapvqa,\n  title={UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps},\n  author={Zhiyun Deng and Shuo Xing and Austin Case and Sichang Su and Zeping Liu and Qian Cao and Yutian Pang and John-Paul Clarke and Zhengzhong Tu and Gengchen Mai and Luis Sentis},\n  journal={arXiv preprint arXiv:2612.38404v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.38404v1}\n}",
+    "Authors": "Zhiyun Deng, Shuo Xing, Austin Case, Sichang Su, Zeping Liu, Qian Cao, Yutian Pang, John-Paul Clarke, Zhengzhong Tu, Gengchen Mai, Luis Sentis",
+    "_added_date": "2026-12-24",
+    "Category": "Method",
+    "_tasks": "VG"
   }
 ]
