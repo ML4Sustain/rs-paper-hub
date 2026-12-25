@@ -4,12 +4,189 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-24T06:58:25Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 28 entries</subtitle>
+  <updated>2026-12-25T03:37:27Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 32 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module</title>
+    <link href="http://arxiv.org/abs/2612.40572v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40572v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Trong-An Bui</name>
+    </author>
+    <author>
+      <name>Wei-Ming Chen</name>
+    </author>
+    <author>
+      <name>Shu-Hung Chou</name>
+    </author>
+    <author>
+      <name>Fang-Hao Hsu</name>
+    </author>
+    <author>
+      <name>Tien-Yu Chang</name>
+    </author>
+    <author>
+      <name>Hsin-Piao Lin</name>
+    </author>
+    <author>
+      <name>Yang-Lang Chang</name>
+    </author>
+    <author>
+      <name>Shih-Hsuan Yang</name>
+    </author>
+    <summary type="text">Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 7 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.AR" />
+    <category term="Computer Vision; Image and Video Processing" />
+  </entry>
+  <entry>
+    <title>Pix2Plan: A Set Prediction Approach for End-to-End Wireframe Parsing using Two-Level Polygon-Junction Matching</title>
+    <link href="http://arxiv.org/abs/2612.40542v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40542v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Yeshwanth Kumar Adimoolam</name>
+    </author>
+    <author>
+      <name>Charalambos Poullis</name>
+    </author>
+    <author>
+      <name>Melinos Averkiou</name>
+    </author>
+    <summary type="text">Extracting accurate wireframes of built environments from remotely sensed data is essential for several tasks, such as urban reconstruction, mapping, indoor floorplan extraction, and building roof extraction. Despite significant progress in the area, extracting accurate tight-layout wireframes from remotely sensed data remains an open problem. In this paper, we introduce Pix2Plan, a single-stage end-to-end set prediction transformer for wireframe parsing using two-level polygon queries and junction matching. Pix2Plan employs a DETR-style encoder-decoder transformer to predict a set of two-level polygon queries and a global set of junction vertices. The polygon vertex proposals are matched to the predicted junctions in the scene to obtain a wireframe as a planar graph. Thus, Pix2Plan can retrieve the building roof / indoor room polygons in the wireframe in a tight layout. Evaluation on several challenging planar graph datasets demonstrates that Pix2Plan achieves the best roof IoU and corner and angle F1 scores for building roof wireframe extraction, while remaining competitive with existing single-stage methods for indoor floorplan extraction. Source code is available at https://github.com/yeshwanth95/Pix2Plan.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/yeshwanth95/Pix2Plan"&gt;https://github.com/yeshwanth95/Pix2Plan&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; WACV 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</title>
+    <link href="http://arxiv.org/abs/2612.40468v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40468v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Yuzhe Sun</name>
+    </author>
+    <author>
+      <name>Zhe Dong</name>
+    </author>
+    <author>
+      <name>Haochen Jiang</name>
+    </author>
+    <author>
+      <name>Yuchen Ma</name>
+    </author>
+    <author>
+      <name>Tianzhu Liu</name>
+    </author>
+    <author>
+      <name>Yanfeng Gu</name>
+    </author>
+    <summary type="text">Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 pages, 6 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection</title>
+    <link href="http://arxiv.org/abs/2612.40454v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40454v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Haoran Wang</name>
+    </author>
+    <author>
+      <name>Xu Yang</name>
+    </author>
+    <author>
+      <name>Jing Yao</name>
+    </author>
+    <author>
+      <name>Yang Zhang</name>
+    </author>
+    <author>
+      <name>Zhengchao Chen</name>
+    </author>
+    <summary type="text">Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of &lt;change&gt; tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled queries confirm each mask matches its category.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era</title>
+    <link href="http://arxiv.org/abs/2612.40364v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40364v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Pengyu Dai</name>
+    </author>
+    <author>
+      <name>Hongruixuan Chen</name>
+    </author>
+    <author>
+      <name>Jian Song</name>
+    </author>
+    <author>
+      <name>Clifford Broni-Bediako</name>
+    </author>
+    <author>
+      <name>Hao Zheng</name>
+    </author>
+    <author>
+      <name>Weihao Xuan</name>
+    </author>
+    <author>
+      <name>Yuzeng Chen</name>
+    </author>
+    <author>
+      <name>Junshi Xia</name>
+    </author>
+    <author>
+      <name>Naoto Yokoya</name>
+    </author>
+    <summary type="text">Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys</title>
+    <link href="http://arxiv.org/abs/2612.40122v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40122v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Lauren E. Gillespie</name>
+    </author>
+    <author>
+      <name>Elena Sierra</name>
+    </author>
+    <author>
+      <name>Kevin Valencia</name>
+    </author>
+    <author>
+      <name>Sherrie Wang</name>
+    </author>
+    <author>
+      <name>Sara Beery</name>
+    </author>
+    <summary type="text">Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Machine Learning" />
+    <category term="Artificial Intelligence" />
+  </entry>
   <entry>
     <title>DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing</title>
     <link href="http://arxiv.org/abs/2612.38717v1" rel="alternate" type="text/html" />
@@ -147,6 +324,29 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Machine Learning (Statistics)" />
     <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning</title>
+    <link href="http://arxiv.org/abs/2612.39907v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.39907v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Mohamed Atef Abouelhadid</name>
+    </author>
+    <author>
+      <name>Muhammad Akhtar Munir</name>
+    </author>
+    <author>
+      <name>Fahad Shahbaz Khan</name>
+    </author>
+    <author>
+      <name>Salman Khan</name>
+    </author>
+    <summary type="text">Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Artificial Intelligence" />
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <title>Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing</title>
@@ -652,80 +852,5 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
     <category term="Image and Video Processing" />
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ODADi: Online Detection and Attribution of Forest Disturbances</title>
-    <link href="http://arxiv.org/abs/2612.29827v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.29827v1</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author>
-      <name>Yohann Perron</name>
-    </author>
-    <author>
-      <name>Damien Robert</name>
-    </author>
-    <author>
-      <name>Jonas Viehweger</name>
-    </author>
-    <author>
-      <name>Manuela Hirschmugl</name>
-    </author>
-    <author>
-      <name>Loic Landrieu</name>
-    </author>
-    <author>
-      <name>Jan Dirk Wegner</name>
-    </author>
-    <summary type="text">Rapidly detecting forest disturbances and identifying their causes is essential for timely and appropriate intervention. However, the scarcity of expert annotations limits the development and evaluation of models capable of performing both tasks. We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitoring 3777 sites across Europe for six disturbance classes. This spatio-temporal task also provides a challenging and practical testbed for geospatial foundation models (GFMs), allowing us to assess their pretrained representations through both learned and nonparametric probes. We further propose a simple recurrent monitoring pipeline that processes satellite images as they arrive and issues attributed disturbance alerts. Our best models outperform all tested baselines, detecting disturbances earlier and more accurately than near real-time detectors while also identifying their causes. The data, including exact coordinates, code, and model weights, will be available at https://embed2scale.github.io/odadi</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 31 pages. Project page with code, data and model weights: https://embed2scale.github.io/odadi&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires</title>
-    <link href="http://arxiv.org/abs/2612.31316v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.31316v1</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author>
-      <name>Niklas Christoph Koser</name>
-    </author>
-    <author>
-      <name>Patryk Bartkowiak</name>
-    </author>
-    <author>
-      <name>Helge Wrede</name>
-    </author>
-    <author>
-      <name>Enrico Ronchi</name>
-    </author>
-    <author>
-      <name>Wojtek Pałubicki</name>
-    </author>
-    <author>
-      <name>S{ö}ren Pirk</name>
-    </author>
-    <summary type="text">Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire detection for each pixel and image patch on each forecast day. The daily hazard value combines local ignition risk with contributions from burning neighbors through a wind-oriented kernel that follows a weather forecast of the coming days. On held-out years of the Canadian FireMPC benchmark, our architecture achieves patch-level precision-recall AUCs of 0.659 for different future time steps, which outperform the baseline (0.575). Additionally, we expand the original benchmark dataset with observations from Europe and also show that our model achieves higher accuracy when adding GEFSv12 weather forecast data. FireWatch, as a single model, can provide cumulative fire-risk maps across varying forecast horizons while outperforming all FireMPC metrics. Code and data will be released.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Machine Learning" />
-  </entry>
-  <entry>
-    <title>Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation</title>
-    <link href="http://arxiv.org/abs/2612.30484v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.30484v1</id>
-    <published>2026-12-18T00:00:00Z</published>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <author>
-      <name>Francesco Flammini</name>
-    </author>
-    <author>
-      <name>Hangli Ge</name>
-    </author>
-    <summary type="text">Climate-related extreme weather and environmental hazards increasingly threaten railway infrastructure, yet current monitoring systems struggle to reconcile heterogeneous, asynchronous, and uncertain evidence from mobile and trackside sensors, satellite Earth Observation (EO), and maintenance records. This paper presents a hierarchical Artificial Intelligence of Things (AIoT) digital-twin architecture spanning space-ground sensing and the edge-cloud continuum. Source-specific anomaly detectors operate near the data, while a corridor twin performs quality-aware Dynamic Bayesian Network (DBN) fusion and produces an auditable evidence record. A safety-constrained MAPE-K loop adapts sensing, feature uplink, inference placement, and alert escalation according to posterior risk, uncertainty, and source health. In a controlled generative benchmark with three degradation mechanisms, asynchronous EO, missing observations, and sensor drift, the adaptive twin achieves an area under the precision-recall curve of 0.807, an F1 score of 0.734, and a Brier score of 0.064, versus 0.614, 0.566, and 0.130 for static late fusion. It remains within 0.4\% of an always-high-rate DBN while reducing simulated uplink by 75.4\%; episode recall by critical onset is 93.4\% with a median lead of 10.3 days. These methodological, rather than field-performance, results indicate how interpretable fusion and self-adaptation can support climate-resilient railway safety monitoring.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE Annual Congress on Artificial Intelligence of Things (IEEE AIoT)2026&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="eess.SY" />
   </entry>
 </feed>

@@ -5755,5 +5755,43 @@
     "_added_date": "2026-12-22",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-24",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.40364v1",
+    "Abstract": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{dai2026registrar,\n  title={REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era},\n  author={Pengyu Dai and Hongruixuan Chen and Jian Song and Clifford Broni-Bediako and Hao Zheng and Weihao Xuan and Yuzeng Chen and Junshi Xia and Naoto Yokoya},\n  journal={arXiv preprint arXiv:2612.40364v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.40364v1}\n}",
+    "Authors": "Pengyu Dai, Hongruixuan Chen, Jian Song, Clifford Broni-Bediako, Hao Zheng, Weihao Xuan, Yuzeng Chen, Junshi Xia, Naoto Yokoya",
+    "_added_date": "2026-12-25",
+    "Category": "Method",
+    "_tasks": ""
+  },
+  {
+    "Type": "Artificial Intelligence",
+    "Subtype": "Computer Vision",
+    "Date": "2026-12-23",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.39907v1",
+    "Abstract": "Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an executor grounds tool arguments in observations as they become available. A frozen reviewer compares the plan, selected tool results, and final answer against the question and visual evidence, directing re-execution for action-level errors or replanning for workflow-level failures. We train both roles on 14,538 paired examples reconstructed from OpenEarthAgent trajectories, using step references to keep plans independent of execution-derived values. We also upgrade OpenEarthAgent's perception tools to strengthen visual evidence. Controlled ablations show that review improves answer accuracy by 7.10 points with updated tools, while upgrading the tools adds 10.85 points with all three roles fixed.GeoTENET achieves the highest answer accuracy among compared agents on OpenEarthAgent, DORA, and Earth-Bench, transferring the same planner and executor adapters to both external benchmarks without further training.",
+    "code": "",
+    "Publication": "",
+    "BibTex": "@article{abouelhadid2026geotenet,\n  title={GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning},\n  author={Mohamed Atef Abouelhadid and Muhammad Akhtar Munir and Fahad Shahbaz Khan and Salman Khan},\n  journal={arXiv preprint arXiv:2612.39907v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.39907v1}\n}",
+    "Authors": "Mohamed Atef Abouelhadid, Muhammad Akhtar Munir, Fahad Shahbaz Khan, Salman Khan",
+    "_added_date": "2026-12-25",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]

@@ -7256,5 +7256,24 @@
     "_added_date": "2026-12-24",
     "Category": "Method",
     "_tasks": "VG"
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-24",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.40468v1",
+    "Abstract": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/",
+    "code": "",
+    "Publication": "21 pages, 6 figures",
+    "BibTex": "@article{sun2026maps,\n  title={Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence},\n  author={Yuzhe Sun and Zhe Dong and Haochen Jiang and Yuchen Ma and Tianzhu Liu and Yanfeng Gu},\n  journal={arXiv preprint arXiv:2612.40468v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.40468v1}\n}",
+    "Authors": "Yuzhe Sun, Zhe Dong, Haochen Jiang, Yuchen Ma, Tianzhu Liu, Yanfeng Gu",
+    "_added_date": "2026-12-25",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]
