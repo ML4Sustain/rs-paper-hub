@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-25T03:37:27Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 32 entries</subtitle>
+  <updated>2026-12-25T07:17:31Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 34 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -186,6 +186,87 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Machine Learning" />
     <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models</title>
+    <link href="http://arxiv.org/abs/2612.41252v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.41252v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Georgios Athanasiou</name>
+    </author>
+    <author>
+      <name>Carmen Oliver Huidobro</name>
+    </author>
+    <author>
+      <name>Christian Lange</name>
+    </author>
+    <author>
+      <name>Choukouriyah Arinloye</name>
+    </author>
+    <author>
+      <name>Ioannis Papoutsis</name>
+    </author>
+    <author>
+      <name>Oscar J Pellicier</name>
+    </author>
+    <author>
+      <name>Gustau Camps Valls</name>
+    </author>
+    <author>
+      <name>Nikolaos Ioannis Bountos</name>
+    </author>
+    <author>
+      <name>Shruti Nath</name>
+    </author>
+    <author>
+      <name>Kai Hendrik Cohrs</name>
+    </author>
+    <summary type="text">Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation</title>
+    <link href="http://arxiv.org/abs/2612.40959v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.40959v1</id>
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-24T00:00:00Z</updated>
+    <author>
+      <name>Guanjun Zhou</name>
+    </author>
+    <author>
+      <name>Jienan Lyu</name>
+    </author>
+    <author>
+      <name>Keyang Zhang</name>
+    </author>
+    <author>
+      <name>Yihao Gu</name>
+    </author>
+    <author>
+      <name>Junfei Gou</name>
+    </author>
+    <author>
+      <name>Yiwen Hu</name>
+    </author>
+    <author>
+      <name>Miao Yang</name>
+    </author>
+    <author>
+      <name>Jiyao Zhao</name>
+    </author>
+    <author>
+      <name>Weihuan Zheng</name>
+    </author>
+    <author>
+      <name>Runmin Dong</name>
+    </author>
+    <summary type="text">Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
+    <category term="Computer Vision" />
   </entry>
   <entry>
     <title>DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing</title>
