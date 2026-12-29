@@ -4,12 +4,66 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-29T05:05:13Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 23 entries</subtitle>
+  <updated>2026-12-29T07:51:52Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 25 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation</title>
+    <link href="http://arxiv.org/abs/2612.44499v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44499v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Lulu Shi</name>
+    </author>
+    <author>
+      <name>Yaqi Shang</name>
+    </author>
+    <author>
+      <name>Chunchao Li</name>
+    </author>
+    <author>
+      <name>Xudong Kang</name>
+    </author>
+    <author>
+      <name>Puhong Duan</name>
+    </author>
+    <summary type="text">Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often become available sequentially across different regions, requiring models to jointly acquire new classes, retain historical knowledge, and generalize across regions. This motivates bidirectional cross-domain class-incremental segmentation, where old classes must be recognized in new regions and newly learned classes in earlier regions. To address this challenge, we propose Dual-Timescale Bidirectional Cross-Domain (DTBC), a replay-free framework that couples rapid class acquisition with gradual semantic consolidation. DTBC consists of Bidirectional Semantic Consolidation (BSC), which consolidates short-term predictions in a long-term network under complementary and joint feature masking while preserving historical knowledge, and Progressive Class Differentiation (PCD), which progressively differentiates the unknown representation into new-class queries while protecting historical queries and reducing interference from incomplete annotations. Experiments on the AUGS2BER and KHA2KIP benchmarks demonstrate state-of-the-art performance in bidirectional cross-domain class-incremental segmentation, supporting cross-region class recognition while mitigating catastrophic forgetting.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 14 pages, including 5 pages of supplementary material&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks</title>
+    <link href="http://arxiv.org/abs/2612.44357v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.44357v1</id>
+    <published>2026-12-28T00:00:00Z</published>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author>
+      <name>Wenyu Liang</name>
+    </author>
+    <author>
+      <name>Zesong Fei</name>
+    </author>
+    <author>
+      <name>Xinyi Wang</name>
+    </author>
+    <author>
+      <name>Peng Liu</name>
+    </author>
+    <author>
+      <name>Zhong Zheng</name>
+    </author>
+    <summary type="text">Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a task-driven collaborative inference(TDCI) framework that exploits distributed computing resources across multiple satellites. By exploiting redundancy in intermediate representations, the framework adapts the degree of token merging to task-specific accuracy requirements, thereby reducing computational workloads and intermediate feature sizes. To leverage this flexibility, we further develop a distributed hierarchical reinforcement learning approach that jointly determines model partitioning and routing according to task-dependent resource demands and time-varying network conditions. A case study using SatMAE demonstrates that reducing the patch-token count by 50% incurs a classification accuracy loss of approximately one percentage point. At the highest evaluated task generation rate, the proposed approach improves task success rates by 9%-33% and reduces average inference latency by 22%-34% relative to three representative baselines. These results highlight the benefits of coordinating information reduction, model execution, and network resource allocation according to task requirements.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 7 pages, 5 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="eess.SY" />
+    <category term="Machine Learning" />
+  </entry>
   <entry>
     <title>FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding</title>
     <link href="http://arxiv.org/abs/2612.43116v1" rel="alternate" type="text/html" />

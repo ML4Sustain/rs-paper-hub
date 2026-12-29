@@ -151618,5 +151618,43 @@
     "_added_date": "2026-12-29",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-28",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.44499v1",
+    "Abstract": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often become available sequentially across different regions, requiring models to jointly acquire new classes, retain historical knowledge, and generalize across regions. This motivates bidirectional cross-domain class-incremental segmentation, where old classes must be recognized in new regions and newly learned classes in earlier regions. To address this challenge, we propose Dual-Timescale Bidirectional Cross-Domain (DTBC), a replay-free framework that couples rapid class acquisition with gradual semantic consolidation. DTBC consists of Bidirectional Semantic Consolidation (BSC), which consolidates short-term predictions in a long-term network under complementary and joint feature masking while preserving historical knowledge, and Progressive Class Differentiation (PCD), which progressively differentiates the unknown representation into new-class queries while protecting historical queries and reducing interference from incomplete annotations. Experiments on the AUGS2BER and KHA2KIP benchmarks demonstrate state-of-the-art performance in bidirectional cross-domain class-incremental segmentation, supporting cross-region class recognition while mitigating catastrophic forgetting.",
+    "code": "",
+    "Publication": "14 pages, including 5 pages of supplementary material",
+    "BibTex": "@article{shi2026semantics,\n  title={Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation},\n  author={Lulu Shi and Yaqi Shang and Chunchao Li and Xudong Kang and Puhong Duan},\n  journal={arXiv preprint arXiv:2612.44499v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.44499v1}\n}",
+    "Authors": "Lulu Shi, Yaqi Shang, Chunchao Li, Xudong Kang, Puhong Duan",
+    "_added_date": "2026-12-29",
+    "Category": "Method",
+    "_tasks": ""
+  },
+  {
+    "Type": "eess.SY",
+    "Subtype": "Machine Learning",
+    "Date": "2026-12-28",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.44357v1",
+    "Abstract": "Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a task-driven collaborative inference(TDCI) framework that exploits distributed computing resources across multiple satellites. By exploiting redundancy in intermediate representations, the framework adapts the degree of token merging to task-specific accuracy requirements, thereby reducing computational workloads and intermediate feature sizes. To leverage this flexibility, we further develop a distributed hierarchical reinforcement learning approach that jointly determines model partitioning and routing according to task-dependent resource demands and time-varying network conditions. A case study using SatMAE demonstrates that reducing the patch-token count by 50% incurs a classification accuracy loss of approximately one percentage point. At the highest evaluated task generation rate, the proposed approach improves task success rates by 9%-33% and reduces average inference latency by 22%-34% relative to three representative baselines. These results highlight the benefits of coordinating information reduction, model execution, and network resource allocation according to task requirements.",
+    "code": "",
+    "Publication": "7 pages, 5 figures",
+    "BibTex": "@article{liang2026taskdriven,\n  title={Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks},\n  author={Wenyu Liang and Zesong Fei and Xinyi Wang and Peng Liu and Zhong Zheng},\n  journal={arXiv preprint arXiv:2612.44357v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.44357v1}\n}",
+    "Authors": "Wenyu Liang, Zesong Fei, Xinyi Wang, Peng Liu, Zhong Zheng",
+    "_added_date": "2026-12-29",
+    "Category": "Method",
+    "_tasks": "CLS"
   }
 ]
