@@ -7275,5 +7275,24 @@
     "_added_date": "2026-12-25",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "",
+    "Date": "2026-12-23",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.43200v1",
+    "Abstract": "Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \\pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.",
+    "code": "",
+    "Publication": "37 pages, 10 figures",
+    "BibTex": "@article{deng2026cosgs,\n  title={COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding},\n  author={Wei Deng and Huifang Li and Huanfeng Shen and Yining Liu and Shujing Jiang},\n  journal={arXiv preprint arXiv:2612.43200v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.43200v1}\n}",
+    "Authors": "Wei Deng, Huifang Li, Huanfeng Shen, Yining Liu, Shujing Jiang",
+    "_added_date": "2026-12-29",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]

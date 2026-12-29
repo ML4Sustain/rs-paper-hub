@@ -4,12 +4,227 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-28T07:39:42Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 20 entries</subtitle>
+  <updated>2026-12-29T05:05:13Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 23 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding</title>
+    <link href="http://arxiv.org/abs/2612.43116v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43116v1</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <author>
+      <name>Jiahao Li</name>
+    </author>
+    <author>
+      <name>Xiaohe Li</name>
+    </author>
+    <author>
+      <name>Jie Huang</name>
+    </author>
+    <author>
+      <name>Kaixin Zhang</name>
+    </author>
+    <author>
+      <name>Junhao Fan</name>
+    </author>
+    <author>
+      <name>Yiru Wang</name>
+    </author>
+    <author>
+      <name>Yuqiang Fang</name>
+    </author>
+    <author>
+      <name>Hong Wang</name>
+    </author>
+    <author>
+      <name>Zide Fan</name>
+    </author>
+    <summary type="text">Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretraining and instruction-tuning datasets commonly emphasize high-level semantics in natural images. When these models are adapted to remote sensing with standard LoRA, the shared, static low-rank updates do not explicitly distinguish modality-specific requirements or spatial variations in frequency content. Our analysis of a remote sensing VQA failure traces layerwise frequency responses and answer support and relates answer attention to spatial frequency responses. It shows similar frequency trajectories in Base and LoRA, together with incomplete target-region coverage. We present FreqRoute (Frequency-Guided Unified Routing for Low-Rank Adaptation), a parameter-efficient method for fine-grained remote sensing vision-language understanding. FreqRoute separates textual and visual adaptation within the decoder Q/K/V projections. For visual tokens, Haar wavelet decomposition constructs low- and high-frequency reconstructions alongside the original representation. Spatial, Low, and High experts process these complementary inputs. A token-wise router combines their updates according to local visual content, while image-conditioned layer scaling adjusts the fused visual residual across samples and decoder layers. A fixed total rank budget preserves parameter efficiency. Across Qwen3-VL-2B/4B/8B, FreqRoute improves VRSBench-VQA accuracy over the strongest compared parameter-efficient fine-tuning method by 2.65-2.85 points. Zero-shot evaluations on our newly constructed HF-RS-VQA and RSVQA-HR demonstrate cross-dataset generalization.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; AAAI 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Spatio-Temporal Transformers For Long Term NDVI Prediction</title>
+    <link href="http://arxiv.org/abs/2612.43013v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43013v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Ido Faran</name>
+    </author>
+    <author>
+      <name>Nathan S. Netanyahu</name>
+    </author>
+    <author>
+      <name>Elena Roitberg</name>
+    </author>
+    <author>
+      <name>Maxim Shoshany</name>
+    </author>
+    <author>
+      <name>Fadi Kizel</name>
+    </author>
+    <summary type="text">Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires</title>
+    <link href="http://arxiv.org/abs/2612.42960v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42960v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Chenzhi Ma</name>
+    </author>
+    <author>
+      <name>Majid Bavandpour</name>
+    </author>
+    <author>
+      <name>Negar Elhami-Khorasani</name>
+    </author>
+    <author>
+      <name>Hamed Ebrahimian</name>
+    </author>
+    <summary type="text">Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration, and key challenges remain in representing physical fire exposure pathways and evaluating generalizability across independent incidents. This study develops an interpretable, physics-guided machine learning framework for assessing the damage probability of structures in WUI fires. The framework uses CAL FIRE Damage Inspection (DINS) records, which cover structures inside or within 300 ft of a wildfire perimeter, and integrates building attributes, weather conditions, and geospatial characteristics. A central contribution is a set of physics-informed features that characterize potential flame contact, radiative heating, and ember exposure from vegetation and other structures. Performance and generalizability are evaluated using within-incident testing, three held-out California incidents, and damaged structures from the 2021 Marshall Fire in Colorado. The model achieves ROC-AUC values of 0.883 on the within-incident test subset and 0.784 across the three held-out incidents. Calibration using leave-one-incident-out predictions improves pooled probability estimates, though its effectiveness varies among fires; after calibration, the pooled held-out Brier score and expected calibration error are 0.193 and 0.074. SHAP analysis identifies wind gust, vent screening, fuel moisture, and terrain slope among the most influential predictors, with notable contributions from radiative exposure from neighboring buildings and vegetation and from ember proxies. The model supports incorporating structure-level damage probabilities into probabilistic wildfire risk and loss assessment frameworks.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Machine Learning" />
+  </entry>
+  <entry>
+    <title>Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation</title>
+    <link href="http://arxiv.org/abs/2612.42481v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42481v1</id>
+    <published>2026-12-26T00:00:00Z</published>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <author>
+      <name>Wouter A. J. Van den Broeck</name>
+    </author>
+    <author>
+      <name>Jennifer S. Adams</name>
+    </author>
+    <author>
+      <name>Gabriel Castro</name>
+    </author>
+    <author>
+      <name>Roberto O. Chávez</name>
+    </author>
+    <author>
+      <name>Wout Cherlet</name>
+    </author>
+    <author>
+      <name>Zane T. Cooper</name>
+    </author>
+    <author>
+      <name>Ignacio Lopez</name>
+    </author>
+    <author>
+      <name>Pietari Mönkkönen</name>
+    </author>
+    <author>
+      <name>Niall Origo</name>
+    </author>
+    <author>
+      <name>Kim Calders</name>
+    </author>
+    <summary type="text">Realistic virtual forests combined with 3D radiative transfer (RT) simulation offer a powerful instrument for remote sensing validation, sensitivity analysis, and synthetic data generation. However, detailed reconstruction of virtual forests from terrestrial laser scanning (TLS) data remains labour-intensive. We present a near-automated workflow for reconstructing explicit mesh-based virtual forest replicas from TLS point clouds using open-source tools, combining RayExtract for terrain extraction, individual tree segmentation, and quantitative structure model fitting, with LeafGen for foliage mesh generation. We demonstrate the workflow by reconstructing six 70x70 m leaf-on temperate deciduous forest plots from Patagonia National Park, Chile, and use the virtual forest scenes in two RT experiments: TLS simulation with Helios++ and Sentinel-2 multispectral top-of-atmosphere (TOA) bidirectional reflectance factor (BRF) simulation with Eradiate. Automated tree segmentation substantially reduced reconstruction effort with limited impact on vertical plant area density distributions (relative mean absolute differences on vertical wood and leaf area density profiles of 10.1 % and 11.8 %) and Sentinel-2 TOA BRF simulations (&lt; 1 % mean difference for all spectral bands). Simulated TLS scans showed strong visual agreement with the real data, and Sentinel-2 simulations captured spectral and inter-plot variation. However, discrepancies of up to ~30 % were observed for some spectral bands, indicating remaining limitations and uncertainties in scene reconstruction and RT simulation. Finally, we demonstrate how the virtual forests enable the generation of synthetic point clouds and optical imagery of high spatial resolution with known ground truth. This open, scriptable framework provides a scalable basis for improved physically-based forest remote sensing retrieval across sensors and spatial scales.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 28 pages, 20 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; ITR;3D&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>TerraEvo: Skill-Guided Self-Evolution of Earth Observation Vision-Language Models</title>
+    <link href="http://arxiv.org/abs/2612.42310v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42310v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Mustansar Fiaz</name>
+    </author>
+    <author>
+      <name>Hiyam Debary</name>
+    </author>
+    <author>
+      <name>Paolo Fraccaro</name>
+    </author>
+    <author>
+      <name>Danda Pani Paudel</name>
+    </author>
+    <author>
+      <name>Fahad Shahbaz Khan</name>
+    </author>
+    <author>
+      <name>Salman Khan</name>
+    </author>
+    <summary type="text">Remote-sensing vision-language models (VLMs) remain heavily dependent on human-annotated supervision, constraining their scalability across increasingly diverse Earth observation (EO) imagery. Self-evolution offers a promising alternative, yet sustaining the reliability and diversity of self-generated supervision remains challenging. We introduce \textbf{TerraEvo}, a self-evolving framework that enables Proposer and Solver roles to co-evolve from unlabeled EO imagery without additional human annotations or an external judge. At its core, skill-guided Socratic dialogue transforms the Solver's answer disagreement into targeted follow-up questions. Quality supervision and adaptive rewards encourage valid, visually grounded questions, while skill balancing, regularization, and replay support learning across diverse EO tasks. A composite label-free learning signal further integrates answer consistency and reasoning quality to guide Solver improvement. Across five remote-sensing benchmarks, TerraEvo achieves the highest average accuracy among the evaluated general-purpose and domain-specific models, while ablation studies demonstrate the effectiveness of its key components. https://mustansarfiaz.github.io/TerraEvo/</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>LIFT: Feature Transport for Utility-Preserving CLIP Unlearning</title>
+    <link href="http://arxiv.org/abs/2612.42126v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.42126v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Tran Dinh Tien</name>
+    </author>
+    <author>
+      <name>Zhiqiang Shen</name>
+    </author>
+    <summary type="text">As vision-language models such as CLIP are increasingly deployed in real-world applications, model owners may need to remove sensitive or harmful visual concepts without retraining from scratch. Machine unlearning provides a natural framework for this goal: removing targeted information while preserving the model's general utility. However, suppressing a target class is not enough: the target can remain recoverable from visual features with only a few examples, and aggressive unlearning can degrade model performance on ordinary visual recognition tasks, including out-of-distribution (OOD) recognition. We propose LIFT, a Label-Indistinguishable Feature Transport method for utility-preserving CLIP class unlearning. LIFT treats unlearning as controlled feature relocation: instead of pushing target-class features toward arbitrary directions, it transports them toward cluster-specific distributions of real non-forget image features. These anchor distributions provide a natural destination in the original CLIP feature space. Across fine-grained unlearning benchmarks and comparisons with the most recent unlearning methods, LIFT strongly suppresses target zero-shot recognition, making the forgotten classes difficult to recover, and preserving the CLIP general utility. For instance, LIFT preserves original CLIP's zero-shot transfer ability while achieving a 48.4% relative OOD improvement over DAMP. We further evaluate a more challenging selective setting in which the retained classes are most semantically related to the forgotten ones. On several datasets spanning car manufacturers, food, remote-sensing scenes, textures, and common objects, LIFT reduces forget accuracy to at most 1.2% while preserving strong accuracy on the retained classes, whereas prior state-of-the-art unlearning methods leave the forgotten classes recognizable or substantially degrade the retained ones.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Preprint. The code will be available at https://github.com/VILA-Lab/LIFT&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+  </entry>
+  <entry>
+    <title>Visualizing Continuous Scalar Fields on Walkable Street Networks: Centralities and Exact Walking-Time Profiles</title>
+    <link href="http://arxiv.org/abs/2612.41730v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.41730v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Simonee Ezekiel M. Mariquit</name>
+    </author>
+    <author>
+      <name>Jaderick P. Pabico</name>
+    </author>
+    <summary type="text">Visualizing network measures on street maps presents two related challenges: representing values continuously along road geometries and accurately depicting quantities that vary within road segments. We present a lightweight Python-based pipeline using OSMnx, NetworkX, and Matplotlib for visualizing scalar fields on walkable street networks. The approach supports three representations: flat coloring for edge-defined measures, adaptive polyline subdivision with midpoint coloring for interpolated node-defined measures, and exact piecewise-linear profiles for walking time along road segments. For node-defined measures, interpolation is performed along the actual polyline geometry, with subdivision determined by the difference between endpoint color values. For walking time, the formulation accounts for travel from either endpoint and explicitly splits bidirectional segments at interior points where the shortest travel-time paths meet. We evaluate the pipeline on the walkable street network of the University of the Philippines Los Banos, comprising 1,014 nodes, 1,468 edges, and 49.2 km of road segments. Compared with fixed 1.5 m subdivision, adaptive subdivision reduces the number of rendered line pieces by 39%-74%, depending on the visualized measure. For a main-gate origin, straight-line interpolation underestimates the exact walking time at interior segment locations on 455 segments, with a mean maximum underestimation of 0.14 minutes per segment and a maximum of 2.1 minutes. Building the rendering collections takes 0.02-0.45 seconds in the evaluated configurations. The results demonstrate a computationally lightweight approach to rendering centrality and walking-time fields on geospatial networks while preserving the distinction between node-defined, edge-defined, and continuous spatial quantities.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.HC" />
+    <category term="cs.GR" />
+  </entry>
+  <entry>
+    <title>PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection</title>
+    <link href="http://arxiv.org/abs/2612.41675v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.41675v1</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Yimeng Tao</name>
+    </author>
+    <author>
+      <name>Yan Ding</name>
+    </author>
+    <author>
+      <name>Bo Mo</name>
+    </author>
+    <author>
+      <name>Dawei Li</name>
+    </author>
+    <summary type="text">Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question of how to use this variation during adaptation. We propose PHIDet, which uses the change in detection accuracy after masking each head to guide both fine-tuning and inference. Interventional Head Profiling (IHP) measures the signed change in mean average precision (mAP) for each of 240 heads on a validation set. Profile-Guided Stochastic Regularization (PGSR) masks heads less often when their removal hurts detection and more often when it improves detection. Profile-Guided Deter- ministic Masking (PGDM) reuses the same scores at inference to suppress heads whose removal improved mAP beyond a fixed threshold. On the held-out test sets, PHIDet improves over the GroundingDINO baseline by 3.4 to 4.8 mAP points on DIOR and 3.5 to 8.1 points on NWPU-VHR-10 across the evaluated shot settings.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
   <entry>
     <title>An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module</title>
     <link href="http://arxiv.org/abs/2612.40572v1" rel="alternate" type="text/html" />
@@ -369,8 +584,8 @@
   </entry>
   <entry>
     <title>Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference</title>
-    <link href="http://arxiv.org/abs/2612.39758v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.39758v1</id>
+    <link href="http://arxiv.org/abs/2612.39758v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.39758v2</id>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <author>
@@ -408,8 +623,8 @@
   </entry>
   <entry>
     <title>GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning</title>
-    <link href="http://arxiv.org/abs/2612.39907v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.39907v1</id>
+    <link href="http://arxiv.org/abs/2612.39907v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.39907v2</id>
     <published>2026-12-23T00:00:00Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <author>
@@ -430,148 +645,29 @@
     <category term="Computer Vision" />
   </entry>
   <entry>
-    <title>Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing</title>
-    <link href="http://arxiv.org/abs/2612.36568v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36568v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
+    <title>COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding</title>
+    <link href="http://arxiv.org/abs/2612.43200v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.43200v1</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
     <author>
-      <name>Qingyu Li</name>
+      <name>Wei Deng</name>
     </author>
     <author>
-      <name>Lichao Mou</name>
-    </author>
-    <summary type="text">Recent multimodal large language models (MLLMs) have achieved remarkable progress in the general domain, motivating their adaptation to Earth observation (EO). However, real-world EO missions often require comprehensive capabilities across diverse tasks. Retraining a unified EO MLLM is computationally expensive and difficult to scale, while maintaining multiple specialized models increases storage, memory, maintenance, and deployment costs. In this context, model merging offers a promising alternative by integrating multiple specialized models into a single model without retraining from scratch. Despite rapid progress in natural language processing and computer vision, the effectiveness of model merging for EO MLLMs remains largely unexplored. In this work, we present the first systematic study of model merging for EO MLLMs in the parameter-efficient setting. We construct a new benchmark consisting of 12 EO image-language understanding datasets organized into two groups: a Resolution Set (EO-Res) covering six spatial resolutions from 30 m to 0.01 m, and a Modality Set (EO-Mod) covering six data modalities, including optical imagery, synthetic aperture radar (SAR) imagery, infrared imagery, OpenStreetMap maps, normalized digital surface model (nDSM), and street-view imagery. For each base MLLM, we independently fine-tune 12 LoRA adapters and conduct a systematic evaluation of representative merging techniques across three spaces: Full, KnOTS, and Core. Across different backbones, our findings indicate that while EO model merging is achievable, it proves substantially more challenging than its general-domain counterpart. Overall, this work provides the first benchmark and empirical study of model merging for EO MLLMs, offering practical insights into when and how unified EO model deployment through merging can succeed.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; 3D&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection</title>
-    <link href="http://arxiv.org/abs/2612.36376v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36376v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Zongyu Yang</name>
+      <name>Huifang Li</name>
     </author>
     <author>
-      <name>Haitao Li</name>
+      <name>Huanfeng Shen</name>
     </author>
     <author>
-      <name>Li Yan</name>
+      <name>Yining Liu</name>
     </author>
     <author>
-      <name>Yi Yang</name>
+      <name>Shujing Jiang</name>
     </author>
-    <author>
-      <name>Haozhu Kong</name>
-    </author>
-    <author>
-      <name>Haiyan Gu</name>
-    </author>
-    <summary type="text">Remote sensing change detection is essential for monitoring dynamic changes in the Earth's surface. Advances in vision foundation models have enabled training-free open-vocabulary change detection (OVCD) using bi-temporal imagery and text prompts. However, existing methods often require dataset-specific parameter adjustment and apply fixed verification strategies across heterogeneous scenes. Variations in viewing geometry, object density, and land-cover morphology challenge the reliability of instance representations and can introduce spatial discrepancies between semantic and visual evidence. To address these challenges, we propose TRACE (Tri-track Regime-Adaptive Cross-temporal Evidence), a zero-tuning OVCD framework built on a single frozen Segment Anything Model 3 (SAM 3) backbone. A vocabulary-free Automatic Prior Selector (APS) characterizes the visual and geometric properties of model responses from unlabeled image pairs to jointly select a confidence threshold and a verification track for each query. TRACE adaptively verifies changes over footprint residuals for isolated objects, object regions for crowded or oblique structures, and land-cover patches for continuous targets. The latter two tracks share a regional evidence fusion mechanism that separately aggregates semantic gain and visual divergence, allowing spatially displaced cues to support the same change. For joint queries, cross-category semantic transition coupling further links spatially coincident gains and losses without additional image encoding. TRACE achieves state-of-the-art results across all five benchmarks without dataset-specific tuning and records the lowest peak GPU memory usage among the methods profiled.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 19 pages, 10 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Identifying Semantic Changes Across Arbitrary Resolutions</title>
-    <link href="http://arxiv.org/abs/2612.36230v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36230v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Yuan Luo</name>
-    </author>
-    <author>
-      <name>Shutao Li</name>
-    </author>
-    <author>
-      <name>Bin Sun</name>
-    </author>
-    <author>
-      <name>Puhong Duan</name>
-    </author>
-    <summary type="text">Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their semantic transitions from bi-temporal images. Existing SCD methods typically assume that the two observations share identical spatial resolutions, which limits their applicability in practical scenarios involving different sensors, platforms, or imaging conditions. Resolution variations may alter object appearances and spatial details across temporal observations, leading to inconsistent semantic representations, distorted change responses, and unreliable semantic transition predictions. This paper introduces the task of identifying semantic changes across arbitrary resolutions, where bi-temporal remote sensing images may exhibit arbitrary resolution variations. To address this problem, a unified framework is proposed by exploiting the complementary characteristics of foundation-model priors and task-specific representations. Specifically, the Semantic Fusion Module (SFM) integrates task-specific representations with resolution-consistent semantic priors to alleviate semantic representation discrepancy. The Change Enhancement Module (CEM) incorporates complementary change information to refine change representations by suppressing resolution-induced distortions while preserving genuine temporal variations. Furthermore, the Semantic-Change Calibration Module (SCCM) establishes bidirectional interactions between semantic and change representations to improve their consistency for reliable semantic change identification. Extensive experiments on three semantic change detection benchmarks under both seen and unseen resolution variations demonstrate that the proposed framework consistently outperforms existing approaches, validating its effectiveness in identifying semantic changes across arbitrary resolutions.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 10 pages, 5 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>When Geographic Priors Become Bias: Causal Steering in Remote-Sensing VLMs</title>
-    <link href="http://arxiv.org/abs/2612.36839v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36839v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Roie Kazoom</name>
-    </author>
-    <author>
-      <name>George Leifman</name>
-    </author>
-    <author>
-      <name>Genady Beryozkin</name>
-    </author>
-    <summary type="text">Geographic context can be a useful prior in remote sensing, but it becomes problematic when it overrides fixed visual evidence. We study this transition from geographic prior to geographic bias in remote-sensing vision-language models (VLMs) using pixel-identical geographic counterfactuals, where only the stated location is changed while the visual input remains unchanged. This isolates geographic influence from genuine differences in landscape, infrastructure, or physical damage. Across socioeconomic assessment and disaster-damage estimation, we find that geographic cues can substantially shift predictions even when the underlying imagery is identical, with external RWI and damage annotations revealing when such shifts are unsupported. We then use activation patching to identify transformer representations that causally mediate these effects and construct bias-weighted steering directions for inference-time intervention. Steering consistently reduces geographic counterfactual gaps on unseen images while preserving task-relevant utility. To the best of our knowledge, this is the first framework to jointly audit, causally localize, and selectively steer geographic bias in remote-sensing VLMs under controlled pixel-identical counterfactuals. Our results show that geographic priors can become causal shortcuts, but that these effects can be systematically identified and mitigated without retraining.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging</title>
-    <link href="http://arxiv.org/abs/2612.36713v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.36713v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Paul Jünger</name>
-    </author>
-    <author>
-      <name>Matilde Fonseca</name>
-    </author>
-    <author>
-      <name>Neerav Karani</name>
-    </author>
-    <author>
-      <name>Moritz Stammel</name>
-    </author>
-    <author>
-      <name>Alejandro Ungria Hirte</name>
-    </author>
-    <author>
-      <name>Patrick Schelb</name>
-    </author>
-    <author>
-      <name>Jacob Murray</name>
-    </author>
-    <author>
-      <name>Jonas Kohler</name>
-    </author>
-    <summary type="text">Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across datasets. We revisit the question of whether domain-specific pretraining is necessary at all by adapting a single foundation model pretrained on natural images, which are far more abundant. Such models expect three color channels, and we find that the fusion depth, i.e. where in the backbone the channels of a scientific image are combined, decides whether the adaptation works. In controlled experiments, early fusion breaks down as channels are added, and late fusion as tasks require reasoning across channels. We therefore propose multichannel DINO (mcDINO), which adapts DINOv3 through mid fusion: the first blocks process each channel separately, the remaining blocks process them jointly. Channel representations are most aligned near the best fusion depth, which gives a label-free starting point for choosing it on new datasets. Without any domain-specific pretraining, mcDINO is best or within one point of the best specialized model on 14 of 16 multichannel benchmarks across microscopy, remote sensing and radiology. In radiology, it also outperforms the best entries with published methods on the hidden test sets of the PI-CAI and MAMA-MIA challenges. The exception is H&amp;E histopathology, where millions of slides share one standardized stain and pathology foundation models stay ahead. These findings suggest that domain-specific pretraining pays off where very large pretraining corpora share the channels of the downstream task. Elsewhere, adapting a natural-image model is the far cheaper alternative. Code is available at https://github.com/virdx/mcdino.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/virdx/mcdino"&gt;https://github.com/virdx/mcdino&lt;/a&gt;&lt;/p&gt;
+    <summary type="text">Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 37 pages, 10 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics</title>
-    <link href="http://arxiv.org/abs/2612.37910v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.37910v1</id>
-    <published>2026-12-22T00:00:00Z</published>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <author>
-      <name>Giorgio Panichi</name>
-    </author>
-    <author>
-      <name>Francesco Monzani</name>
-    </author>
-    <author>
-      <name>Enrico Prati</name>
-    </author>
-    <summary type="text">Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 15 pages, 5 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="quant-ph" />
   </entry>
 </feed>
