@@ -4,12 +4,29 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-29T07:51:52Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 11 entries</subtitle>
+  <updated>2026-12-30T03:55:04Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 10 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>Feature-Aware Space-Filling Curves</title>
+    <link href="http://arxiv.org/abs/2612.46443v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.46443v1</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <author>
+      <name>Marius Schmitz</name>
+    </author>
+    <author>
+      <name>Lars Linsen</name>
+    </author>
+    <summary type="text">The linearization of spatial data is usually driven by one of two design goals: space-filling curves (SFCs) favor spatial coherence, while seriation favors attribute coherence. We argue for a third goal, feature coherence: connected regions of similar attribute values should occupy contiguous segments, and only adjacent regions should follow one another. Feature-coherent linearizations allow segments to be read as structures of the domain, so that selections and comparisons along the ordering become meaningful in domain terms. This property is relevant wherever linearizations are used for visualization, e.g., for simulation ensembles and parameter sensitivities, spatio-temporal and geospatial data, or medical images. Our approach recursively bisects the data with a connectivity-constrained hierarchical clustering. It yields feature-aware linearizations, in which every region of the hierarchy occupies a contiguous segment by construction, and jump-free feature-aware space-filling curves on superblocks of regular grids. Across 2D and 3D datasets, feature-aware linearizations significantly outperform all compared existing methods when spatial and attribute coherence are of comparable importance. On synthetic multivariate fields, both keep features far more contiguous than SFCs without placing non-adjacent features side by side, unlike seriation-based orderings, and a multimodal brain scan illustrates hierarchical region selection on real data.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE TVCG (PacificVis 2027&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="cs.GR" />
+  </entry>
   <entry>
     <title>FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding</title>
     <link href="http://arxiv.org/abs/2612.43116v1" rel="alternate" type="text/html" />
@@ -204,8 +221,8 @@
   </entry>
   <entry>
     <title>Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2612.41252v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.41252v1</id>
+    <link href="http://arxiv.org/abs/2612.41252v2" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.41252v2</id>
     <published>2026-12-24T00:00:00Z</published>
     <updated>2026-12-24T00:00:00Z</updated>
     <author>
@@ -281,78 +298,6 @@
     <summary type="text">Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps</title>
-    <link href="http://arxiv.org/abs/2612.38404v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.38404v1</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <author>
-      <name>Zhiyun Deng</name>
-    </author>
-    <author>
-      <name>Shuo Xing</name>
-    </author>
-    <author>
-      <name>Austin Case</name>
-    </author>
-    <author>
-      <name>Sichang Su</name>
-    </author>
-    <author>
-      <name>Zeping Liu</name>
-    </author>
-    <author>
-      <name>Qian Cao</name>
-    </author>
-    <author>
-      <name>Yutian Pang</name>
-    </author>
-    <author>
-      <name>John-Paul Clarke</name>
-    </author>
-    <author>
-      <name>Zhengzhong Tu</name>
-    </author>
-    <author>
-      <name>Gengchen Mai</name>
-    </author>
-    <author>
-      <name>Luis Sentis</name>
-    </author>
-    <summary type="text">Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Robotics" />
-  </entry>
-  <entry>
-    <title>COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding</title>
-    <link href="http://arxiv.org/abs/2612.43200v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.43200v1</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <author>
-      <name>Wei Deng</name>
-    </author>
-    <author>
-      <name>Huifang Li</name>
-    </author>
-    <author>
-      <name>Huanfeng Shen</name>
-    </author>
-    <author>
-      <name>Yining Liu</name>
-    </author>
-    <author>
-      <name>Shujing Jiang</name>
-    </author>
-    <summary type="text">Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 37 pages, 10 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
 </feed>

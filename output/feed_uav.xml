@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_uav.xml</id>
   <link href="https://rspaper.top/output/feed_uav.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-29T07:51:52Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 3 entries</subtitle>
+  <updated>2026-12-30T03:55:04Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 1 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -36,78 +36,6 @@
     </author>
     <summary type="text">Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 pages, 6 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps</title>
-    <link href="http://arxiv.org/abs/2612.38404v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.38404v1</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <author>
-      <name>Zhiyun Deng</name>
-    </author>
-    <author>
-      <name>Shuo Xing</name>
-    </author>
-    <author>
-      <name>Austin Case</name>
-    </author>
-    <author>
-      <name>Sichang Su</name>
-    </author>
-    <author>
-      <name>Zeping Liu</name>
-    </author>
-    <author>
-      <name>Qian Cao</name>
-    </author>
-    <author>
-      <name>Yutian Pang</name>
-    </author>
-    <author>
-      <name>John-Paul Clarke</name>
-    </author>
-    <author>
-      <name>Zhengzhong Tu</name>
-    </author>
-    <author>
-      <name>Gengchen Mai</name>
-    </author>
-    <author>
-      <name>Luis Sentis</name>
-    </author>
-    <summary type="text">Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Robotics" />
-  </entry>
-  <entry>
-    <title>COS-GS: Cross-View Open-Vocabulary Semantic Gaussian Splatting for UAV Scene Understanding</title>
-    <link href="http://arxiv.org/abs/2612.43200v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.43200v1</id>
-    <published>2026-12-23T00:00:00Z</published>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <author>
-      <name>Wei Deng</name>
-    </author>
-    <author>
-      <name>Huifang Li</name>
-    </author>
-    <author>
-      <name>Huanfeng Shen</name>
-    </author>
-    <author>
-      <name>Yining Liu</name>
-    </author>
-    <author>
-      <name>Shujing Jiang</name>
-    </author>
-    <summary type="text">Open-vocabulary 3D scene understanding allows users to locate objects in reconstructed scenes through natural-language queries. In unmanned aerial vehicle (UAV) imagery, differences in viewpoint, scale, and occlusion often yield inconsistent segmentations of the same object. Directly fusing these observations can spread query responses to neighboring objects and cause false positives in views where the target is absent. We propose Cross-View Open-Vocabulary Semantic Gaussian Splatting (COS-GS), which links cross-view fusion, language calibration, and semantic decoding through sparse assignments of Gaussians to scene-specific codewords. For each Gaussian, COS-GS selects visible observations by rendering contribution and learns fusion weights from cross-view redundancy and semantic consistency. Each fused feature is a weighted combination of a few codewords, and the assignment weights also pool local appearance cues for each codeword. COS-GS combines these cues with codeword co-occurrence on the same Gaussians to refine the text embedding and calibrate query-codeword similarities. The same assignments map the calibrated responses back to the Gaussians, where the decoder adjusts foreground scores using the 3D response distribution and its projected coverage across fitting views. With geometry and pretrained encoders fixed, we jointly optimize the scene codebook and semantic modules through differentiable rendering. Region-text similarities from a remote-sensing vision-language model provide supervision without manually annotated masks. Under a common evaluation protocol across seven UAV scenes, COS-GS achieves a mean intersection over union (mIoU) of $(39.93 \pm 0.18)$% for visible targets, exceeding the best baseline by 5.77 percentage points. When targets are absent, false positives cover 5.05% of valid pixels on average.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 37 pages, 10 figures&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>

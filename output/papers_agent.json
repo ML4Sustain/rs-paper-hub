@@ -5793,5 +5793,24 @@
     "_added_date": "2026-12-25",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Artificial Intelligence",
+    "Subtype": "",
+    "Date": "2026-12-28",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.44949v1",
+    "Abstract": "Geospatial artificial intelligence for operations (GeoAIOps) aims to detect, investigate and respond to events whose meaning depends on where they happen, such as smoke reaching a city or a ship entering a closed zone. What a monitor can later establish depends on where spatial aggregation happens and which evidence is kept. We define geospatial observability, the capacity to establish how spatial observations, reference data and executed evaluations produced a geographic decision, and build it into Prometheus, an open-source monitoring system. Spatial results enter its query engine as virtual series, so one rule can combine time-series, geometry and reference stores. The geometry store durably acknowledged 1.19 million positions per second, 2.72 times the rate of TimescaleDB with PostGIS, and a version-correct index cut 99th-percentile latency for moving-point queries from 627 to 9 ms. In a replay of June 2023 wildfire smoke over 48 US air-quality sites, rules combining readings, smoke polygons and satellite fire detections matched a separate reconstruction in all 25,200 alert states and 257 notifications. Across timing settings, the smoke alert started 24-43 times if one polygon could outlast the hold and at most seven otherwise. In a road-network replay, four retained evaluations verified all 920 alert transitions but dated only 8 of 451 episode onsets. In a harbour replay, native and exporter-based rules raised identical alerts. For a zone drawn afterwards, one native expression covered past and incoming positions, whereas an exporter supplied membership only from then on. A language-model agent gathered reproducible evidence on that zone.",
+    "code": "",
+    "Publication": "46 pages, 9 figures",
+    "BibTex": "@article{liu2026geospatial,\n  title={Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics},\n  author={Taiping Liu and Kangyu Liang and Yifei Wang and Guiping Hu and Ziheng Sun and Lizhi Wang},\n  journal={arXiv preprint arXiv:2612.44949v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.44949v1}\n}",
+    "Authors": "Taiping Liu, Kangyu Liang, Yifei Wang, Guiping Hu, Ziheng Sun, Lizhi Wang",
+    "_added_date": "2026-12-30",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]
