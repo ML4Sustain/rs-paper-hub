@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-30T07:34:42Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 10 entries</subtitle>
+  <updated>2026-12-31T04:00:54Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -26,6 +26,20 @@
     <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; IEEE TVCG (PacificVis 2027&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="cs.GR" />
+  </entry>
+  <entry>
+    <title>GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation</title>
+    <link href="http://arxiv.org/abs/2612.47387v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.47387v1</id>
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <author>
+      <name>Ocheme Anthony Ekle</name>
+    </author>
+    <summary type="text">Self-supervised embeddings of geographic regions are increasingly used as general-purpose inputs for environmental and health prediction, but it is often unclear how much of their benefit comes from learning. We study this question in a synthetic setting where the data-generating process and the irreducible noise are known. We present GeoModRank, a modality-aware graph neural network trained by masked reconstruction with a Laplacian smoothness term, and evaluate its embeddings on region-level interpolation over 20 independently generated datasets. GeoModRank with a ridge regressor outperforms inverse distance weighting, k-nearest neighbors, and kernel regression on coordinates, and its error is within 2% of the noise floor. This advantage does not isolate the effect of learning. A ridge regressor on the raw features and their neighborhood means matches GeoModRank, and so does the same network with random, untrained weights. When whole spatial clusters are held out, the neighborhood-mean baseline is significantly better than GeoModRank. Coordinate-only baselines therefore overstate the value of learned spatial embeddings when the embeddings also see covariates. We recommend three inexpensive controls for such studies: feature-aware baselines, untrained encoders, and spatially blocked splits. Code and data generators are public.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 4 pages, 2 figures&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Machine Learning" />
   </entry>
   <entry>
     <title>FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding</title>
@@ -135,169 +149,5 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence</title>
-    <link href="http://arxiv.org/abs/2612.40468v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40468v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Yuzhe Sun</name>
-    </author>
-    <author>
-      <name>Zhe Dong</name>
-    </author>
-    <author>
-      <name>Haochen Jiang</name>
-    </author>
-    <author>
-      <name>Yuchen Ma</name>
-    </author>
-    <author>
-      <name>Tianzhu Liu</name>
-    </author>
-    <author>
-      <name>Yanfeng Gu</name>
-    </author>
-    <summary type="text">Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap serve as primary spatial infrastructure for field operations and foundation-model training. Yet collaborative maps offer no object-level guarantees of completeness, alignment, or currency, and treating raw vectors as clean ground truth distorts both representation learning and downstream decisions. We introduce OpenMapTrust, a benchmark and framework that reformulates open-map quality assessment as object-level verification of geographic claims against co-registered overhead imagery, decoupling visible physical agreement from unobservable change timing. Across 19 regions in nine countries, OpenMapTrust pairs 49,786 human-audited OpenStreetMap claims in 2,576 scenes (buildings, omissions, road segments, and junctions) with national aerial and sub-decimeter drone orthophotos, recording verdicts, 30 physical failure causes, certainty, and review effort. Benchmarking 13 frozen foundation models across five paradigms via parameter-free spatial probing over each object and its 12-meter neighborhood reveals a clear cross-domain reversal: fine-stride aerial reconstruction and dense map supervision lead on matched national aerial imagery, open-world multi-scale self-distillation generalizes best across international aerial and drone surveys, and vision-language alignment maintains the most reliable cross-domain calibration. Guided by calibrated uncertainty, selective verification exceeds 91% in-domain and 84% zero-shot accuracy on decidable claims at half coverage while accelerating defect discovery nearly fivefold in-domain and threefold abroad. Project page and demo: https://hityzsun.github.io/OpenMapTrust/</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 21 pages, 6 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection</title>
-    <link href="http://arxiv.org/abs/2612.40454v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40454v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Haoran Wang</name>
-    </author>
-    <author>
-      <name>Xu Yang</name>
-    </author>
-    <author>
-      <name>Jing Yao</name>
-    </author>
-    <author>
-      <name>Yang Zhang</name>
-    </author>
-    <author>
-      <name>Zhengchao Chen</name>
-    </author>
-    <summary type="text">Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectrum, merging binary and semantic detection or coupling detection with question answering, yet none handles all four paradigms in one model. We present InstructCD, an instruction-following framework that recasts every paradigm as one interface and extends referring change detection to simultaneous multi-category queries. A language query produces a set of &lt;change&gt; tokens, and each token decodes to a mask, so the number and meaning of the outputs follow the instruction. A multimodal large language model generates the queries, a Temporal Scale Adapter encodes pre-change, post-change, and difference evidence, and a Flexible Mask Decoder outputs a variable number of masks. To evaluate these tasks, we build directional semantic queries, the multi-category referring set SECOND-Ref, and InstructCD-29K, a four-level reasoning benchmark whose supervision is recomputed deterministically from ground truth. Under a protocol where every baseline uses the same or a larger image encoder, InstructCD achieves the best primary metric on all four paradigms, and one jointly trained model rivals per-task specialists. Per-target evaluation and shuffled queries confirm each mask matches its category.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CD&lt;/p&gt;</content>
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>VegBench: Evaluating the Ecological Resolution of Geospatial Models with Expert Field Surveys</title>
-    <link href="http://arxiv.org/abs/2612.40122v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40122v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Lauren E. Gillespie</name>
-    </author>
-    <author>
-      <name>Elena Sierra</name>
-    </author>
-    <author>
-      <name>Kevin Valencia</name>
-    </author>
-    <author>
-      <name>Sherrie Wang</name>
-    </author>
-    <author>
-      <name>Sara Beery</name>
-    </author>
-    <summary type="text">Categorizing ecosystems is an important component of both ecological modeling and conservation decision-making. We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. forest vs. desert) down to fine-scale vegetation types useful for diverse ecological tasks like protecting threatened species and mitigating wildfire. VegBench standardizes decades of expert-collected vegetation classification and accuracy assessment field surveys across the state of California for the purposes of geospatial model benchmarking, spanning 43,227 surveys of 359 vegetation alliances. We utilize VegBench to compare modern geoFMs against remote sensing and environmental covariate baselines, and find that even the best current models can capture broad ecological structure but fall short as ecological resolution approaches the fine-grained distinctions required for conservation decision-making. VegBench offers the geospatial AI community a much needed testbed to assess whether and when models capture ecologically-meaningful variation. The benchmark and codebase are available at https://vegbench.csail.mit.edu</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
-    <category term="Machine Learning" />
-    <category term="Artificial Intelligence" />
-  </entry>
-  <entry>
-    <title>Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models</title>
-    <link href="http://arxiv.org/abs/2612.41252v2" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.41252v2</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Georgios Athanasiou</name>
-    </author>
-    <author>
-      <name>Carmen Oliver Huidobro</name>
-    </author>
-    <author>
-      <name>Christian Lange</name>
-    </author>
-    <author>
-      <name>Choukouriyah Arinloye</name>
-    </author>
-    <author>
-      <name>Ioannis Papoutsis</name>
-    </author>
-    <author>
-      <name>Oscar J Pellicier</name>
-    </author>
-    <author>
-      <name>Gustau Camps Valls</name>
-    </author>
-    <author>
-      <name>Nikolaos Ioannis Bountos</name>
-    </author>
-    <author>
-      <name>Shruti Nath</name>
-    </author>
-    <author>
-      <name>Kai Hendrik Cohrs</name>
-    </author>
-    <summary type="text">Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and propose Mixture of Earths (MoEarths), a framework in which the downstream task decides which members to fuse and how many, by ranking members with the task's labels and choosing their number on validation. We compare its task-driven instances with fixed fusion and with selection by predefined rules or representation similarity, on Tessera, CopernicusFM and DINOv3-SAT, five GEO-Bench-2 tasks and a linear probe. The only family whose methods is not outperformed beyond seed noise by any single-model or concatenation baseline is the task-driven selection. Its best instance, a top-k router with learned gates, improves on it by up to 7.6 mIoU over the best single layer chosen on validation, matches or exceeds every single-model and concatenation baseline on all five tasks, and keeps only the dominant model when one suffices.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation</title>
-    <link href="http://arxiv.org/abs/2612.40959v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40959v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Guanjun Zhou</name>
-    </author>
-    <author>
-      <name>Jienan Lyu</name>
-    </author>
-    <author>
-      <name>Keyang Zhang</name>
-    </author>
-    <author>
-      <name>Yihao Gu</name>
-    </author>
-    <author>
-      <name>Junfei Gou</name>
-    </author>
-    <author>
-      <name>Yiwen Hu</name>
-    </author>
-    <author>
-      <name>Miao Yang</name>
-    </author>
-    <author>
-      <name>Jiyao Zhao</name>
-    </author>
-    <author>
-      <name>Weihuan Zheng</name>
-    </author>
-    <author>
-      <name>Runmin Dong</name>
-    </author>
-    <summary type="text">Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Dataset&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; SEG&lt;/p&gt;</content>
-    <category term="Computer Vision" />
   </entry>
 </feed>

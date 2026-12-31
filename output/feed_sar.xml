@@ -4,82 +4,37 @@
   <id>https://rspaper.top/output/feed_sar.xml</id>
   <link href="https://rspaper.top/output/feed_sar.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-30T07:34:42Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 2 entries</subtitle>
+  <updated>2026-12-31T04:00:54Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 1 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
   <entry>
-    <title>An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module</title>
-    <link href="http://arxiv.org/abs/2612.40572v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40572v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
+    <title>Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface</title>
+    <link href="http://arxiv.org/abs/2612.47857v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.47857v1</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
     <author>
-      <name>Trong-An Bui</name>
+      <name>Fang Xu</name>
     </author>
     <author>
-      <name>Wei-Ming Chen</name>
+      <name>Ao Sun</name>
     </author>
     <author>
-      <name>Shu-Hung Chou</name>
+      <name>Zhiang Xu</name>
     </author>
     <author>
-      <name>Fang-Hao Hsu</name>
+      <name>Huijin Fu</name>
     </author>
     <author>
-      <name>Tien-Yu Chang</name>
+      <name>Ming Wang</name>
     </author>
     <author>
-      <name>Hsin-Piao Lin</name>
+      <name>Gui-Song Xia</name>
     </author>
-    <author>
-      <name>Yang-Lang Chang</name>
-    </author>
-    <author>
-      <name>Shih-Hsuan Yang</name>
-    </author>
-    <summary type="text">Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight-representative hardware: the processing module of a 1U CubeSat remote-sensing instrument, a Zynq UltraScale+ XCZU4EV device with two physically separate INT8 deep-learning processor unit (DPU) cores. The chain is intended for the next CubeSat mission of the authors' institute, planned for launch in February 2028. Its stages are scene screening, detection and multi-object tracking, learned and reference-guided compression, rule-based downlink gating, and restoration of cloud-covered optical imagery guided by a synthetic-aperture-radar (SAR) image supplied to the module as an input. All results are measurements on the hardware. First, a two-part admission test for fixed-operator accelerators is established: a model is admitted only if it compiles to a single DPU subgraph counted on the device and its device output agrees with the quantizer's bit-level simulation. The second part follows from a fault found in this work, in which a graph that passes every upstream check executes incorrectly on the device; it is traced to an up-sampled tensor with two consumers and removed by a bit-exact workaround. Second, new measurements on the module are reported: two workloads on the two cores each retain at least 98.7% of their stand-alone throughput, and a complete tracking pipeline reaches a tracking accuracy (MOTA) of 74.07 at 1.74 frames/s with the DPU taking one fifth of each frame. Third, a deployment-maturity table and an operator-compatibility matrix record what is measured, compiled only, or cited. The second core provides separation and not speed, and the items still to be characterized before flight are listed.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; 13 pages, 7 figures&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="cs.AR" />
-    <category term="Computer Vision; Image and Video Processing" />
-  </entry>
-  <entry>
-    <title>REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era</title>
-    <link href="http://arxiv.org/abs/2612.40364v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.40364v1</id>
-    <published>2026-12-24T00:00:00Z</published>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <author>
-      <name>Pengyu Dai</name>
-    </author>
-    <author>
-      <name>Hongruixuan Chen</name>
-    </author>
-    <author>
-      <name>Jian Song</name>
-    </author>
-    <author>
-      <name>Clifford Broni-Bediako</name>
-    </author>
-    <author>
-      <name>Hao Zheng</name>
-    </author>
-    <author>
-      <name>Weihao Xuan</name>
-    </author>
-    <author>
-      <name>Yuzeng Chen</name>
-    </author>
-    <author>
-      <name>Junshi Xia</name>
-    </author>
-    <author>
-      <name>Naoto Yokoya</name>
-    </author>
-    <summary type="text">Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipelines lock in tile sizes, feature matchers, and geometric models ahead of time, forcing outputs even when a scene violates those assumptions and leaving human analysts to diagnose failures through close visual inspection and manual revision. To automate this adaptive judgment, we introduce Registrar (REGIStration Through Reasoning, Acting, and Revising), a training-free framework that delegates image registration to large language model (LLM) agents capable of writing code, executing tools, and inspecting imagery. Equipped with interchangeable matchers, a dense displacement field tool, and a full-resolution visual memory, an agent registers each scene dynamically without a prescribed workflow. Evaluated across 15 full sub-meter scenes from BRIGHT and SpaceNet-9 (0.31-0.96 m resolution, up to 33,000 pixels along the longer edge), LLM agents from four vendors improve every scene over delivered georeferencing, reducing mean error at hidden tie points from 49.4 to 10.6-15.8 pixels at a cost of US$2-5 and 50-98 minutes per scene, with the top two agents outperforming tie-point interpolation. Whereas fixed pipelines assembled from the same tools each degrade at least one scene, the agents tailor matching strategies to each scene and visually verify candidate outputs--even rejecting displacement fields with low held-out match error upon detecting terrain distortion. Rather than replacing existing matchers, Registrar maximizes their utility and seamlessly accommodates stronger matchers and LLMs as they emerge. Serving as the baseline for the 2027 IEEE GRSS Data Fusion Contest, our framework ushers multimodal registration into the agentic era.</summary>
+    <summary type="text">Understanding the Moon's surface from remote sensing data is crucial for the rapidly evolving field of lunar exploration. In this work, we move toward a versatile foundation model for lunar remote sensing data analysis. The lunar surface is characterized by homogeneous textures with sparsely distributed geological structures. Meanwhile, these structures (particularly impact craters), whose actual sizes span multiple orders of magnitude, can appear morphologically similar across multi-resolution remote sensing data, posing challenges for learning geologically informative representations. To this end, we strengthen the bridge between multi-source remote sensing data and diverse lunar interpretation tasks with three key components: (1) Moonward-Pretrain, a large-scale lunar remote sensing pretraining dataset. It comprises approximately 3.29 million samples curated from optical imagery, topographic elevation data, and radar backscatter measurements, spanning sub-meter to hundred-meter resolutions. (2) Moonward-FM, a versatile foundation model capable of yielding representations that better characterize lunar landforms. It explicitly incorporates spatial resolution as metadata to condition visual encoding, and is pretrained with a geology-aware masking strategy. This strategy leverages sparse geological structures as both contextual cues and reconstruction targets to mitigate reconstruction bias toward homogeneous textures. (3) Moonward-Bench, a comprehensive benchmark comprising 12 downstream datasets. It supports standardized evaluation of lunar foundation models across diverse sensors, spatial scales, prediction granularities, and interpretation objectives. Comparisons with representative terrestrial and planetary foundation models show that Moonward-FM achieves strong performance across diverse downstream tasks, providing versatile representations to support lunar science and engineering.</summary>
     <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
     <category term="Computer Vision" />
   </entry>
