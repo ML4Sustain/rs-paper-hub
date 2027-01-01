@@ -4,8 +4,8 @@
   <id>https://rspaper.top/output/feed.xml</id>
   <link href="https://rspaper.top/output/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2027-01-01T04:17:48Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 15 entries</subtitle>
+  <updated>2027-01-01T07:49:26Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 16 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
@@ -98,6 +98,41 @@
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
     <category term="Computer Vision" />
     <category term="physics.data-an" />
+  </entry>
+  <entry>
+    <title>Houston, We Have a Maybe: Reliable And Resource-Aware Uncertainty In Orbit</title>
+    <link href="http://arxiv.org/abs/2612.51007v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.51007v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Alexis Apostolakis</name>
+    </author>
+    <author>
+      <name>Georgios Athanasiou</name>
+    </author>
+    <author>
+      <name>Simon Vellas</name>
+    </author>
+    <author>
+      <name>Vasileios Botsos</name>
+    </author>
+    <author>
+      <name>Matthias Rötzer</name>
+    </author>
+    <author>
+      <name>Niklas Wölki</name>
+    </author>
+    <author>
+      <name>Pavlos Demetriou</name>
+    </author>
+    <author>
+      <name>Ioannis Papoutsis</name>
+    </author>
+    <summary type="text">Satellites increasingly run deep networks onboard, yet these models cannot tell when their own predictions are wrong. Uncertainty quantification (UQ) can flag such errors, but most methods multiply inference cost, while onboard compute, energy, and processing time are constrained by the mission. We introduce a deployment-oriented framework that evaluates UQ methods jointly on uncertainty quality and measured onboard cost, and retains those that preserve task performance within a mission budget. We apply it to cloud segmentation of thermal infrared imagery from a commercial satellite constellation, comparing eight UQ methods on a Jetson Xavier NX across PyTorch and TensorRT FP32/FP16 backends. Within this framework, we adapt the evidential transformation network (ETN) to dense prediction and find that it gives the best error detection of all methods (AUROC 0.88, against 0.83 for the next best) at less than half the latency of that runner-up. Finally, we demonstrate that selected UQ methods can identify difficult samples for active fine-tuning, with gains over random selection. In our cloud segmentation use case, these include samples with low surface-cloud radiance contrast or from cold regions. Our findings show that trustworthy uncertainty is affordable on flight-class hardware, paving the way for more autonomous and reliable Earth-observation missions.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Image and Video Processing" />
   </entry>
   <entry>
     <title>Moonward: Toward a Versatile Foundation Model for Understanding the Moon's Surface</title>
