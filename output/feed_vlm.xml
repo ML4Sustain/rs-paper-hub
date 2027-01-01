@@ -4,12 +4,87 @@
   <id>https://rspaper.top/output/feed_vlm.xml</id>
   <link href="https://rspaper.top/output/feed_vlm.xml" rel="self" type="application/atom+xml" />
   <link href="https://rspaper.top" rel="alternate" type="text/html" />
-  <updated>2026-12-31T07:37:37Z</updated>
-  <subtitle>Latest remote sensing papers (last 7 days) — 7 entries</subtitle>
+  <updated>2027-01-01T04:17:48Z</updated>
+  <subtitle>Latest remote sensing papers (last 7 days) — 6 entries</subtitle>
   <author>
     <name>RS-Paper-Hub</name>
     <uri>https://rspaper.top</uri>
   </author>
+  <entry>
+    <title>FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation</title>
+    <link href="http://arxiv.org/abs/2612.50793v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50793v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Huaiyuan Peng</name>
+    </author>
+    <author>
+      <name>Bimei Wang</name>
+    </author>
+    <author>
+      <name>Jingwen Zhao</name>
+    </author>
+    <author>
+      <name>Wenjun Ma</name>
+    </author>
+    <summary type="text">Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Code:&lt;/strong&gt; &lt;a href="https://github.com/phy709/FRAC"&gt;https://github.com/phy709/FRAC&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="Artificial Intelligence" />
+  </entry>
+  <entry>
+    <title>Agentic Data Quality Control for Geospatial In-Situ Time Series</title>
+    <link href="http://arxiv.org/abs/2612.50152v1" rel="alternate" type="text/html" />
+    <id>http://arxiv.org/abs/2612.50152v1</id>
+    <published>2026-12-31T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Patrick Ebel</name>
+    </author>
+    <author>
+      <name>Oleg Zlydenko</name>
+    </author>
+    <author>
+      <name>Amitay Sicherman</name>
+    </author>
+    <author>
+      <name>Justin Ginnetti</name>
+    </author>
+    <author>
+      <name>Frederik Kratzert</name>
+    </author>
+    <author>
+      <name>Grey Nearing</name>
+    </author>
+    <author>
+      <name>Gila Loike</name>
+    </author>
+    <author>
+      <name>Deborah Cohen</name>
+    </author>
+    <author>
+      <name>Shmulik Fronman</name>
+    </author>
+    <author>
+      <name>Reuven Sayag</name>
+    </author>
+    <author>
+      <name>Avinatan Hassidim</name>
+    </author>
+    <author>
+      <name>Yossi Matias</name>
+    </author>
+    <author>
+      <name>Martin Gauch</name>
+    </author>
+    <summary type="text">Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; CLS&lt;/p&gt;</content>
+    <category term="Computer Vision" />
+    <category term="physics.data-an" />
+  </entry>
   <entry>
     <title>PAMPA: Photos And Multilingual Polygon Annotations</title>
     <link href="http://arxiv.org/abs/2612.48898v1" rel="alternate" type="text/html" />
@@ -112,75 +187,5 @@
 &lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; VQA&lt;/p&gt;</content>
     <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>TerraEvo: Skill-Guided Self-Evolution of Earth Observation Vision-Language Models</title>
-    <link href="http://arxiv.org/abs/2612.42310v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.42310v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <author>
-      <name>Mustansar Fiaz</name>
-    </author>
-    <author>
-      <name>Hiyam Debary</name>
-    </author>
-    <author>
-      <name>Paolo Fraccaro</name>
-    </author>
-    <author>
-      <name>Danda Pani Paudel</name>
-    </author>
-    <author>
-      <name>Fahad Shahbaz Khan</name>
-    </author>
-    <author>
-      <name>Salman Khan</name>
-    </author>
-    <summary type="text">Remote-sensing vision-language models (VLMs) remain heavily dependent on human-annotated supervision, constraining their scalability across increasingly diverse Earth observation (EO) imagery. Self-evolution offers a promising alternative, yet sustaining the reliability and diversity of self-generated supervision remains challenging. We introduce \textbf{TerraEvo}, a self-evolving framework that enables Proposer and Solver roles to co-evolve from unlabeled EO imagery without additional human annotations or an external judge. At its core, skill-guided Socratic dialogue transforms the Solver's answer disagreement into targeted follow-up questions. Quality supervision and adaptive rewards encourage valid, visually grounded questions, while skill balancing, regularization, and replay support learning across diverse EO tasks. A composite label-free learning signal further integrates answer consistency and reasoning quality to guide Solver improvement. Across five remote-sensing benchmarks, TerraEvo achieves the highest average accuracy among the evaluated general-purpose and domain-specific models, while ablation studies demonstrate the effectiveness of its key components. https://mustansarfiaz.github.io/TerraEvo/</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; ICLR 2027&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>LIFT: Feature Transport for Utility-Preserving CLIP Unlearning</title>
-    <link href="http://arxiv.org/abs/2612.42126v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.42126v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <author>
-      <name>Tran Dinh Tien</name>
-    </author>
-    <author>
-      <name>Zhiqiang Shen</name>
-    </author>
-    <summary type="text">As vision-language models such as CLIP are increasingly deployed in real-world applications, model owners may need to remove sensitive or harmful visual concepts without retraining from scratch. Machine unlearning provides a natural framework for this goal: removing targeted information while preserving the model's general utility. However, suppressing a target class is not enough: the target can remain recoverable from visual features with only a few examples, and aggressive unlearning can degrade model performance on ordinary visual recognition tasks, including out-of-distribution (OOD) recognition. We propose LIFT, a Label-Indistinguishable Feature Transport method for utility-preserving CLIP class unlearning. LIFT treats unlearning as controlled feature relocation: instead of pushing target-class features toward arbitrary directions, it transports them toward cluster-specific distributions of real non-forget image features. These anchor distributions provide a natural destination in the original CLIP feature space. Across fine-grained unlearning benchmarks and comparisons with the most recent unlearning methods, LIFT strongly suppresses target zero-shot recognition, making the forgotten classes difficult to recover, and preserving the CLIP general utility. For instance, LIFT preserves original CLIP's zero-shot transfer ability while achieving a 48.4% relative OOD improvement over DAMP. We further evaluate a more challenging selective setting in which the retained classes are most semantically related to the forgotten ones. On several datasets spanning car manufacturers, food, remote-sensing scenes, textures, and common objects, LIFT reduces forget accuracy to at most 1.2% while preserving strong accuracy on the retained classes, whereas prior state-of-the-art unlearning methods leave the forgotten classes recognizable or substantially degrade the retained ones.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Publication:&lt;/strong&gt; Preprint. The code will be available at https://github.com/VILA-Lab/LIFT&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-  </entry>
-  <entry>
-    <title>PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection</title>
-    <link href="http://arxiv.org/abs/2612.41675v1" rel="alternate" type="text/html" />
-    <id>http://arxiv.org/abs/2612.41675v1</id>
-    <published>2026-12-25T00:00:00Z</published>
-    <updated>2026-12-25T00:00:00Z</updated>
-    <author>
-      <name>Yimeng Tao</name>
-    </author>
-    <author>
-      <name>Yan Ding</name>
-    </author>
-    <author>
-      <name>Bo Mo</name>
-    </author>
-    <author>
-      <name>Dawei Li</name>
-    </author>
-    <summary type="text">Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question of how to use this variation during adaptation. We propose PHIDet, which uses the change in detection accuracy after masking each head to guide both fine-tuning and inference. Interventional Head Profiling (IHP) measures the signed change in mean average precision (mAP) for each of 240 heads on a validation set. Profile-Guided Stochastic Regularization (PGSR) masks heads less often when their removal hurts detection and more often when it improves detection. Profile-Guided Deter- ministic Masking (PGDM) reuses the same scores at inference to suppress heads whose removal improved mAP beyond a fixed threshold. On the held-out test sets, PHIDet improves over the GroundingDINO baseline by 3.4 to 4.8 mAP points on DIOR and 3.5 to 8.1 points on NWPU-VHR-10 across the evaluated shot settings.</summary>
-    <content type="html">&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; Method&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tasks:&lt;/strong&gt; OD&lt;/p&gt;</content>
-    <category term="Computer Vision" />
-    <category term="Artificial Intelligence" />
   </entry>
 </feed>

@@ -7294,5 +7294,24 @@
     "_added_date": "2026-12-29",
     "Category": "Method",
     "_tasks": ""
+  },
+  {
+    "Type": "Computer Vision",
+    "Subtype": "Artificial Intelligence",
+    "Date": "2026-12-31",
+    "Month": 12,
+    "Year": 2026,
+    "Institute": "",
+    "Title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+    "abbr.": "",
+    "Paper_link": "http://arxiv.org/abs/2612.50793v1",
+    "Abstract": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at https://github.com/phy709/FRAC.",
+    "code": "https://github.com/phy709/FRAC",
+    "Publication": "",
+    "BibTex": "@article{peng2026frac,\n  title={FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation},\n  author={Huaiyuan Peng and Bimei Wang and Jingwen Zhao and Wenjun Ma},\n  journal={arXiv preprint arXiv:2612.50793v1},\n  year={2026},\n  url={http://arxiv.org/abs/2612.50793v1}\n}",
+    "Authors": "Huaiyuan Peng, Bimei Wang, Jingwen Zhao, Wenjun Ma",
+    "_added_date": "2027-01-01",
+    "Category": "Method",
+    "_tasks": ""
   }
 ]
